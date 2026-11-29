@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "ranking-total",
     "period": "year-2026",
-    "generatedAt": "2026-11-29T12:04:10.796871Z",
+    "generatedAt": "2026-11-29T12:32:24.535096Z",
     "schemaVersion": "1.0.0"
   },
   "top": [
@@ -58,6 +58,16 @@
       "recordsCount": 339
     },
     {
+      "id": 178929,
+      "name": "Diego Garcia",
+      "stateCode": "PR",
+      "party": "UNIÃO",
+      "amountNet": 547394.65,
+      "amountGross": 547394.65,
+      "amountAdjustments": 0.0,
+      "recordsCount": 992
+    },
+    {
       "id": 160556,
       "name": "Padre João",
       "stateCode": "MG",
@@ -66,6 +76,16 @@
       "amountGross": 541156.42,
       "amountAdjustments": 0.0,
       "recordsCount": 518
+    },
+    {
+      "id": 220538,
+      "name": "Albuquerque",
+      "stateCode": "RR",
+      "party": "REPUBLICANOS",
+      "amountNet": 535478.35,
+      "amountGross": 535478.35,
+      "amountAdjustments": 0.0,
+      "recordsCount": 98
     },
     {
       "id": 74090,
@@ -78,34 +98,14 @@
       "recordsCount": 61
     },
     {
-      "id": 178929,
-      "name": "Diego Garcia",
-      "stateCode": "PR",
-      "party": "UNIÃO",
-      "amountNet": 522254.22,
-      "amountGross": 522254.22,
-      "amountAdjustments": 0.0,
-      "recordsCount": 990
-    },
-    {
       "id": 178993,
       "name": "Carlos Henrique Gaguim",
       "stateCode": "TO",
       "party": "UNIÃO",
-      "amountNet": 521737.79,
-      "amountGross": 521737.79,
+      "amountNet": 526087.47,
+      "amountGross": 526087.47,
       "amountAdjustments": 0.0,
-      "recordsCount": 330
-    },
-    {
-      "id": 220538,
-      "name": "Albuquerque",
-      "stateCode": "RR",
-      "party": "REPUBLICANOS",
-      "amountNet": 520478.35,
-      "amountGross": 520478.35,
-      "amountAdjustments": 0.0,
-      "recordsCount": 97
+      "recordsCount": 332
     }
   ],
   "bottom": [
@@ -134,40 +134,30 @@
       "name": "Inácio Arruda",
       "stateCode": "CE",
       "party": "PCdoB",
-      "amountNet": 25508.68,
-      "amountGross": 25508.68,
+      "amountNet": 26168.68,
+      "amountGross": 26168.68,
       "amountAdjustments": 0.0,
-      "recordsCount": 139
-    },
-    {
-      "id": 225846,
-      "name": "Itamar Paim",
-      "stateCode": "PR",
-      "party": "PL",
-      "amountNet": 26540.2,
-      "amountGross": 26540.2,
-      "amountAdjustments": 0.0,
-      "recordsCount": 6
-    },
-    {
-      "id": 152605,
-      "name": "Glauber Braga",
-      "stateCode": "RJ",
-      "party": "PSOL",
-      "amountNet": 31429.14,
-      "amountGross": 31429.14,
-      "amountAdjustments": 0.0,
-      "recordsCount": 72
+      "recordsCount": 140
     },
     {
       "id": 178882,
       "name": "André Fufuca",
       "stateCode": "MA",
       "party": "PP",
-      "amountNet": 34665.55,
-      "amountGross": 34665.55,
+      "amountNet": 35134.93,
+      "amountGross": 35134.93,
       "amountAdjustments": 0.0,
-      "recordsCount": 30
+      "recordsCount": 32
+    },
+    {
+      "id": 152605,
+      "name": "Glauber Braga",
+      "stateCode": "RJ",
+      "party": "PSOL",
+      "amountNet": 41847.1,
+      "amountGross": 41847.1,
+      "amountAdjustments": 0.0,
+      "recordsCount": 74
     },
     {
       "id": 204482,
@@ -184,10 +174,10 @@
       "name": "Paulo Alexandre Barbosa",
       "stateCode": "SP",
       "party": "PSD",
-      "amountNet": 55140.45,
-      "amountGross": 55140.45,
+      "amountNet": 55343.5,
+      "amountGross": 55343.5,
       "amountAdjustments": 0.0,
-      "recordsCount": 46
+      "recordsCount": 47
     },
     {
       "id": 220616,
@@ -200,14 +190,24 @@
       "recordsCount": 88
     },
     {
-      "id": 204533,
-      "name": "Idilvan Alencar",
-      "stateCode": "CE",
-      "party": "PSB",
-      "amountNet": 57066.11,
-      "amountGross": 57066.11,
+      "id": 74581,
+      "name": "Gilmar Machado",
+      "stateCode": "MG",
+      "party": "PT",
+      "amountNet": 57339.48,
+      "amountGross": 57339.48,
       "amountAdjustments": 0.0,
-      "recordsCount": 53
+      "recordsCount": 42
+    },
+    {
+      "id": 220637,
+      "name": "Marina Silva",
+      "stateCode": "SP",
+      "party": "REDE",
+      "amountNet": 59596.54,
+      "amountGross": 77689.6,
+      "amountAdjustments": -18093.06,
+      "recordsCount": 143
     }
   ]
 }

@@ -2,8 +2,8 @@
   "meta": {
     "scope": "federal/camara",
     "type": "home-insights",
-    "generatedAt": "2026-11-29T12:04:11.175834Z",
-    "freshUntil": "2026-11-30T12:04:11.175834Z",
+    "generatedAt": "2026-11-29T12:32:24.819297Z",
+    "freshUntil": "2026-11-30T12:32:24.819297Z",
     "schemaVersion": "1.0.0"
   },
   "items": [
@@ -19,17 +19,17 @@
       "enabled": true,
       "priority": 100,
       "weight": 1.0,
-      "generatedAt": "2026-11-29T12:04:11.175834Z",
-      "freshUntil": "2026-11-30T12:04:11.175834Z",
+      "generatedAt": "2026-11-29T12:32:24.819297Z",
+      "freshUntil": "2026-11-30T12:32:24.819297Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 836975058.58,
+        "amount": 840022060.23,
         "currency": "BRL"
       },
       "tags": [
         "Dados federais"
       ],
-      "referenceDate": "730442 lançamentos no período",
+      "referenceDate": "731260 lançamentos no período",
       "variationText": "Base: 542 • Com gasto: 539 • Sem gasto: 3"
     },
     {
@@ -44,8 +44,8 @@
       "enabled": true,
       "priority": 95,
       "weight": 0.95,
-      "generatedAt": "2026-11-29T12:04:11.175834Z",
-      "freshUntil": "2026-11-30T12:04:11.175834Z",
+      "generatedAt": "2026-11-29T12:32:24.819297Z",
+      "freshUntil": "2026-11-30T12:32:24.819297Z",
       "qualityScore": 1.0,
       "entity": {
         "id": 224117,
@@ -74,27 +74,27 @@
       "enabled": true,
       "priority": 92,
       "weight": 0.9,
-      "generatedAt": "2026-11-29T12:04:11.175834Z",
-      "freshUntil": "2026-11-30T12:04:11.175834Z",
+      "generatedAt": "2026-11-29T12:32:24.819297Z",
+      "freshUntil": "2026-11-30T12:32:24.819297Z",
       "qualityScore": 1.0,
       "left": {
-        "amount": 22658199.1,
+        "amount": 22713215.05,
         "currency": "BRL"
       },
       "right": {
-        "amount": 836975058.58,
+        "amount": 840022060.23,
         "currency": "BRL"
       },
       "delta": {
-        "amount": -814316859.48,
-        "percent": 2.71,
+        "amount": -817308845.18,
+        "percent": 2.7,
         "direction": "up"
       },
       "tags": [
         "Top 10 deputados"
       ],
       "referenceDate": "539 deputados com gasto no período",
-      "variationText": "Montante Top 10: R$ 22.658.199,10"
+      "variationText": "Montante Top 10: R$ 22.713.215,05"
     },
     {
       "id": "federal-deputies-day-total-amount",
@@ -108,8 +108,8 @@
       "enabled": true,
       "priority": 90,
       "weight": 0.88,
-      "generatedAt": "2026-11-29T12:04:11.175834Z",
-      "freshUntil": "2026-11-30T12:04:11.175834Z",
+      "generatedAt": "2026-11-29T12:32:24.819297Z",
+      "freshUntil": "2026-11-30T12:32:24.819297Z",
       "qualityScore": 1.0,
       "value": {
         "amount": 3253.16,
@@ -133,8 +133,8 @@
       "enabled": true,
       "priority": 89,
       "weight": 0.86,
-      "generatedAt": "2026-11-29T12:04:11.175834Z",
-      "freshUntil": "2026-11-30T12:04:11.175834Z",
+      "generatedAt": "2026-11-29T12:32:24.819297Z",
+      "freshUntil": "2026-11-30T12:32:24.819297Z",
       "qualityScore": 1.0,
       "entity": {
         "id": 178843,
@@ -163,8 +163,8 @@
       "enabled": true,
       "priority": 85,
       "weight": 0.82,
-      "generatedAt": "2026-11-29T12:04:11.175834Z",
-      "freshUntil": "2026-11-30T12:04:11.175834Z",
+      "generatedAt": "2026-11-29T12:32:24.819297Z",
+      "freshUntil": "2026-11-30T12:32:24.819297Z",
       "qualityScore": 1.0,
       "left": {
         "amount": 3253.16,
@@ -197,18 +197,18 @@
       "enabled": true,
       "priority": 82,
       "weight": 0.78,
-      "generatedAt": "2026-11-29T12:04:11.175834Z",
-      "freshUntil": "2026-11-30T12:04:11.175834Z",
+      "generatedAt": "2026-11-29T12:32:24.819297Z",
+      "freshUntil": "2026-11-30T12:32:24.819297Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 325465911.16,
+        "amount": 327422217.4,
         "currency": "BRL"
       },
       "tags": [
         "DIVULGACAO"
       ],
       "referenceDate": "Participação no total do mandato",
-      "variationText": "Participação: 38,9%"
+      "variationText": "Participação: 39,0%"
     },
     {
       "id": "federal-deputies-mandate-top-state",
@@ -222,11 +222,11 @@
       "enabled": true,
       "priority": 80,
       "weight": 0.76,
-      "generatedAt": "2026-11-29T12:04:11.175834Z",
-      "freshUntil": "2026-11-30T12:04:11.175834Z",
+      "generatedAt": "2026-11-29T12:32:24.819297Z",
+      "freshUntil": "2026-11-30T12:32:24.819297Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 103429571.17,
+        "amount": 104090296.65,
         "currency": "BRL"
       },
       "tags": [
@@ -247,18 +247,18 @@
       "enabled": true,
       "priority": 78,
       "weight": 0.72,
-      "generatedAt": "2026-11-29T12:04:11.175834Z",
-      "freshUntil": "2026-11-30T12:04:11.175834Z",
+      "generatedAt": "2026-11-29T12:32:24.819297Z",
+      "freshUntil": "2026-11-30T12:32:24.819297Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 1552829.42,
+        "amount": 1558482.49,
         "currency": "BRL"
       },
       "tags": [
         "Média por agente"
       ],
       "referenceDate": "539 deputados com gasto no período",
-      "variationText": "Montante: R$ 836.975.058,58"
+      "variationText": "Montante: R$ 840.022.060,23"
     },
     {
       "id": "federal-deputies-day-top-share",
@@ -272,8 +272,8 @@
       "enabled": true,
       "priority": 74,
       "weight": 0.68,
-      "generatedAt": "2026-11-29T12:04:11.175834Z",
-      "freshUntil": "2026-11-30T12:04:11.175834Z",
+      "generatedAt": "2026-11-29T12:32:24.819297Z",
+      "freshUntil": "2026-11-30T12:32:24.819297Z",
       "qualityScore": 1.0,
       "left": {
         "amount": 604.47,
@@ -306,8 +306,8 @@
       "enabled": true,
       "priority": 72,
       "weight": 0.66,
-      "generatedAt": "2026-11-29T12:04:11.175834Z",
-      "freshUntil": "2026-11-30T12:04:11.175834Z",
+      "generatedAt": "2026-11-29T12:32:24.819297Z",
+      "freshUntil": "2026-11-30T12:32:24.819297Z",
       "qualityScore": 1.0,
       "tags": [
         "Totais diários"

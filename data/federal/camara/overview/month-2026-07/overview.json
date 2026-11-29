@@ -3,17 +3,17 @@
     "scope": "federal/camara",
     "type": "overview",
     "period": "month-2026-07",
-    "generatedAt": "2026-11-22T12:01:47.459534Z",
+    "generatedAt": "2026-11-29T12:30:40.855832Z",
     "schemaVersion": "1.0.0"
   },
   "base": {
-    "amountNet": 10951335.41,
-    "amountGross": 11091357.77,
+    "amountNet": 10983050.92,
+    "amountGross": 11123073.28,
     "amountAdjustments": -140022.36,
-    "recordsCount": 13842,
+    "recordsCount": 13869,
     "entitiesCount": 513,
-    "entitiesWithSpending": 490,
-    "entitiesWithoutSpending": 23
+    "entitiesWithSpending": 491,
+    "entitiesWithoutSpending": 22
   },
   "highlights": {
     "topSpender": {
@@ -29,26 +29,26 @@
     "topCategories": [
       {
         "category": "DESLOCAMENTO",
-        "amountNet": 4555327.03,
-        "amountGross": 4556587.38,
+        "amountNet": 4566639.13,
+        "amountGross": 4567899.48,
         "amountAdjustments": -1260.35
       },
       {
         "category": "ESCRITORIO",
-        "amountNet": 3104248.62,
-        "amountGross": 3104248.62,
+        "amountNet": 3118988.76,
+        "amountGross": 3118988.76,
         "amountAdjustments": 0.0
       },
       {
         "category": "COMBUSTIVEL",
-        "amountNet": 2262241.55,
-        "amountGross": 2262241.55,
+        "amountNet": 2264795.07,
+        "amountGross": 2264795.07,
         "amountAdjustments": 0.0
       },
       {
         "category": "HOSPEDAGEM",
-        "amountNet": 637363.78,
-        "amountGross": 637363.78,
+        "amountNet": 638326.63,
+        "amountGross": 638326.63,
         "amountAdjustments": 0.0
       },
       {
@@ -59,14 +59,14 @@
       },
       {
         "category": "CORREIOS_TELEFONIA",
-        "amountNet": 234085.92,
-        "amountGross": 234085.92,
+        "amountNet": 236072.92,
+        "amountGross": 236072.92,
         "amountAdjustments": 0.0
       },
       {
         "category": "ALIMENTACAO",
-        "amountNet": 50616.4,
-        "amountGross": 50616.4,
+        "amountNet": 50776.3,
+        "amountGross": 50776.3,
         "amountAdjustments": 0.0
       },
       {
@@ -85,32 +85,32 @@
     "topStates": [
       {
         "stateCode": "SP",
-        "amountNet": 1389875.12,
-        "amountGross": 1429463.72,
+        "amountNet": 1391691.36,
+        "amountGross": 1431279.96,
         "amountAdjustments": -39588.6
       },
       {
         "stateCode": "MG",
-        "amountNet": 1353813.04,
-        "amountGross": 1364121.17,
+        "amountNet": 1354775.89,
+        "amountGross": 1365084.02,
         "amountAdjustments": -10308.13
       },
       {
         "stateCode": "RS",
-        "amountNet": 938958.78,
-        "amountGross": 946252.78,
+        "amountNet": 939062.86,
+        "amountGross": 946356.86,
         "amountAdjustments": -7294.0
       },
       {
         "stateCode": "RJ",
-        "amountNet": 902767.43,
-        "amountGross": 910914.15,
+        "amountNet": 907907.59,
+        "amountGross": 916054.31,
         "amountAdjustments": -8146.72
       },
       {
         "stateCode": "BA",
-        "amountNet": 827832.23,
-        "amountGross": 831237.45,
+        "amountNet": 827936.31,
+        "amountGross": 831341.53,
         "amountAdjustments": -3405.22
       },
       {
@@ -121,14 +121,14 @@
       },
       {
         "stateCode": "PR",
-        "amountNet": 609990.34,
-        "amountGross": 613619.34,
+        "amountNet": 621841.76,
+        "amountGross": 625470.76,
         "amountAdjustments": -3629.0
       },
       {
         "stateCode": "SC",
-        "amountNet": 419959.27,
-        "amountGross": 425613.62,
+        "amountNet": 420155.25,
+        "amountGross": 425809.6,
         "amountAdjustments": -5654.35
       },
       {
@@ -145,41 +145,33 @@
       },
       {
         "stateCode": "MA",
-        "amountNet": 281130.94,
-        "amountGross": 283877.94,
+        "amountNet": 292562.74,
+        "amountGross": 295309.74,
         "amountAdjustments": -2747.0
       },
       {
         "stateCode": "PI",
-        "amountNet": 260708.39,
-        "amountGross": 263055.39,
+        "amountNet": 260817.29,
+        "amountGross": 263164.29,
         "amountAdjustments": -2347.0
       }
     ],
     "concentrationTop10": {
       "amountNet": 586445.84,
-      "percent": 5.36
+      "percent": 5.34
     },
     "averages": {
-      "perEntityWithSpending": 22349.66,
-      "perRecord": 791.17
+      "perEntityWithSpending": 22368.74,
+      "perRecord": 791.91
     },
     "dailyTotals": {
-      "referenceDate": "2026-10-27",
-      "amountNet": 1015.2,
-      "previousAmountNet": 10324.4,
-      "deltaAmountNet": -9309.2,
-      "deltaPercent": -90.17,
-      "deltaDirection": "down",
+      "referenceDate": "2026-10-29",
+      "amountNet": 10000.0,
+      "previousAmountNet": 1015.2,
+      "deltaAmountNet": 8984.8,
+      "deltaPercent": 885.03,
+      "deltaDirection": "up",
       "trend7d": [
-        {
-          "date": "2026-10-06",
-          "amountNet": 8900.0
-        },
-        {
-          "date": "2026-10-07",
-          "amountNet": 6600.0
-        },
         {
           "date": "2026-10-08",
           "amountNet": 40750.0
@@ -197,29 +189,37 @@
           "amountNet": 10324.4
         },
         {
+          "date": "2026-10-20",
+          "amountNet": 5140.16
+        },
+        {
           "date": "2026-10-27",
           "amountNet": 1015.2
+        },
+        {
+          "date": "2026-10-29",
+          "amountNet": 10000.0
         }
       ]
     },
     "dailyTopExpense": {
-      "referenceDate": "2026-10-27",
+      "referenceDate": "2026-10-29",
       "entity": {
-        "id": 220548,
-        "name": "Camila Jara",
-        "stateCode": "MS",
-        "party": "PT",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/220548.jpg",
+        "id": 220687,
+        "name": "Márcio Honaiser",
+        "stateCode": "MA",
+        "party": "SOLIDARIEDADE",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/220687.jpg",
         "amountNet": 0.0,
         "amountGross": 0.0,
         "amountAdjustments": 0.0
       },
-      "amountNet": 507.6,
-      "category": "ESCRITORIO",
-      "expenseType": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
-      "supplier": "MUNICIPIO DE CAMPO GRANDE",
+      "amountNet": 10000.0,
+      "category": "DESLOCAMENTO",
+      "expenseType": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
+      "supplier": "J E EMPREENDIMENTOS LTDA",
       "documentType": "1",
-      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3637/2026/8169819.pdf"
+      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3658/2026/8171337.pdf"
     }
   }
 }
