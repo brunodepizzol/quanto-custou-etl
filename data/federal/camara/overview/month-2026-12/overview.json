@@ -3,29 +3,38 @@
     "scope": "federal/camara",
     "type": "overview",
     "period": "month-2026-12",
-    "generatedAt": "2026-12-01T21:20:21.877905Z",
+    "generatedAt": "2026-12-03T02:30:55.406983Z",
     "schemaVersion": "1.0.0"
   },
   "base": {
-    "amountNet": 0.0,
-    "amountGross": 0.0,
+    "amountNet": 2828.48,
+    "amountGross": 2828.48,
     "amountAdjustments": 0.0,
-    "recordsCount": 0,
-    "entitiesCount": 512,
-    "entitiesWithSpending": 0,
-    "entitiesWithoutSpending": 512
+    "recordsCount": 10,
+    "entitiesCount": 513,
+    "entitiesWithSpending": 9,
+    "entitiesWithoutSpending": 504
   },
   "highlights": {
-    "topSpender": {},
+    "topSpender": {
+      "id": 205476,
+      "name": "Charles Fernandes",
+      "stateCode": "BA",
+      "party": "PSD",
+      "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/205476.jpg",
+      "amountNet": 640.2,
+      "amountGross": 640.2,
+      "amountAdjustments": 0.0
+    },
     "topCategories": [
       {
-        "category": "ALIMENTACAO",
-        "amountNet": 0.0,
-        "amountGross": 0.0,
+        "category": "COMBUSTIVEL",
+        "amountNet": 2828.48,
+        "amountGross": 2828.48,
         "amountAdjustments": 0.0
       },
       {
-        "category": "COMBUSTIVEL",
+        "category": "ALIMENTACAO",
         "amountNet": 0.0,
         "amountGross": 0.0,
         "amountAdjustments": 0.0
@@ -73,33 +82,90 @@
         "amountAdjustments": 0.0
       }
     ],
-    "topStates": [],
+    "topStates": [
+      {
+        "stateCode": "RS",
+        "amountNet": 842.41,
+        "amountGross": 842.41,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "BA",
+        "amountNet": 640.2,
+        "amountGross": 640.2,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "RJ",
+        "amountNet": 354.75,
+        "amountGross": 354.75,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "PI",
+        "amountNet": 317.86,
+        "amountGross": 317.86,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "SP",
+        "amountNet": 312.53,
+        "amountGross": 312.53,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "PE",
+        "amountNet": 186.09,
+        "amountGross": 186.09,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "PR",
+        "amountNet": 174.64,
+        "amountGross": 174.64,
+        "amountAdjustments": 0.0
+      }
+    ],
     "concentrationTop10": {
-      "amountNet": 0,
-      "percent": 0.0
+      "amountNet": 2828.48,
+      "percent": 100.0
     },
     "averages": {
-      "perEntityWithSpending": 0.0,
-      "perRecord": 0.0
+      "perEntityWithSpending": 314.28,
+      "perRecord": 282.85
     },
     "dailyTotals": {
-      "referenceDate": null,
-      "amountNet": 0.0,
+      "referenceDate": "2026-12-01",
+      "amountNet": 2828.48,
       "previousAmountNet": 0.0,
-      "deltaAmountNet": 0.0,
+      "deltaAmountNet": 2828.48,
       "deltaPercent": 0.0,
-      "deltaDirection": "flat",
-      "trend7d": []
+      "deltaDirection": "up",
+      "trend7d": [
+        {
+          "date": "2026-12-01",
+          "amountNet": 2828.48
+        }
+      ]
     },
     "dailyTopExpense": {
-      "referenceDate": null,
-      "entity": {},
-      "amountNet": 0.0,
-      "category": null,
-      "expenseType": null,
-      "supplier": null,
-      "documentType": null,
-      "documentUrl": null
+      "referenceDate": "2026-12-01",
+      "entity": {
+        "id": 205476,
+        "name": "Charles Fernandes",
+        "stateCode": "BA",
+        "party": "PSD",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/205476.jpg",
+        "amountNet": 0.0,
+        "amountGross": 0.0,
+        "amountAdjustments": 0.0
+      },
+      "amountNet": 490.2,
+      "category": "COMBUSTIVEL",
+      "expenseType": "COMBUSTÍVEIS E LUBRIFICANTES.",
+      "supplier": "POSTO DE COMBUSTIVEIS MAXX XII LTDA",
+      "documentType": "4",
+      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8186231"
     }
   }
 }

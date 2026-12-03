@@ -3,17 +3,17 @@
     "scope": "federal/camara",
     "type": "overview",
     "period": "mandate",
-    "generatedAt": "2026-12-01T21:20:22.171708Z",
+    "generatedAt": "2026-12-03T02:30:55.959305Z",
     "schemaVersion": "1.0.0"
   },
   "base": {
-    "amountNet": 840434360.77,
-    "amountGross": 873078381.82,
+    "amountNet": 840437189.25,
+    "amountGross": 873081210.3,
     "amountAdjustments": -32644021.05,
-    "recordsCount": 731528,
-    "entitiesCount": 542,
+    "recordsCount": 731538,
+    "entitiesCount": 543,
     "entitiesWithSpending": 539,
-    "entitiesWithoutSpending": 3
+    "entitiesWithoutSpending": 4
   },
   "highlights": {
     "topSpender": {
@@ -47,8 +47,8 @@
       },
       {
         "category": "COMBUSTIVEL",
-        "amountNet": 78005030.19,
-        "amountGross": 78005030.19,
+        "amountNet": 78007858.67,
+        "amountGross": 78007858.67,
         "amountAdjustments": 0.0
       },
       {
@@ -85,8 +85,8 @@
     "topStates": [
       {
         "stateCode": "SP",
-        "amountNet": 104155132.37,
-        "amountGross": 108408189.62,
+        "amountNet": 104155444.9,
+        "amountGross": 108408502.15,
         "amountAdjustments": -4253057.25
       },
       {
@@ -97,32 +97,32 @@
       },
       {
         "stateCode": "RJ",
-        "amountNet": 68573074.76,
-        "amountGross": 72421848.33,
+        "amountNet": 68573429.51,
+        "amountGross": 72422203.08,
         "amountAdjustments": -3848773.57
       },
       {
         "stateCode": "BA",
-        "amountNet": 67421698.09,
-        "amountGross": 70357233.94,
+        "amountNet": 67422338.29,
+        "amountGross": 70357874.14,
         "amountAdjustments": -2935535.85
       },
       {
         "stateCode": "RS",
-        "amountNet": 53793086.67,
-        "amountGross": 56422425.66,
+        "amountNet": 53793929.08,
+        "amountGross": 56423268.07,
         "amountAdjustments": -2629338.99
       },
       {
         "stateCode": "PR",
-        "amountNet": 50623632.18,
-        "amountGross": 52408065.75,
+        "amountNet": 50623806.82,
+        "amountGross": 52408240.39,
         "amountAdjustments": -1784433.57
       },
       {
         "stateCode": "PE",
-        "amountNet": 46425427.54,
-        "amountGross": 48562370.57,
+        "amountNet": 46425613.63,
+        "amountGross": 48562556.66,
         "amountAdjustments": -2136943.03
       },
       {
@@ -161,65 +161,41 @@
       "percent": 2.7
     },
     "averages": {
-      "perEntityWithSpending": 1559247.42,
-      "perRecord": 1148.88
+      "perEntityWithSpending": 1559252.67,
+      "perRecord": 1148.86
     },
     "dailyTotals": {
-      "referenceDate": "2026-11-27",
-      "amountNet": 15290.0,
-      "previousAmountNet": 10960.09,
-      "deltaAmountNet": 4329.91,
-      "deltaPercent": 39.51,
+      "referenceDate": "2026-12-01",
+      "amountNet": 2828.48,
+      "previousAmountNet": 0.0,
+      "deltaAmountNet": 2828.48,
+      "deltaPercent": 0.0,
       "deltaDirection": "up",
       "trend7d": [
         {
-          "date": "2026-11-21",
-          "amountNet": 11950.0
-        },
-        {
-          "date": "2026-11-22",
-          "amountNet": 12880.86
-        },
-        {
-          "date": "2026-11-23",
-          "amountNet": 58502.57
-        },
-        {
-          "date": "2026-11-24",
-          "amountNet": 27559.19
-        },
-        {
-          "date": "2026-11-25",
-          "amountNet": 29555.38
-        },
-        {
-          "date": "2026-11-26",
-          "amountNet": 10960.09
-        },
-        {
-          "date": "2026-11-27",
-          "amountNet": 15290.0
+          "date": "2026-12-01",
+          "amountNet": 2828.48
         }
       ]
     },
     "dailyTopExpense": {
-      "referenceDate": "2026-11-27",
+      "referenceDate": "2026-12-01",
       "entity": {
-        "id": 204407,
-        "name": "Fernanda Melchionna",
-        "stateCode": "RS",
-        "party": "PSOL",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/204407.jpg",
+        "id": 205476,
+        "name": "Charles Fernandes",
+        "stateCode": "BA",
+        "party": "PSD",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/205476.jpg",
         "amountNet": 0.0,
         "amountGross": 0.0,
         "amountAdjustments": 0.0
       },
-      "amountNet": 14780.0,
-      "category": "DIVULGACAO",
-      "expenseType": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
-      "supplier": "RS GRAFICA IMPRESSAO LTDA",
-      "documentType": "0",
-      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3384/2026/8185360.pdf"
+      "amountNet": 490.2,
+      "category": "COMBUSTIVEL",
+      "expenseType": "COMBUSTÍVEIS E LUBRIFICANTES.",
+      "supplier": "POSTO DE COMBUSTIVEIS MAXX XII LTDA",
+      "documentType": "4",
+      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8186231"
     }
   }
 }
