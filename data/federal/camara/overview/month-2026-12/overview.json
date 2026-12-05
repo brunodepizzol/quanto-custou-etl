@@ -3,34 +3,52 @@
     "scope": "federal/camara",
     "type": "overview",
     "period": "month-2026-12",
-    "generatedAt": "2026-12-04T04:27:17.191555Z",
+    "generatedAt": "2026-12-05T12:07:21.329495Z",
     "schemaVersion": "1.0.0"
   },
   "base": {
-    "amountNet": 2828.48,
-    "amountGross": 2828.48,
+    "amountNet": 235105.52,
+    "amountGross": 235105.52,
     "amountAdjustments": 0.0,
-    "recordsCount": 10,
+    "recordsCount": 127,
     "entitiesCount": 513,
-    "entitiesWithSpending": 9,
-    "entitiesWithoutSpending": 504
+    "entitiesWithSpending": 98,
+    "entitiesWithoutSpending": 415
   },
   "highlights": {
     "topSpender": {
-      "id": 205476,
-      "name": "Charles Fernandes",
-      "stateCode": "BA",
-      "party": "PSD",
-      "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/205476.jpg",
-      "amountNet": 640.2,
-      "amountGross": 640.2,
+      "id": 220592,
+      "name": "Zezinho Barbary",
+      "stateCode": "AC",
+      "party": "PP",
+      "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/220592.jpg",
+      "amountNet": 50990.3,
+      "amountGross": 50990.3,
       "amountAdjustments": 0.0
     },
     "topCategories": [
       {
+        "category": "DIVULGACAO",
+        "amountNet": 187999.3,
+        "amountGross": 187999.3,
+        "amountAdjustments": 0.0
+      },
+      {
         "category": "COMBUSTIVEL",
-        "amountNet": 2828.48,
-        "amountGross": 2828.48,
+        "amountNet": 45571.67,
+        "amountGross": 45571.67,
+        "amountAdjustments": 0.0
+      },
+      {
+        "category": "ESCRITORIO",
+        "amountNet": 1000.0,
+        "amountGross": 1000.0,
+        "amountAdjustments": 0.0
+      },
+      {
+        "category": "HOSPEDAGEM",
+        "amountNet": 534.55,
+        "amountGross": 534.55,
         "amountAdjustments": 0.0
       },
       {
@@ -58,24 +76,6 @@
         "amountAdjustments": 0.0
       },
       {
-        "category": "DIVULGACAO",
-        "amountNet": 0.0,
-        "amountGross": 0.0,
-        "amountAdjustments": 0.0
-      },
-      {
-        "category": "ESCRITORIO",
-        "amountNet": 0.0,
-        "amountGross": 0.0,
-        "amountAdjustments": 0.0
-      },
-      {
-        "category": "HOSPEDAGEM",
-        "amountNet": 0.0,
-        "amountGross": 0.0,
-        "amountAdjustments": 0.0
-      },
-      {
         "category": "DEMAIS CATEGORIAS",
         "amountNet": 0.0,
         "amountGross": 0.0,
@@ -84,88 +84,130 @@
     ],
     "topStates": [
       {
-        "stateCode": "RS",
-        "amountNet": 842.41,
-        "amountGross": 842.41,
-        "amountAdjustments": 0.0
-      },
-      {
-        "stateCode": "BA",
-        "amountNet": 640.2,
-        "amountGross": 640.2,
-        "amountAdjustments": 0.0
-      },
-      {
         "stateCode": "RJ",
-        "amountNet": 354.75,
-        "amountGross": 354.75,
-        "amountAdjustments": 0.0
-      },
-      {
-        "stateCode": "PI",
-        "amountNet": 317.86,
-        "amountGross": 317.86,
+        "amountNet": 54475.63,
+        "amountGross": 54475.63,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "SP",
-        "amountNet": 312.53,
-        "amountGross": 312.53,
+        "amountNet": 52035.44,
+        "amountGross": 52035.44,
         "amountAdjustments": 0.0
       },
       {
-        "stateCode": "PE",
-        "amountNet": 186.09,
-        "amountGross": 186.09,
+        "stateCode": "AC",
+        "amountNet": 50990.3,
+        "amountGross": 50990.3,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "BA",
+        "amountNet": 35789.5,
+        "amountGross": 35789.5,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "RS",
+        "amountNet": 12255.9,
+        "amountGross": 12255.9,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "AM",
+        "amountNet": 5204.16,
+        "amountGross": 5204.16,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "SC",
+        "amountNet": 3223.8,
+        "amountGross": 3223.8,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "PB",
+        "amountNet": 3088.2,
+        "amountGross": 3088.2,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "PR",
-        "amountNet": 174.64,
-        "amountGross": 174.64,
+        "amountNet": 2606.47,
+        "amountGross": 2606.47,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "TO",
+        "amountNet": 2071.75,
+        "amountGross": 2071.75,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "MG",
+        "amountNet": 1926.81,
+        "amountGross": 1926.81,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "PE",
+        "amountNet": 1480.11,
+        "amountGross": 1480.11,
         "amountAdjustments": 0.0
       }
     ],
     "concentrationTop10": {
-      "amountNet": 2828.48,
-      "percent": 100.0
+      "amountNet": 205458.76,
+      "percent": 87.39
     },
     "averages": {
-      "perEntityWithSpending": 314.28,
-      "perRecord": 282.85
+      "perEntityWithSpending": 2399.04,
+      "perRecord": 1851.22
     },
     "dailyTotals": {
-      "referenceDate": "2026-12-01",
-      "amountNet": 2828.48,
-      "previousAmountNet": 0.0,
-      "deltaAmountNet": 2828.48,
-      "deltaPercent": 0.0,
-      "deltaDirection": "up",
+      "referenceDate": "2026-12-03",
+      "amountNet": 51423.36,
+      "previousAmountNet": 71719.52,
+      "deltaAmountNet": -20296.16,
+      "deltaPercent": -28.3,
+      "deltaDirection": "down",
       "trend7d": [
         {
+          "date": "2026-11-30",
+          "amountNet": 108.06
+        },
+        {
           "date": "2026-12-01",
-          "amountNet": 2828.48
+          "amountNet": 111854.58
+        },
+        {
+          "date": "2026-12-02",
+          "amountNet": 71719.52
+        },
+        {
+          "date": "2026-12-03",
+          "amountNet": 51423.36
         }
       ]
     },
     "dailyTopExpense": {
-      "referenceDate": "2026-12-01",
+      "referenceDate": "2026-12-03",
       "entity": {
-        "id": 205476,
-        "name": "Charles Fernandes",
-        "stateCode": "BA",
-        "party": "PSD",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/205476.jpg",
+        "id": 141456,
+        "name": "Jilmar Tatto",
+        "stateCode": "SP",
+        "party": "PT",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/141456.jpg",
         "amountNet": 0.0,
         "amountGross": 0.0,
         "amountAdjustments": 0.0
       },
-      "amountNet": 490.2,
-      "category": "COMBUSTIVEL",
-      "expenseType": "COMBUSTÍVEIS E LUBRIFICANTES.",
-      "supplier": "POSTO DE COMBUSTIVEIS MAXX XII LTDA",
-      "documentType": "4",
-      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8186231"
+      "amountNet": 50000.0,
+      "category": "DIVULGACAO",
+      "expenseType": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+      "supplier": "LMMMO COMUNICACAO LTDA",
+      "documentType": "0",
+      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/1853/2026/8188584.pdf"
     }
   }
 }
