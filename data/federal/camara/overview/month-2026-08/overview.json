@@ -3,14 +3,14 @@
     "scope": "federal/camara",
     "type": "overview",
     "period": "month-2026-08",
-    "generatedAt": "2026-11-29T12:31:06.800345Z",
+    "generatedAt": "2026-12-06T12:33:47.780452Z",
     "schemaVersion": "1.0.0"
   },
   "base": {
-    "amountNet": 9408427.83,
-    "amountGross": 9561870.7,
-    "amountAdjustments": -153442.87,
-    "recordsCount": 10389,
+    "amountNet": 9404814.57,
+    "amountGross": 9560504.44,
+    "amountAdjustments": -155689.87,
+    "recordsCount": 10446,
     "entitiesCount": 513,
     "entitiesWithSpending": 486,
     "entitiesWithoutSpending": 27
@@ -29,44 +29,44 @@
     "topCategories": [
       {
         "category": "DESLOCAMENTO",
-        "amountNet": 3957742.53,
-        "amountGross": 3978871.33,
+        "amountNet": 3984675.42,
+        "amountGross": 4005804.22,
         "amountAdjustments": -21128.8
       },
       {
         "category": "ESCRITORIO",
-        "amountNet": 2939132.05,
-        "amountGross": 2939132.05,
+        "amountNet": 2952367.14,
+        "amountGross": 2952367.14,
         "amountAdjustments": 0.0
       },
       {
         "category": "COMBUSTIVEL",
-        "amountNet": 1805163.31,
-        "amountGross": 1805163.31,
+        "amountNet": 1810164.1,
+        "amountGross": 1810164.1,
         "amountAdjustments": 0.0
       },
       {
         "category": "HOSPEDAGEM",
-        "amountNet": 365151.19,
-        "amountGross": 365151.19,
+        "amountNet": 365529.11,
+        "amountGross": 365529.11,
         "amountAdjustments": 0.0
       },
       {
         "category": "CORREIOS_TELEFONIA",
-        "amountNet": 219225.38,
-        "amountGross": 219225.38,
+        "amountNet": 221682.45,
+        "amountGross": 221682.45,
         "amountAdjustments": 0.0
       },
       {
         "category": "DIVULGACAO",
-        "amountNet": 216243.01,
-        "amountGross": 216243.01,
+        "amountNet": 166243.01,
+        "amountGross": 166243.01,
         "amountAdjustments": 0.0
       },
       {
         "category": "ALIMENTACAO",
-        "amountNet": 38084.43,
-        "amountGross": 38084.43,
+        "amountNet": 38714.41,
+        "amountGross": 38714.41,
         "amountAdjustments": 0.0
       },
       {
@@ -77,40 +77,40 @@
       },
       {
         "category": "DEMAIS CATEGORIAS",
-        "amountNet": -132314.07,
+        "amountNet": -134561.07,
         "amountGross": 0.0,
-        "amountAdjustments": -132314.07
+        "amountAdjustments": -134561.07
       }
     ],
     "topStates": [
       {
         "stateCode": "SP",
-        "amountNet": 1273276.1,
-        "amountGross": 1312795.54,
+        "amountNet": 1274220.58,
+        "amountGross": 1313740.02,
         "amountAdjustments": -39519.44
       },
       {
         "stateCode": "MG",
-        "amountNet": 1058725.93,
-        "amountGross": 1068880.3,
+        "amountNet": 1063744.75,
+        "amountGross": 1073899.12,
         "amountAdjustments": -10154.37
       },
       {
         "stateCode": "RJ",
-        "amountNet": 852008.86,
-        "amountGross": 860179.24,
+        "amountNet": 860454.29,
+        "amountGross": 868624.67,
         "amountAdjustments": -8170.38
       },
       {
         "stateCode": "BA",
-        "amountNet": 752123.49,
-        "amountGross": 774846.29,
-        "amountAdjustments": -22722.8
+        "amountNet": 784822.6,
+        "amountGross": 809792.4,
+        "amountAdjustments": -24969.8
       },
       {
         "stateCode": "RS",
-        "amountNet": 681448.74,
-        "amountGross": 688742.74,
+        "amountNet": 682182.2,
+        "amountGross": 689476.2,
         "amountAdjustments": -7294.0
       },
       {
@@ -121,21 +121,21 @@
       },
       {
         "stateCode": "PR",
-        "amountNet": 513718.6,
-        "amountGross": 517382.95,
+        "amountNet": 517316.32,
+        "amountGross": 520980.67,
         "amountAdjustments": -3664.35
       },
       {
-        "stateCode": "CE",
-        "amountNet": 359551.4,
-        "amountGross": 368992.4,
-        "amountAdjustments": -9441.0
+        "stateCode": "SC",
+        "amountNet": 326785.02,
+        "amountGross": 331179.02,
+        "amountAdjustments": -4394.0
       },
       {
-        "stateCode": "SC",
-        "amountNet": 325704.1,
-        "amountGross": 330098.1,
-        "amountAdjustments": -4394.0
+        "stateCode": "CE",
+        "amountNet": 302414.52,
+        "amountGross": 311855.52,
+        "amountAdjustments": -9441.0
       },
       {
         "stateCode": "GO",
@@ -157,25 +157,21 @@
       }
     ],
     "concentrationTop10": {
-      "amountNet": 566267.46,
-      "percent": 6.02
+      "amountNet": 553308.17,
+      "percent": 5.88
     },
     "averages": {
-      "perEntityWithSpending": 19358.91,
-      "perRecord": 905.61
+      "perEntityWithSpending": 19351.47,
+      "perRecord": 900.33
     },
     "dailyTotals": {
-      "referenceDate": "2026-11-17",
-      "amountNet": 8700.0,
-      "previousAmountNet": 3950.08,
-      "deltaAmountNet": 4749.92,
-      "deltaPercent": 120.25,
-      "deltaDirection": "up",
+      "referenceDate": "2026-11-18",
+      "amountNet": 4500.0,
+      "previousAmountNet": 8700.0,
+      "deltaAmountNet": -4200.0,
+      "deltaPercent": -48.28,
+      "deltaDirection": "down",
       "trend7d": [
-        {
-          "date": "2026-10-27",
-          "amountNet": 1015.21
-        },
         {
           "date": "2026-10-28",
           "amountNet": 13630.02
@@ -190,7 +186,7 @@
         },
         {
           "date": "2026-11-05",
-          "amountNet": 5507.31
+          "amountNet": 7807.31
         },
         {
           "date": "2026-11-06",
@@ -199,27 +195,31 @@
         {
           "date": "2026-11-17",
           "amountNet": 8700.0
+        },
+        {
+          "date": "2026-11-18",
+          "amountNet": 4500.0
         }
       ]
     },
     "dailyTopExpense": {
-      "referenceDate": "2026-11-17",
+      "referenceDate": "2026-11-18",
       "entity": {
-        "id": 123086,
-        "name": "Átila Lira",
-        "stateCode": "PI",
-        "party": "PP",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/123086.jpg",
+        "id": 74158,
+        "name": "Mário Heringer",
+        "stateCode": "MG",
+        "party": "PDT",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/74158.jpg",
         "amountNet": 0.0,
         "amountGross": 0.0,
         "amountAdjustments": 0.0
       },
-      "amountNet": 8700.0,
-      "category": "ESCRITORIO",
-      "expenseType": "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.",
-      "supplier": "LEGIAO SEGURANCA PRIVADA LTDA",
-      "documentType": "0",
-      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3670/2026/8178581.pdf"
+      "amountNet": 4500.0,
+      "category": "DESLOCAMENTO",
+      "expenseType": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
+      "supplier": "SHEKINAH LOCACAO DE VEICULOS LTDA",
+      "documentType": "1",
+      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/1609/2026/8179464.pdf"
     }
   }
 }

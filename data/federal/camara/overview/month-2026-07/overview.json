@@ -3,14 +3,14 @@
     "scope": "federal/camara",
     "type": "overview",
     "period": "month-2026-07",
-    "generatedAt": "2026-11-29T12:30:40.855832Z",
+    "generatedAt": "2026-12-06T12:33:21.815898Z",
     "schemaVersion": "1.0.0"
   },
   "base": {
-    "amountNet": 10983050.92,
-    "amountGross": 11123073.28,
-    "amountAdjustments": -140022.36,
-    "recordsCount": 13869,
+    "amountNet": 10964914.96,
+    "amountGross": 11107184.32,
+    "amountAdjustments": -142269.36,
+    "recordsCount": 13903,
     "entitiesCount": 513,
     "entitiesWithSpending": 491,
     "entitiesWithoutSpending": 22
@@ -29,44 +29,44 @@
     "topCategories": [
       {
         "category": "DESLOCAMENTO",
-        "amountNet": 4566639.13,
-        "amountGross": 4567899.48,
+        "amountNet": 4582352.05,
+        "amountGross": 4583612.4,
         "amountAdjustments": -1260.35
       },
       {
         "category": "ESCRITORIO",
-        "amountNet": 3118988.76,
-        "amountGross": 3118988.76,
+        "amountNet": 3129335.69,
+        "amountGross": 3129335.69,
         "amountAdjustments": 0.0
       },
       {
         "category": "COMBUSTIVEL",
-        "amountNet": 2264795.07,
-        "amountGross": 2264795.07,
+        "amountNet": 2272351.47,
+        "amountGross": 2272351.47,
         "amountAdjustments": 0.0
       },
       {
         "category": "HOSPEDAGEM",
-        "amountNet": 638326.63,
-        "amountGross": 638326.63,
-        "amountAdjustments": 0.0
-      },
-      {
-        "category": "DIVULGACAO",
-        "amountNet": 237214.12,
-        "amountGross": 237214.12,
+        "amountNet": 638475.63,
+        "amountGross": 638475.63,
         "amountAdjustments": 0.0
       },
       {
         "category": "CORREIOS_TELEFONIA",
-        "amountNet": 236072.92,
-        "amountGross": 236072.92,
+        "amountNet": 235956.36,
+        "amountGross": 235956.36,
+        "amountAdjustments": 0.0
+      },
+      {
+        "category": "DIVULGACAO",
+        "amountNet": 187214.12,
+        "amountGross": 187214.12,
         "amountAdjustments": 0.0
       },
       {
         "category": "ALIMENTACAO",
-        "amountNet": 50776.3,
-        "amountGross": 50776.3,
+        "amountNet": 51238.65,
+        "amountGross": 51238.65,
         "amountAdjustments": 0.0
       },
       {
@@ -77,9 +77,9 @@
       },
       {
         "category": "DEMAIS CATEGORIAS",
-        "amountNet": -138762.01,
+        "amountNet": -141009.01,
         "amountGross": 0.0,
-        "amountAdjustments": -138762.01
+        "amountAdjustments": -141009.01
       }
     ],
     "topStates": [
@@ -91,8 +91,8 @@
       },
       {
         "stateCode": "MG",
-        "amountNet": 1354775.89,
-        "amountGross": 1365084.02,
+        "amountNet": 1356467.82,
+        "amountGross": 1366775.95,
         "amountAdjustments": -10308.13
       },
       {
@@ -109,9 +109,9 @@
       },
       {
         "stateCode": "BA",
-        "amountNet": 827936.31,
-        "amountGross": 831341.53,
-        "amountAdjustments": -3405.22
+        "amountNet": 861263.06,
+        "amountGross": 866915.28,
+        "amountAdjustments": -5652.22
       },
       {
         "stateCode": "PE",
@@ -121,8 +121,8 @@
       },
       {
         "stateCode": "PR",
-        "amountNet": 621841.76,
-        "amountGross": 625470.76,
+        "amountNet": 621990.76,
+        "amountGross": 625619.76,
         "amountAdjustments": -3629.0
       },
       {
@@ -132,16 +132,16 @@
         "amountAdjustments": -5654.35
       },
       {
-        "stateCode": "CE",
-        "amountNet": 360436.71,
-        "amountGross": 369877.71,
-        "amountAdjustments": -9441.0
-      },
-      {
         "stateCode": "GO",
         "amountNet": 358889.53,
         "amountGross": 362136.53,
         "amountAdjustments": -3247.0
+      },
+      {
+        "stateCode": "CE",
+        "amountNet": 303107.15,
+        "amountGross": 312548.15,
+        "amountAdjustments": -9441.0
       },
       {
         "stateCode": "MA",
@@ -157,12 +157,12 @@
       }
     ],
     "concentrationTop10": {
-      "amountNet": 586445.84,
-      "percent": 5.34
+      "amountNet": 578891.74,
+      "percent": 5.28
     },
     "averages": {
-      "perEntityWithSpending": 22368.74,
-      "perRecord": 791.91
+      "perEntityWithSpending": 22331.8,
+      "perRecord": 788.67
     },
     "dailyTotals": {
       "referenceDate": "2026-10-29",

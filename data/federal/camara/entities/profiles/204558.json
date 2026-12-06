@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204558,
-    "generatedAt": "2026-12-06T12:04:02.753434Z",
+    "generatedAt": "2026-12-06T12:35:32.118196Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,29 +15,29 @@
     "slug": "marcelo-nilo"
   },
   "mandateTotals": {
-    "amountNet": 0.0,
-    "amountGross": 0.0,
-    "amountAdjustments": 0.0,
-    "recordsCount": 0,
+    "amountNet": 377928.13,
+    "amountGross": 392140.46,
+    "amountAdjustments": -14212.33,
+    "recordsCount": 191,
     "byCategoryNet": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": 5410.31,
+      "COMBUSTIVEL": 30018.15,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "DESLOCAMENTO": 110492.0,
+      "DIVULGACAO": 211600.0,
+      "ESCRITORIO": 34620.0,
       "HOSPEDAGEM": 0.0,
-      "OUTROS": 0.0
+      "OUTROS": -14212.33
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": 5410.31,
+      "COMBUSTIVEL": 30018.15,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "DESLOCAMENTO": 110492.0,
+      "DIVULGACAO": 211600.0,
+      "ESCRITORIO": 34620.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
@@ -50,18 +50,29 @@
       "DIVULGACAO": 0.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
-      "OUTROS": 0.0
+      "OUTROS": -14212.33
     }
   },
   "yearTotals": {
-    "2026": 0.0
+    "2026": 377928.13
   },
   "monthTotals": {
+    "2026-01": 0.0,
+    "2026-02": 0.0,
+    "2026-03": 0.0,
+    "2026-04": 36430.06,
+    "2026-05": 75200.77,
+    "2026-06": 20465.14,
+    "2026-07": 33326.75,
+    "2026-08": 30091.07,
+    "2026-09": 32641.21,
+    "2026-10": 104092.11,
+    "2026-11": 45681.02,
     "2026-12": 0.0
   },
   "topCategory": {
-    "category": "ALIMENTACAO",
-    "amountNet": 0.0,
-    "percent": 0.0
+    "category": "DIVULGACAO",
+    "amountNet": 211600.0,
+    "percent": 55.99
   }
 }

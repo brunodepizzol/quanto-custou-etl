@@ -3,17 +3,17 @@
     "scope": "federal/camara",
     "type": "overview",
     "period": "month-2026-02",
-    "generatedAt": "2026-11-29T12:28:30.778814Z",
+    "generatedAt": "2026-12-06T12:31:11.700069Z",
     "schemaVersion": "1.0.0"
   },
   "base": {
-    "amountNet": 17029833.04,
-    "amountGross": 17173030.18,
-    "amountAdjustments": -143197.14,
-    "recordsCount": 12186,
+    "amountNet": 16959440.2,
+    "amountGross": 17098890.34,
+    "amountAdjustments": -139450.14,
+    "recordsCount": 12168,
     "entitiesCount": 513,
-    "entitiesWithSpending": 482,
-    "entitiesWithoutSpending": 31
+    "entitiesWithSpending": 480,
+    "entitiesWithoutSpending": 33
   },
   "highlights": {
     "topSpender": {
@@ -29,26 +29,26 @@
     "topCategories": [
       {
         "category": "DIVULGACAO",
-        "amountNet": 8077801.96,
-        "amountGross": 8077801.96,
+        "amountNet": 8032101.96,
+        "amountGross": 8032101.96,
         "amountAdjustments": 0.0
       },
       {
         "category": "DESLOCAMENTO",
-        "amountNet": 3893286.58,
-        "amountGross": 3893286.58,
+        "amountNet": 3867623.58,
+        "amountGross": 3867623.58,
         "amountAdjustments": 0.0
       },
       {
         "category": "ESCRITORIO",
-        "amountNet": 3039722.45,
-        "amountGross": 3039722.45,
+        "amountNet": 3039351.85,
+        "amountGross": 3039351.85,
         "amountAdjustments": 0.0
       },
       {
         "category": "COMBUSTIVEL",
-        "amountNet": 1650981.12,
-        "amountGross": 1650981.12,
+        "amountNet": 1648691.44,
+        "amountGross": 1648691.44,
         "amountAdjustments": 0.0
       },
       {
@@ -59,8 +59,8 @@
       },
       {
         "category": "CORREIOS_TELEFONIA",
-        "amountNet": 210030.43,
-        "amountGross": 210030.43,
+        "amountNet": 209913.87,
+        "amountGross": 209913.87,
         "amountAdjustments": 0.0
       },
       {
@@ -77,9 +77,9 @@
       },
       {
         "category": "DEMAIS CATEGORIAS",
-        "amountNet": -143197.14,
+        "amountNet": -139450.14,
         "amountGross": 0.0,
-        "amountAdjustments": -143197.14
+        "amountAdjustments": -139450.14
       }
     ],
     "topStates": [
@@ -97,9 +97,9 @@
       },
       {
         "stateCode": "BA",
-        "amountNet": 1339630.72,
-        "amountGross": 1346171.72,
-        "amountAdjustments": -6541.0
+        "amountNet": 1322067.44,
+        "amountGross": 1324861.44,
+        "amountAdjustments": -2794.0
       },
       {
         "stateCode": "RJ",
@@ -126,12 +126,6 @@
         "amountAdjustments": -6029.94
       },
       {
-        "stateCode": "CE",
-        "amountNet": 578870.95,
-        "amountGross": 586664.95,
-        "amountAdjustments": -7794.0
-      },
-      {
         "stateCode": "PA",
         "amountNet": 574450.13,
         "amountGross": 574450.13,
@@ -142,6 +136,12 @@
         "amountNet": 570683.41,
         "amountGross": 578079.21,
         "amountAdjustments": -7395.8
+      },
+      {
+        "stateCode": "CE",
+        "amountNet": 526041.39,
+        "amountGross": 533835.39,
+        "amountAdjustments": -7794.0
       },
       {
         "stateCode": "PB",
@@ -158,11 +158,11 @@
     ],
     "concentrationTop10": {
       "amountNet": 789632.92,
-      "percent": 4.64
+      "percent": 4.66
     },
     "averages": {
-      "perEntityWithSpending": 35331.6,
-      "perRecord": 1397.49
+      "perEntityWithSpending": 35332.17,
+      "perRecord": 1393.77
     },
     "dailyTotals": {
       "referenceDate": "2026-05-28",
