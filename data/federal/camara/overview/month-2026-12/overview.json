@@ -3,17 +3,17 @@
     "scope": "federal/camara",
     "type": "overview",
     "period": "month-2026-12",
-    "generatedAt": "2026-12-07T13:40:51.331118Z",
+    "generatedAt": "2026-12-08T14:35:08.232027Z",
     "schemaVersion": "1.0.0"
   },
   "base": {
-    "amountNet": 235105.52,
-    "amountGross": 235105.52,
+    "amountNet": 294798.55,
+    "amountGross": 294798.55,
     "amountAdjustments": 0.0,
-    "recordsCount": 127,
-    "entitiesCount": 513,
-    "entitiesWithSpending": 98,
-    "entitiesWithoutSpending": 415
+    "recordsCount": 330,
+    "entitiesCount": 512,
+    "entitiesWithSpending": 165,
+    "entitiesWithoutSpending": 347
   },
   "highlights": {
     "topSpender": {
@@ -35,14 +35,26 @@
       },
       {
         "category": "COMBUSTIVEL",
-        "amountNet": 45571.67,
-        "amountGross": 45571.67,
+        "amountNet": 85352.46,
+        "amountGross": 85352.46,
         "amountAdjustments": 0.0
       },
       {
         "category": "ESCRITORIO",
-        "amountNet": 1000.0,
-        "amountGross": 1000.0,
+        "amountNet": 17488.3,
+        "amountGross": 17488.3,
+        "amountAdjustments": 0.0
+      },
+      {
+        "category": "ALIMENTACAO",
+        "amountNet": 2465.94,
+        "amountGross": 2465.94,
+        "amountAdjustments": 0.0
+      },
+      {
+        "category": "CORREIOS_TELEFONIA",
+        "amountNet": 958.0,
+        "amountGross": 958.0,
         "amountAdjustments": 0.0
       },
       {
@@ -52,19 +64,7 @@
         "amountAdjustments": 0.0
       },
       {
-        "category": "ALIMENTACAO",
-        "amountNet": 0.0,
-        "amountGross": 0.0,
-        "amountAdjustments": 0.0
-      },
-      {
         "category": "CONSULTORIA_SERVICOS",
-        "amountNet": 0.0,
-        "amountGross": 0.0,
-        "amountAdjustments": 0.0
-      },
-      {
-        "category": "CORREIOS_TELEFONIA",
         "amountNet": 0.0,
         "amountGross": 0.0,
         "amountAdjustments": 0.0
@@ -85,14 +85,14 @@
     "topStates": [
       {
         "stateCode": "RJ",
-        "amountNet": 54475.63,
-        "amountGross": 54475.63,
+        "amountNet": 58805.08,
+        "amountGross": 58805.08,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "SP",
-        "amountNet": 52035.44,
-        "amountGross": 52035.44,
+        "amountNet": 58355.48,
+        "amountGross": 58355.48,
         "amountAdjustments": 0.0
       },
       {
@@ -103,111 +103,123 @@
       },
       {
         "stateCode": "BA",
-        "amountNet": 35789.5,
-        "amountGross": 35789.5,
+        "amountNet": 44037.05,
+        "amountGross": 44037.05,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "RS",
-        "amountNet": 12255.9,
-        "amountGross": 12255.9,
-        "amountAdjustments": 0.0
-      },
-      {
-        "stateCode": "AM",
-        "amountNet": 5204.16,
-        "amountGross": 5204.16,
-        "amountAdjustments": 0.0
-      },
-      {
-        "stateCode": "SC",
-        "amountNet": 3223.8,
-        "amountGross": 3223.8,
-        "amountAdjustments": 0.0
-      },
-      {
-        "stateCode": "PB",
-        "amountNet": 3088.2,
-        "amountGross": 3088.2,
+        "amountNet": 23680.53,
+        "amountGross": 23680.53,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "PR",
-        "amountNet": 2606.47,
-        "amountGross": 2606.47,
+        "amountNet": 7553.12,
+        "amountGross": 7553.12,
         "amountAdjustments": 0.0
       },
       {
-        "stateCode": "TO",
-        "amountNet": 2071.75,
-        "amountGross": 2071.75,
-        "amountAdjustments": 0.0
-      },
-      {
-        "stateCode": "MG",
-        "amountNet": 1926.81,
-        "amountGross": 1926.81,
+        "stateCode": "AM",
+        "amountNet": 5397.57,
+        "amountGross": 5397.57,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "PE",
-        "amountNet": 1480.11,
-        "amountGross": 1480.11,
+        "amountNet": 5170.47,
+        "amountGross": 5170.47,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "MG",
+        "amountNet": 4949.61,
+        "amountGross": 4949.61,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "SC",
+        "amountNet": 4658.62,
+        "amountGross": 4658.62,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "MS",
+        "amountNet": 4635.75,
+        "amountGross": 4635.75,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "PB",
+        "amountNet": 4363.76,
+        "amountGross": 4363.76,
         "amountAdjustments": 0.0
       }
     ],
     "concentrationTop10": {
-      "amountNet": 205458.76,
-      "percent": 87.39
+      "amountNet": 211358.27,
+      "percent": 71.7
     },
     "averages": {
-      "perEntityWithSpending": 2399.04,
-      "perRecord": 1851.22
+      "perEntityWithSpending": 1786.66,
+      "perRecord": 893.33
     },
     "dailyTotals": {
-      "referenceDate": "2026-12-03",
-      "amountNet": 51423.36,
-      "previousAmountNet": 71719.52,
-      "deltaAmountNet": -20296.16,
-      "deltaPercent": -28.3,
-      "deltaDirection": "down",
+      "referenceDate": "2026-12-07",
+      "amountNet": 3764.57,
+      "previousAmountNet": 1178.8,
+      "deltaAmountNet": 2585.77,
+      "deltaPercent": 219.36,
+      "deltaDirection": "up",
       "trend7d": [
         {
-          "date": "2026-11-30",
-          "amountNet": 108.06
-        },
-        {
           "date": "2026-12-01",
-          "amountNet": 111854.58
+          "amountNet": 126025.79
         },
         {
           "date": "2026-12-02",
-          "amountNet": 71719.52
+          "amountNet": 87900.61
         },
         {
           "date": "2026-12-03",
-          "amountNet": 51423.36
+          "amountNet": 66480.03
+        },
+        {
+          "date": "2026-12-04",
+          "amountNet": 4399.88
+        },
+        {
+          "date": "2026-12-05",
+          "amountNet": 2314.56
+        },
+        {
+          "date": "2026-12-06",
+          "amountNet": 1178.8
+        },
+        {
+          "date": "2026-12-07",
+          "amountNet": 3764.57
         }
       ]
     },
     "dailyTopExpense": {
-      "referenceDate": "2026-12-03",
+      "referenceDate": "2026-12-07",
       "entity": {
-        "id": 141456,
-        "name": "Jilmar Tatto",
-        "stateCode": "SP",
-        "party": "PT",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/141456.jpg",
+        "id": 204457,
+        "name": "Juninho do Pneu",
+        "stateCode": "RJ",
+        "party": "PSDB",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/204457.jpg",
         "amountNet": 0.0,
         "amountGross": 0.0,
         "amountAdjustments": 0.0
       },
-      "amountNet": 50000.0,
-      "category": "DIVULGACAO",
-      "expenseType": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
-      "supplier": "LMMMO COMUNICACAO LTDA",
-      "documentType": "0",
-      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/1853/2026/8188584.pdf"
+      "amountNet": 576.89,
+      "category": "COMBUSTIVEL",
+      "expenseType": "COMBUSTÍVEIS E LUBRIFICANTES.",
+      "supplier": "AUTO POSTO VIA IGUACU LTDA",
+      "documentType": "4",
+      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8189367"
     }
   }
 }
