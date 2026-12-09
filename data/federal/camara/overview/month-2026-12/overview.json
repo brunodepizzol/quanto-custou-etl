@@ -3,52 +3,64 @@
     "scope": "federal/camara",
     "type": "overview",
     "period": "month-2026-12",
-    "generatedAt": "2026-12-08T14:35:08.232027Z",
+    "generatedAt": "2026-12-09T16:55:16.671593Z",
     "schemaVersion": "1.0.0"
   },
   "base": {
-    "amountNet": 294798.55,
-    "amountGross": 294798.55,
+    "amountNet": 452806.32,
+    "amountGross": 452806.32,
     "amountAdjustments": 0.0,
-    "recordsCount": 330,
+    "recordsCount": 451,
     "entitiesCount": 512,
-    "entitiesWithSpending": 165,
-    "entitiesWithoutSpending": 347
+    "entitiesWithSpending": 192,
+    "entitiesWithoutSpending": 320
   },
   "highlights": {
     "topSpender": {
-      "id": 220592,
-      "name": "Zezinho Barbary",
-      "stateCode": "AC",
-      "party": "PP",
-      "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/220592.jpg",
-      "amountNet": 50990.3,
-      "amountGross": 50990.3,
+      "id": 220568,
+      "name": "Gustavo Gayer",
+      "stateCode": "GO",
+      "party": "PL",
+      "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/220568.jpg",
+      "amountNet": 52500.0,
+      "amountGross": 52500.0,
       "amountAdjustments": 0.0
     },
     "topCategories": [
       {
         "category": "DIVULGACAO",
-        "amountNet": 187999.3,
-        "amountGross": 187999.3,
+        "amountNet": 298110.41,
+        "amountGross": 298110.41,
         "amountAdjustments": 0.0
       },
       {
         "category": "COMBUSTIVEL",
-        "amountNet": 85352.46,
-        "amountGross": 85352.46,
+        "amountNet": 115316.88,
+        "amountGross": 115316.88,
         "amountAdjustments": 0.0
       },
       {
         "category": "ESCRITORIO",
-        "amountNet": 17488.3,
-        "amountGross": 17488.3,
+        "amountNet": 28451.43,
+        "amountGross": 28451.43,
         "amountAdjustments": 0.0
       },
       {
         "category": "ALIMENTACAO",
-        "amountNet": 2465.94,
-        "amountGross": 2465.94,
+        "amountNet": 3511.25,
+        "amountGross": 3511.25,
+        "amountAdjustments": 0.0
+      },
+      {
+        "category": "DESLOCAMENTO",
+        "amountNet": 3450.0,
+        "amountGross": 3450.0,
+        "amountAdjustments": 0.0
+      },
+      {
+        "category": "HOSPEDAGEM",
+        "amountNet": 3008.35,
+        "amountGross": 3008.35,
         "amountAdjustments": 0.0
       },
       {
@@ -58,19 +70,7 @@
         "amountAdjustments": 0.0
       },
       {
-        "category": "HOSPEDAGEM",
-        "amountNet": 534.55,
-        "amountGross": 534.55,
-        "amountAdjustments": 0.0
-      },
-      {
         "category": "CONSULTORIA_SERVICOS",
-        "amountNet": 0.0,
-        "amountGross": 0.0,
-        "amountAdjustments": 0.0
-      },
-      {
-        "category": "DESLOCAMENTO",
         "amountNet": 0.0,
         "amountGross": 0.0,
         "amountAdjustments": 0.0
@@ -85,14 +85,20 @@
     "topStates": [
       {
         "stateCode": "RJ",
-        "amountNet": 58805.08,
-        "amountGross": 58805.08,
+        "amountNet": 89100.28,
+        "amountGross": 89100.28,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "SP",
-        "amountNet": 58355.48,
-        "amountGross": 58355.48,
+        "amountNet": 64391.52,
+        "amountGross": 64391.52,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "GO",
+        "amountNet": 53816.25,
+        "amountGross": 53816.25,
         "amountAdjustments": 0.0
       },
       {
@@ -103,123 +109,117 @@
       },
       {
         "stateCode": "BA",
-        "amountNet": 44037.05,
-        "amountGross": 44037.05,
-        "amountAdjustments": 0.0
-      },
-      {
-        "stateCode": "RS",
-        "amountNet": 23680.53,
-        "amountGross": 23680.53,
+        "amountNet": 46169.12,
+        "amountGross": 46169.12,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "PR",
-        "amountNet": 7553.12,
-        "amountGross": 7553.12,
+        "amountNet": 34076.3,
+        "amountGross": 34076.3,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "RS",
+        "amountNet": 31347.31,
+        "amountGross": 31347.31,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "AM",
-        "amountNet": 5397.57,
-        "amountGross": 5397.57,
-        "amountAdjustments": 0.0
-      },
-      {
-        "stateCode": "PE",
-        "amountNet": 5170.47,
-        "amountGross": 5170.47,
+        "amountNet": 17397.57,
+        "amountGross": 17397.57,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "MG",
-        "amountNet": 4949.61,
-        "amountGross": 4949.61,
+        "amountNet": 14531.29,
+        "amountGross": 14531.29,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "SC",
-        "amountNet": 4658.62,
-        "amountGross": 4658.62,
+        "amountNet": 7689.07,
+        "amountGross": 7689.07,
+        "amountAdjustments": 0.0
+      },
+      {
+        "stateCode": "PE",
+        "amountNet": 7498.78,
+        "amountGross": 7498.78,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "MS",
-        "amountNet": 4635.75,
-        "amountGross": 4635.75,
-        "amountAdjustments": 0.0
-      },
-      {
-        "stateCode": "PB",
-        "amountNet": 4363.76,
-        "amountGross": 4363.76,
+        "amountNet": 5796.41,
+        "amountGross": 5796.41,
         "amountAdjustments": 0.0
       }
     ],
     "concentrationTop10": {
-      "amountNet": 211358.27,
-      "percent": 71.7
+      "amountNet": 313595.24,
+      "percent": 69.26
     },
     "averages": {
-      "perEntityWithSpending": 1786.66,
-      "perRecord": 893.33
+      "perEntityWithSpending": 2358.37,
+      "perRecord": 1004.01
     },
     "dailyTotals": {
-      "referenceDate": "2026-12-07",
-      "amountNet": 3764.57,
-      "previousAmountNet": 1178.8,
-      "deltaAmountNet": 2585.77,
-      "deltaPercent": 219.36,
-      "deltaDirection": "up",
+      "referenceDate": "2026-12-08",
+      "amountNet": 503.46,
+      "previousAmountNet": 52905.35,
+      "deltaAmountNet": -52401.89,
+      "deltaPercent": -99.05,
+      "deltaDirection": "down",
       "trend7d": [
         {
-          "date": "2026-12-01",
-          "amountNet": 126025.79
-        },
-        {
           "date": "2026-12-02",
-          "amountNet": 87900.61
+          "amountNet": 93979.28
         },
         {
           "date": "2026-12-03",
-          "amountNet": 66480.03
+          "amountNet": 120831.62
         },
         {
           "date": "2026-12-04",
-          "amountNet": 4399.88
+          "amountNet": 30687.79
         },
         {
           "date": "2026-12-05",
-          "amountNet": 2314.56
+          "amountNet": 9411.52
         },
         {
           "date": "2026-12-06",
-          "amountNet": 1178.8
+          "amountNet": 3608.5
         },
         {
           "date": "2026-12-07",
-          "amountNet": 3764.57
+          "amountNet": 52905.35
+        },
+        {
+          "date": "2026-12-08",
+          "amountNet": 503.46
         }
       ]
     },
     "dailyTopExpense": {
-      "referenceDate": "2026-12-07",
+      "referenceDate": "2026-12-08",
       "entity": {
-        "id": 204457,
-        "name": "Juninho do Pneu",
-        "stateCode": "RJ",
-        "party": "PSDB",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/204457.jpg",
+        "id": 220608,
+        "name": "Cristiane Lopes",
+        "stateCode": "RO",
+        "party": "PODE",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/220608.jpg",
         "amountNet": 0.0,
         "amountGross": 0.0,
         "amountAdjustments": 0.0
       },
-      "amountNet": 576.89,
+      "amountNet": 203.46,
       "category": "COMBUSTIVEL",
       "expenseType": "COMBUSTÍVEIS E LUBRIFICANTES.",
-      "supplier": "AUTO POSTO VIA IGUACU LTDA",
+      "supplier": "POSTO DE COMBUSTIVEIS 311 NORTE LTDA",
       "documentType": "4",
-      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8189367"
+      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/nota-fiscal-eletronica?ideDocumentoFiscal=8190099"
     }
   }
 }
