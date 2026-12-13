@@ -3,17 +3,17 @@
     "scope": "federal/camara",
     "type": "overview",
     "period": "month-2026-11",
-    "generatedAt": "2026-12-06T12:35:05.519379Z",
+    "generatedAt": "2026-12-13T18:24:24.803003Z",
     "schemaVersion": "1.0.0"
   },
   "base": {
-    "amountNet": 7395934.23,
-    "amountGross": 7410182.36,
-    "amountAdjustments": -14248.13,
-    "recordsCount": 5588,
+    "amountNet": 11732740.61,
+    "amountGross": 11758329.84,
+    "amountAdjustments": -25589.23,
+    "recordsCount": 7203,
     "entitiesCount": 513,
-    "entitiesWithSpending": 449,
-    "entitiesWithoutSpending": 64
+    "entitiesWithSpending": 471,
+    "entitiesWithoutSpending": 42
   },
   "highlights": {
     "topSpender": {
@@ -22,51 +22,51 @@
       "stateCode": "TO",
       "party": "UNIÃO",
       "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/178993.jpg",
-      "amountNet": 163023.94,
-      "amountGross": 163023.94,
+      "amountNet": 184023.94,
+      "amountGross": 184023.94,
       "amountAdjustments": 0.0
     },
     "topCategories": [
       {
         "category": "DIVULGACAO",
-        "amountNet": 4023171.79,
-        "amountGross": 4023171.79,
-        "amountAdjustments": 0.0
-      },
-      {
-        "category": "ESCRITORIO",
-        "amountNet": 1133985.92,
-        "amountGross": 1133985.92,
+        "amountNet": 6548407.84,
+        "amountGross": 6548407.84,
         "amountAdjustments": 0.0
       },
       {
         "category": "DESLOCAMENTO",
-        "amountNet": 1060882.13,
-        "amountGross": 1075130.26,
-        "amountAdjustments": -14248.13
+        "amountNet": 2058765.39,
+        "amountGross": 2084354.62,
+        "amountAdjustments": -25589.23
+      },
+      {
+        "category": "ESCRITORIO",
+        "amountNet": 1619549.48,
+        "amountGross": 1619549.48,
+        "amountAdjustments": 0.0
       },
       {
         "category": "COMBUSTIVEL",
-        "amountNet": 1054770.84,
-        "amountGross": 1054770.84,
-        "amountAdjustments": 0.0
-      },
-      {
-        "category": "HOSPEDAGEM",
-        "amountNet": 64826.66,
-        "amountGross": 64826.66,
-        "amountAdjustments": 0.0
-      },
-      {
-        "category": "CORREIOS_TELEFONIA",
-        "amountNet": 31454.97,
-        "amountGross": 31454.97,
+        "amountNet": 1243842.4,
+        "amountGross": 1243842.4,
         "amountAdjustments": 0.0
       },
       {
         "category": "ALIMENTACAO",
-        "amountNet": 26841.92,
-        "amountGross": 26841.92,
+        "amountNet": 105164.49,
+        "amountGross": 105164.49,
+        "amountAdjustments": 0.0
+      },
+      {
+        "category": "HOSPEDAGEM",
+        "amountNet": 100630.72,
+        "amountGross": 100630.72,
+        "amountAdjustments": 0.0
+      },
+      {
+        "category": "CORREIOS_TELEFONIA",
+        "amountNet": 56380.29,
+        "amountGross": 56380.29,
         "amountAdjustments": 0.0
       },
       {
@@ -84,142 +84,142 @@
     ],
     "topStates": [
       {
-        "stateCode": "SP",
-        "amountNet": 941072.36,
-        "amountGross": 941072.36,
+        "stateCode": "MG",
+        "amountNet": 1368136.64,
+        "amountGross": 1368136.64,
         "amountAdjustments": 0.0
       },
       {
-        "stateCode": "MG",
-        "amountNet": 850391.06,
-        "amountGross": 850391.06,
+        "stateCode": "SP",
+        "amountNet": 1311730.09,
+        "amountGross": 1311730.09,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "RJ",
-        "amountNet": 622663.03,
-        "amountGross": 622663.03,
+        "amountNet": 1102708.83,
+        "amountGross": 1114049.93,
+        "amountAdjustments": -11341.1
+      },
+      {
+        "stateCode": "BA",
+        "amountNet": 870603.37,
+        "amountGross": 870603.37,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "PR",
-        "amountNet": 553656.02,
-        "amountGross": 553919.15,
+        "amountNet": 787357.65,
+        "amountGross": 787620.78,
         "amountAdjustments": -263.13
       },
       {
-        "stateCode": "BA",
-        "amountNet": 537922.67,
-        "amountGross": 537922.67,
+        "stateCode": "RS",
+        "amountNet": 547538.97,
+        "amountGross": 547538.97,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "PE",
-        "amountNet": 415010.02,
-        "amountGross": 428995.02,
+        "amountNet": 509081.34,
+        "amountGross": 523066.34,
         "amountAdjustments": -13985.0
       },
       {
-        "stateCode": "RS",
-        "amountNet": 344277.7,
-        "amountGross": 344277.7,
+        "stateCode": "CE",
+        "amountNet": 447865.0,
+        "amountGross": 447865.0,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "GO",
-        "amountNet": 333073.4,
-        "amountGross": 333073.4,
+        "amountNet": 433615.33,
+        "amountGross": 433615.33,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "MA",
-        "amountNet": 324791.33,
-        "amountGross": 324791.33,
+        "amountNet": 401697.55,
+        "amountGross": 401697.55,
         "amountAdjustments": 0.0
       },
       {
         "stateCode": "TO",
-        "amountNet": 232929.12,
-        "amountGross": 232929.12,
+        "amountNet": 369171.84,
+        "amountGross": 369171.84,
         "amountAdjustments": 0.0
       },
       {
-        "stateCode": "PB",
-        "amountNet": 230760.41,
-        "amountGross": 230760.41,
-        "amountAdjustments": 0.0
-      },
-      {
-        "stateCode": "AC",
-        "amountNet": 196508.69,
-        "amountGross": 196508.69,
+        "stateCode": "RR",
+        "amountNet": 366211.58,
+        "amountGross": 366211.58,
         "amountAdjustments": 0.0
       }
     ],
     "concentrationTop10": {
-      "amountNet": 1050784.3,
-      "percent": 14.21
+      "amountNet": 1339338.06,
+      "percent": 11.42
     },
     "averages": {
-      "perEntityWithSpending": 16472.01,
-      "perRecord": 1323.54
+      "perEntityWithSpending": 24910.28,
+      "perRecord": 1628.87
     },
     "dailyTotals": {
-      "referenceDate": "2026-12-02",
-      "amountNet": 53567.84,
-      "previousAmountNet": 109771.51,
-      "deltaAmountNet": -56203.67,
-      "deltaPercent": -51.2,
+      "referenceDate": "2026-12-09",
+      "amountNet": 1500.0,
+      "previousAmountNet": 5000.0,
+      "deltaAmountNet": -3500.0,
+      "deltaPercent": -70.0,
       "deltaDirection": "down",
       "trend7d": [
         {
-          "date": "2026-11-26",
-          "amountNet": 212690.38
-        },
-        {
-          "date": "2026-11-27",
-          "amountNet": 204521.05
-        },
-        {
-          "date": "2026-11-28",
-          "amountNet": 16455.31
-        },
-        {
-          "date": "2026-11-29",
-          "amountNet": 8423.88
-        },
-        {
-          "date": "2026-11-30",
-          "amountNet": 169773.2
-        },
-        {
-          "date": "2026-12-01",
-          "amountNet": 109771.51
-        },
-        {
           "date": "2026-12-02",
-          "amountNet": 53567.84
+          "amountNet": 215724.2
+        },
+        {
+          "date": "2026-12-03",
+          "amountNet": 22577.45
+        },
+        {
+          "date": "2026-12-04",
+          "amountNet": 80785.0
+        },
+        {
+          "date": "2026-12-05",
+          "amountNet": 12269.38
+        },
+        {
+          "date": "2026-12-07",
+          "amountNet": 29492.0
+        },
+        {
+          "date": "2026-12-08",
+          "amountNet": 5000.0
+        },
+        {
+          "date": "2026-12-09",
+          "amountNet": 1500.0
         }
       ]
     },
     "dailyTopExpense": {
-      "referenceDate": "2026-12-02",
+      "referenceDate": "2026-12-09",
       "entity": {
-        "id": 92699,
-        "name": "Fernando Monteiro",
-        "stateCode": "PE",
-        "party": "PSD",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/92699.jpg",
+        "id": 74374,
+        "name": "Geraldo Resende",
+        "stateCode": "MS",
+        "party": "UNIÃO",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/74374.jpg",
         "amountNet": 0.0,
         "amountGross": 0.0,
         "amountAdjustments": 0.0
       },
-      "amountNet": 16528.0,
-      "category": "ESCRITORIO",
-      "expenseType": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
-      "supplier": "RIO AVE INVESTIMENTOS LTDA",
-      "documentType": "1",
-      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3090/2026/8187867.pdf"
+      "amountNet": 1500.0,
+      "category": "DIVULGACAO",
+      "expenseType": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+      "supplier": "EMPRESA DOURADENSE DE COMUNICACAO LTDA",
+      "documentType": "0",
+      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/1649/2026/8191897.pdf"
     }
   }
 }

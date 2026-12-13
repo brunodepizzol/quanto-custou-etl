@@ -3,17 +3,17 @@
     "scope": "federal/camara",
     "type": "overview",
     "period": "month-2026-08",
-    "generatedAt": "2026-12-06T12:33:47.780452Z",
+    "generatedAt": "2026-12-13T18:23:07.083916Z",
     "schemaVersion": "1.0.0"
   },
   "base": {
-    "amountNet": 9404814.57,
-    "amountGross": 9560504.44,
+    "amountNet": 9444673.88,
+    "amountGross": 9600363.75,
     "amountAdjustments": -155689.87,
-    "recordsCount": 10446,
+    "recordsCount": 10468,
     "entitiesCount": 513,
-    "entitiesWithSpending": 486,
-    "entitiesWithoutSpending": 27
+    "entitiesWithSpending": 487,
+    "entitiesWithoutSpending": 26
   },
   "highlights": {
     "topSpender": {
@@ -29,32 +29,32 @@
     "topCategories": [
       {
         "category": "DESLOCAMENTO",
-        "amountNet": 3984675.42,
-        "amountGross": 4005804.22,
+        "amountNet": 3987182.47,
+        "amountGross": 4008311.27,
         "amountAdjustments": -21128.8
       },
       {
         "category": "ESCRITORIO",
-        "amountNet": 2952367.14,
-        "amountGross": 2952367.14,
+        "amountNet": 2982146.84,
+        "amountGross": 2982146.84,
         "amountAdjustments": 0.0
       },
       {
         "category": "COMBUSTIVEL",
-        "amountNet": 1810164.1,
-        "amountGross": 1810164.1,
+        "amountNet": 1812684.27,
+        "amountGross": 1812684.27,
         "amountAdjustments": 0.0
       },
       {
         "category": "HOSPEDAGEM",
-        "amountNet": 365529.11,
-        "amountGross": 365529.11,
+        "amountNet": 368210.61,
+        "amountGross": 368210.61,
         "amountAdjustments": 0.0
       },
       {
         "category": "CORREIOS_TELEFONIA",
-        "amountNet": 221682.45,
-        "amountGross": 221682.45,
+        "amountNet": 224053.34,
+        "amountGross": 224053.34,
         "amountAdjustments": 0.0
       },
       {
@@ -85,26 +85,26 @@
     "topStates": [
       {
         "stateCode": "SP",
-        "amountNet": 1274220.58,
-        "amountGross": 1313740.02,
+        "amountNet": 1279188.92,
+        "amountGross": 1318708.36,
         "amountAdjustments": -39519.44
       },
       {
         "stateCode": "MG",
-        "amountNet": 1063744.75,
-        "amountGross": 1073899.12,
+        "amountNet": 1064792.78,
+        "amountGross": 1074947.15,
         "amountAdjustments": -10154.37
       },
       {
         "stateCode": "RJ",
-        "amountNet": 860454.29,
-        "amountGross": 868624.67,
+        "amountNet": 865677.79,
+        "amountGross": 873848.17,
         "amountAdjustments": -8170.38
       },
       {
         "stateCode": "BA",
-        "amountNet": 784822.6,
-        "amountGross": 809792.4,
+        "amountNet": 793522.6,
+        "amountGross": 818492.4,
         "amountAdjustments": -24969.8
       },
       {
@@ -115,14 +115,14 @@
       },
       {
         "stateCode": "PE",
-        "amountNet": 555483.59,
-        "amountGross": 557877.59,
+        "amountNet": 556043.59,
+        "amountGross": 558437.59,
         "amountAdjustments": -2394.0
       },
       {
         "stateCode": "PR",
-        "amountNet": 517316.32,
-        "amountGross": 520980.67,
+        "amountNet": 518366.32,
+        "amountGross": 522030.67,
         "amountAdjustments": -3664.35
       },
       {
@@ -139,8 +139,8 @@
       },
       {
         "stateCode": "GO",
-        "amountNet": 285964.57,
-        "amountGross": 289211.57,
+        "amountNet": 286079.57,
+        "amountGross": 289326.57,
         "amountAdjustments": -3247.0
       },
       {
@@ -151,35 +151,27 @@
       },
       {
         "stateCode": "PA",
-        "amountNet": 219153.24,
-        "amountGross": 219153.24,
+        "amountNet": 220964.13,
+        "amountGross": 220964.13,
         "amountAdjustments": 0.0
       }
     ],
     "concentrationTop10": {
       "amountNet": 553308.17,
-      "percent": 5.88
+      "percent": 5.86
     },
     "averages": {
-      "perEntityWithSpending": 19351.47,
-      "perRecord": 900.33
+      "perEntityWithSpending": 19393.58,
+      "perRecord": 902.24
     },
     "dailyTotals": {
-      "referenceDate": "2026-11-18",
-      "amountNet": 4500.0,
+      "referenceDate": "2026-11-27",
+      "amountNet": 13473.21,
       "previousAmountNet": 8700.0,
-      "deltaAmountNet": -4200.0,
-      "deltaPercent": -48.28,
-      "deltaDirection": "down",
+      "deltaAmountNet": 4773.21,
+      "deltaPercent": 54.86,
+      "deltaDirection": "up",
       "trend7d": [
-        {
-          "date": "2026-10-28",
-          "amountNet": 13630.02
-        },
-        {
-          "date": "2026-11-03",
-          "amountNet": 8000.0
-        },
         {
           "date": "2026-11-04",
           "amountNet": 10000.0
@@ -199,27 +191,35 @@
         {
           "date": "2026-11-18",
           "amountNet": 4500.0
+        },
+        {
+          "date": "2026-11-26",
+          "amountNet": 8700.0
+        },
+        {
+          "date": "2026-11-27",
+          "amountNet": 13473.21
         }
       ]
     },
     "dailyTopExpense": {
-      "referenceDate": "2026-11-18",
+      "referenceDate": "2026-11-27",
       "entity": {
-        "id": 74158,
-        "name": "Mário Heringer",
-        "stateCode": "MG",
-        "party": "PDT",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/74158.jpg",
+        "id": 220699,
+        "name": "Castro Neto",
+        "stateCode": "PI",
+        "party": "MDB",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/220699.jpg",
         "amountNet": 0.0,
         "amountGross": 0.0,
         "amountAdjustments": 0.0
       },
-      "amountNet": 4500.0,
-      "category": "DESLOCAMENTO",
-      "expenseType": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
-      "supplier": "SHEKINAH LOCACAO DE VEICULOS LTDA",
-      "documentType": "1",
-      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/1609/2026/8179464.pdf"
+      "amountNet": 8500.0,
+      "category": "ESCRITORIO",
+      "expenseType": "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.",
+      "supplier": "A4 VIGILANCIA E SEGURANCA PATRIMONIAL LTDA",
+      "documentType": "0",
+      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3560/2026/8185512.pdf"
     }
   }
 }

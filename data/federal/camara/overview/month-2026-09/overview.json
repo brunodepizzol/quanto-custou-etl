@@ -3,17 +3,17 @@
     "scope": "federal/camara",
     "type": "overview",
     "period": "month-2026-09",
-    "generatedAt": "2026-12-06T12:34:13.694438Z",
+    "generatedAt": "2026-12-13T18:23:32.978539Z",
     "schemaVersion": "1.0.0"
   },
   "base": {
-    "amountNet": 7880548.25,
-    "amountGross": 8012110.8,
+    "amountNet": 7997798.38,
+    "amountGross": 8129360.93,
     "amountAdjustments": -131562.55,
-    "recordsCount": 6972,
+    "recordsCount": 7043,
     "entitiesCount": 513,
-    "entitiesWithSpending": 476,
-    "entitiesWithoutSpending": 37
+    "entitiesWithSpending": 478,
+    "entitiesWithoutSpending": 35
   },
   "highlights": {
     "topSpender": {
@@ -29,20 +29,20 @@
     "topCategories": [
       {
         "category": "DESLOCAMENTO",
-        "amountNet": 3365605.02,
-        "amountGross": 3366293.59,
+        "amountNet": 3416784.44,
+        "amountGross": 3417473.01,
         "amountAdjustments": -688.57
       },
       {
         "category": "ESCRITORIO",
-        "amountNet": 2783004.68,
-        "amountGross": 2783004.68,
+        "amountNet": 2831346.21,
+        "amountGross": 2831346.21,
         "amountAdjustments": 0.0
       },
       {
         "category": "COMBUSTIVEL",
-        "amountNet": 1171094.81,
-        "amountGross": 1171094.81,
+        "amountNet": 1181405.2,
+        "amountGross": 1181405.2,
         "amountAdjustments": 0.0
       },
       {
@@ -53,14 +53,14 @@
       },
       {
         "category": "HOSPEDAGEM",
-        "amountNet": 224787.07,
-        "amountGross": 224787.07,
+        "amountNet": 227442.57,
+        "amountGross": 227442.57,
         "amountAdjustments": 0.0
       },
       {
         "category": "CORREIOS_TELEFONIA",
-        "amountNet": 207848.0,
-        "amountGross": 207848.0,
+        "amountNet": 212611.29,
+        "amountGross": 212611.29,
         "amountAdjustments": 0.0
       },
       {
@@ -85,56 +85,56 @@
     "topStates": [
       {
         "stateCode": "SP",
-        "amountNet": 1099208.88,
-        "amountGross": 1138632.03,
+        "amountNet": 1112209.35,
+        "amountGross": 1151632.5,
         "amountAdjustments": -39423.15
       },
       {
         "stateCode": "MG",
-        "amountNet": 874773.53,
-        "amountGross": 883040.8,
+        "amountNet": 915797.02,
+        "amountGross": 924064.29,
         "amountAdjustments": -8267.27
       },
       {
         "stateCode": "RJ",
-        "amountNet": 760689.52,
-        "amountGross": 768859.9,
+        "amountNet": 771122.35,
+        "amountGross": 779292.73,
         "amountAdjustments": -8170.38
       },
       {
         "stateCode": "BA",
-        "amountNet": 719886.38,
-        "amountGross": 723871.06,
+        "amountNet": 728621.17,
+        "amountGross": 732605.85,
         "amountAdjustments": -3984.68
       },
       {
         "stateCode": "RS",
-        "amountNet": 533923.47,
-        "amountGross": 541217.47,
+        "amountNet": 534987.35,
+        "amountGross": 542281.35,
         "amountAdjustments": -7294.0
       },
       {
         "stateCode": "PE",
-        "amountNet": 492709.96,
-        "amountGross": 495103.96,
+        "amountNet": 493947.96,
+        "amountGross": 496341.96,
         "amountAdjustments": -2394.0
       },
       {
         "stateCode": "PR",
-        "amountNet": 459360.35,
-        "amountGross": 462989.35,
+        "amountNet": 460799.44,
+        "amountGross": 464428.44,
         "amountAdjustments": -3629.0
       },
       {
         "stateCode": "MA",
-        "amountNet": 283104.31,
-        "amountGross": 285851.31,
+        "amountNet": 293094.36,
+        "amountGross": 295841.36,
         "amountAdjustments": -2747.0
       },
       {
         "stateCode": "CE",
-        "amountNet": 257667.93,
-        "amountGross": 267108.93,
+        "amountNet": 259677.18,
+        "amountGross": 269118.18,
         "amountAdjustments": -9441.0
       },
       {
@@ -145,45 +145,33 @@
       },
       {
         "stateCode": "SC",
-        "amountNet": 212514.87,
-        "amountGross": 217597.44,
+        "amountNet": 213133.87,
+        "amountGross": 218216.44,
         "amountAdjustments": -5082.57
       },
       {
-        "stateCode": "RR",
-        "amountNet": 190144.06,
-        "amountGross": 197888.22,
-        "amountAdjustments": -7744.16
+        "stateCode": "PI",
+        "amountNet": 192392.94,
+        "amountGross": 194739.94,
+        "amountAdjustments": -2347.0
       }
     ],
     "concentrationTop10": {
-      "amountNet": 514779.75,
-      "percent": 6.53
+      "amountNet": 516586.86,
+      "percent": 6.46
     },
     "averages": {
-      "perEntityWithSpending": 16555.77,
-      "perRecord": 1130.31
+      "perEntityWithSpending": 16731.8,
+      "perRecord": 1135.57
     },
     "dailyTotals": {
-      "referenceDate": "2026-11-24",
-      "amountNet": 8500.0,
-      "previousAmountNet": 4526.04,
-      "deltaAmountNet": 3973.96,
-      "deltaPercent": 87.8,
-      "deltaDirection": "up",
+      "referenceDate": "2026-12-01",
+      "amountNet": 9900.0,
+      "previousAmountNet": 13673.21,
+      "deltaAmountNet": -3773.21,
+      "deltaPercent": -27.6,
+      "deltaDirection": "down",
       "trend7d": [
-        {
-          "date": "2026-11-10",
-          "amountNet": 17500.0
-        },
-        {
-          "date": "2026-11-11",
-          "amountNet": 20540.0
-        },
-        {
-          "date": "2026-11-13",
-          "amountNet": 2730.0
-        },
         {
           "date": "2026-11-17",
           "amountNet": 8700.0
@@ -199,27 +187,39 @@
         {
           "date": "2026-11-24",
           "amountNet": 8500.0
+        },
+        {
+          "date": "2026-11-25",
+          "amountNet": 1180.0
+        },
+        {
+          "date": "2026-11-26",
+          "amountNet": 13673.21
+        },
+        {
+          "date": "2026-12-01",
+          "amountNet": 9900.0
         }
       ]
     },
     "dailyTopExpense": {
-      "referenceDate": "2026-11-24",
+      "referenceDate": "2026-12-01",
       "entity": {
-        "id": 220699,
-        "name": "Castro Neto",
-        "stateCode": "PI",
-        "party": "MDB",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/220699.jpg",
+        "id": 160510,
+        "name": "Luis Tibé",
+        "stateCode": "MG",
+        "party": "AVANTE",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/160510.jpg",
         "amountNet": 0.0,
         "amountGross": 0.0,
         "amountAdjustments": 0.0
       },
-      "amountNet": 8500.0,
-      "category": "ESCRITORIO",
-      "expenseType": "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.",
-      "supplier": "A4 VIGILANCIA E SEGURANCA PATRIMONIAL LTDA",
-      "documentType": "0",
-      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/3560/2026/8185049.pdf"
+      "amountNet": 9900.0,
+      "category": "DESLOCAMENTO",
+      "expenseType": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
+      "supplier": "ESTRELA LOGISTICA LTDA",
+      "documentType": "1",
+      "documentUrl": "https://www.camara.leg.br/cota-parlamentar/documentos/publ/2412/2026/8186747.pdf"
     }
   }
 }
