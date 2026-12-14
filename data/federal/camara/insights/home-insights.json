@@ -2,8 +2,8 @@
   "meta": {
     "scope": "federal/camara",
     "type": "home-insights",
-    "generatedAt": "2026-12-13T18:24:50.975778Z",
-    "freshUntil": "2026-12-14T18:24:50.975778Z",
+    "generatedAt": "2026-12-14T19:29:56.252376Z",
+    "freshUntil": "2026-12-15T19:29:56.252376Z",
     "schemaVersion": "1.0.0"
   },
   "items": [
@@ -19,17 +19,17 @@
       "enabled": true,
       "priority": 100,
       "weight": 1.0,
-      "generatedAt": "2026-12-13T18:24:50.975778Z",
-      "freshUntil": "2026-12-14T18:24:50.975778Z",
+      "generatedAt": "2026-12-14T19:29:56.252376Z",
+      "freshUntil": "2026-12-15T19:29:56.252376Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 851421881.49,
+        "amount": 851504759.39,
         "currency": "BRL"
       },
       "tags": [
         "Dados federais"
       ],
-      "referenceDate": "737127 lançamentos no período",
+      "referenceDate": "737337 lançamentos no período",
       "variationText": "Base: 544 • Com gasto: 540 • Sem gasto: 4"
     },
     {
@@ -44,8 +44,8 @@
       "enabled": true,
       "priority": 95,
       "weight": 0.95,
-      "generatedAt": "2026-12-13T18:24:50.975778Z",
-      "freshUntil": "2026-12-14T18:24:50.975778Z",
+      "generatedAt": "2026-12-14T19:29:56.252376Z",
+      "freshUntil": "2026-12-15T19:29:56.252376Z",
       "qualityScore": 1.0,
       "entity": {
         "id": 224117,
@@ -74,19 +74,19 @@
       "enabled": true,
       "priority": 92,
       "weight": 0.9,
-      "generatedAt": "2026-12-13T18:24:50.975778Z",
-      "freshUntil": "2026-12-14T18:24:50.975778Z",
+      "generatedAt": "2026-12-14T19:29:56.252376Z",
+      "freshUntil": "2026-12-15T19:29:56.252376Z",
       "qualityScore": 1.0,
       "left": {
         "amount": 23156059.01,
         "currency": "BRL"
       },
       "right": {
-        "amount": 851421881.49,
+        "amount": 851504759.39,
         "currency": "BRL"
       },
       "delta": {
-        "amount": -828265822.48,
+        "amount": -828348700.38,
         "percent": 2.72,
         "direction": "up"
       },
@@ -108,17 +108,17 @@
       "enabled": true,
       "priority": 90,
       "weight": 0.88,
-      "generatedAt": "2026-12-13T18:24:50.975778Z",
-      "freshUntil": "2026-12-14T18:24:50.975778Z",
+      "generatedAt": "2026-12-14T19:29:56.252376Z",
+      "freshUntil": "2026-12-15T19:29:56.252376Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 1084.11,
+        "amount": 1865.34,
         "currency": "BRL"
       },
       "tags": [
         "Movimento do dia"
       ],
-      "referenceDate": "2026-12-10",
+      "referenceDate": "2026-12-11",
       "variationText": "Base: 544 • Com gasto: 540"
     },
     {
@@ -128,28 +128,28 @@
       "period": "day",
       "tag": "MAIOR GASTO DO DIA",
       "title": "Maior gasto no dia mais recente",
-      "context": "Maior despesa líquida no dia 10/12/2026.",
+      "context": "Maior despesa líquida no dia 11/12/2026.",
       "source": "Nível federal • Deputados federais",
       "enabled": true,
       "priority": 89,
       "weight": 0.86,
-      "generatedAt": "2026-12-13T18:24:50.975778Z",
-      "freshUntil": "2026-12-14T18:24:50.975778Z",
+      "generatedAt": "2026-12-14T19:29:56.252376Z",
+      "freshUntil": "2026-12-15T19:29:56.252376Z",
       "qualityScore": 1.0,
       "entity": {
-        "id": 220642,
-        "name": "Delegado Bruno Lima",
-        "party": "PODE",
-        "stateCode": "SP",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/220642.jpg",
-        "subtitle": "Deputado federal • PODE/SP"
+        "id": 92699,
+        "name": "Fernando Monteiro",
+        "party": "PSD",
+        "stateCode": "PE",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/92699.jpg",
+        "subtitle": "Deputado federal • PSD/PE"
       },
       "value": {
-        "amount": 479.76,
+        "amount": 450.0,
         "currency": "BRL"
       },
-      "referenceDate": "2026-12-10",
-      "variationText": "Fornecedor: POSTO DE COMBUSTIVEL GUERREIRINHO LTDA"
+      "referenceDate": "2026-12-11",
+      "variationText": "Fornecedor: POSTO TORRE COMERCIO DE COMBUSTIVEL LTDA"
     },
     {
       "id": "federal-deputies-day-vs-previous-day",
@@ -163,27 +163,27 @@
       "enabled": true,
       "priority": 85,
       "weight": 0.82,
-      "generatedAt": "2026-12-13T18:24:50.975778Z",
-      "freshUntil": "2026-12-14T18:24:50.975778Z",
+      "generatedAt": "2026-12-14T19:29:56.252376Z",
+      "freshUntil": "2026-12-15T19:29:56.252376Z",
       "qualityScore": 1.0,
       "left": {
-        "amount": 1084.11,
+        "amount": 1865.34,
         "currency": "BRL"
       },
       "right": {
-        "amount": 49715.83,
+        "amount": 12280.82,
         "currency": "BRL"
       },
       "delta": {
-        "amount": -48631.72,
-        "percent": -97.82,
+        "amount": -10415.48,
+        "percent": -84.81,
         "direction": "down"
       },
       "tags": [
         "Variação diária"
       ],
-      "referenceDate": "2026-12-10",
-      "variationText": "Dia anterior: R$ 49.715,83"
+      "referenceDate": "2026-12-11",
+      "variationText": "Dia anterior: R$ 12.280,82"
     },
     {
       "id": "federal-deputies-mandate-top-category",
@@ -197,8 +197,8 @@
       "enabled": true,
       "priority": 82,
       "weight": 0.78,
-      "generatedAt": "2026-12-13T18:24:50.975778Z",
-      "freshUntil": "2026-12-14T18:24:50.975778Z",
+      "generatedAt": "2026-12-14T19:29:56.252376Z",
+      "freshUntil": "2026-12-15T19:29:56.252376Z",
       "qualityScore": 1.0,
       "value": {
         "amount": 333286060.49,
@@ -222,11 +222,11 @@
       "enabled": true,
       "priority": 80,
       "weight": 0.76,
-      "generatedAt": "2026-12-13T18:24:50.975778Z",
-      "freshUntil": "2026-12-14T18:24:50.975778Z",
+      "generatedAt": "2026-12-14T19:29:56.252376Z",
+      "freshUntil": "2026-12-15T19:29:56.252376Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 105455292.69,
+        "amount": 105468879.1,
         "currency": "BRL"
       },
       "tags": [
@@ -247,18 +247,18 @@
       "enabled": true,
       "priority": 78,
       "weight": 0.72,
-      "generatedAt": "2026-12-13T18:24:50.975778Z",
-      "freshUntil": "2026-12-14T18:24:50.975778Z",
+      "generatedAt": "2026-12-14T19:29:56.252376Z",
+      "freshUntil": "2026-12-15T19:29:56.252376Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 1576707.19,
+        "amount": 1576860.67,
         "currency": "BRL"
       },
       "tags": [
         "Média por agente"
       ],
       "referenceDate": "540 deputados com gasto no período",
-      "variationText": "Montante: R$ 851.421.881,49"
+      "variationText": "Montante: R$ 851.504.759,39"
     },
     {
       "id": "federal-deputies-day-top-share",
@@ -272,27 +272,27 @@
       "enabled": true,
       "priority": 74,
       "weight": 0.68,
-      "generatedAt": "2026-12-13T18:24:50.975778Z",
-      "freshUntil": "2026-12-14T18:24:50.975778Z",
+      "generatedAt": "2026-12-14T19:29:56.252376Z",
+      "freshUntil": "2026-12-15T19:29:56.252376Z",
       "qualityScore": 1.0,
       "left": {
-        "amount": 479.76,
+        "amount": 450.0,
         "currency": "BRL"
       },
       "right": {
-        "amount": 1084.11,
+        "amount": 1865.34,
         "currency": "BRL"
       },
       "delta": {
-        "amount": -604.35,
-        "percent": 44.25,
+        "amount": -1415.34,
+        "percent": 24.12,
         "direction": "down"
       },
       "tags": [
         "Peso do maior gasto no dia"
       ],
-      "referenceDate": "2026-12-10",
-      "variationText": "Valor líder: R$ 479,76"
+      "referenceDate": "2026-12-11",
+      "variationText": "Valor líder: R$ 450,00"
     },
     {
       "id": "federal-deputies-rolling7d-trend",
@@ -306,51 +306,51 @@
       "enabled": true,
       "priority": 72,
       "weight": 0.66,
-      "generatedAt": "2026-12-13T18:24:50.975778Z",
-      "freshUntil": "2026-12-14T18:24:50.975778Z",
+      "generatedAt": "2026-12-14T19:29:56.252376Z",
+      "freshUntil": "2026-12-15T19:29:56.252376Z",
       "qualityScore": 1.0,
       "tags": [
         "Totais diários"
       ],
       "series": [
         {
-          "date": "2026-12-04",
-          "amount": 43015.5,
-          "currency": "BRL"
-        },
-        {
           "date": "2026-12-05",
-          "amount": 16547.27,
+          "amount": 18434.49,
           "currency": "BRL"
         },
         {
           "date": "2026-12-06",
-          "amount": 10377.69,
+          "amount": 12251.82,
           "currency": "BRL"
         },
         {
           "date": "2026-12-07",
-          "amount": 94517.14,
+          "amount": 101975.83,
           "currency": "BRL"
         },
         {
           "date": "2026-12-08",
-          "amount": 22358.97,
+          "amount": 30700.03,
           "currency": "BRL"
         },
         {
           "date": "2026-12-09",
-          "amount": 49715.83,
+          "amount": 57790.81,
           "currency": "BRL"
         },
         {
           "date": "2026-12-10",
-          "amount": 1084.11,
+          "amount": 12280.82,
+          "currency": "BRL"
+        },
+        {
+          "date": "2026-12-11",
+          "amount": 1865.34,
           "currency": "BRL"
         }
       ],
-      "referenceDate": "2026-12-10",
-      "variationText": "Janela 7d: R$ 237.616,51"
+      "referenceDate": "2026-12-11",
+      "variationText": "Janela 7d: R$ 235.299,14"
     }
   ]
 }
