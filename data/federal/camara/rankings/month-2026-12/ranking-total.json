@@ -3,10 +3,20 @@
     "scope": "federal/camara",
     "type": "ranking-total",
     "period": "month-2026-12",
-    "generatedAt": "2026-12-16T14:30:56.974802Z",
+    "generatedAt": "2026-12-18T09:45:41.430629Z",
     "schemaVersion": "1.0.0"
   },
   "top": [
+    {
+      "id": 220707,
+      "name": "Amanda Gentil",
+      "stateCode": "MA",
+      "party": "PP",
+      "amountNet": 201100.0,
+      "amountGross": 201100.0,
+      "amountAdjustments": 0.0,
+      "recordsCount": 2
+    },
     {
       "id": 178908,
       "name": "Delegado Éder Mauro",
@@ -32,10 +42,10 @@
       "name": "Roberto Monteiro Pai",
       "stateCode": "RJ",
       "party": "PL",
-      "amountNet": 101129.0,
-      "amountGross": 101129.0,
+      "amountNet": 101249.0,
+      "amountGross": 101249.0,
       "amountAdjustments": 0.0,
-      "recordsCount": 9
+      "recordsCount": 10
     },
     {
       "id": 220592,
@@ -48,14 +58,24 @@
       "recordsCount": 9
     },
     {
+      "id": 204395,
+      "name": "Pedro Lupion",
+      "stateCode": "PR",
+      "party": "REPUBLICANOS",
+      "amountNet": 90200.0,
+      "amountGross": 90200.0,
+      "amountAdjustments": 0.0,
+      "recordsCount": 1
+    },
+    {
       "id": 220616,
       "name": "Luciano Vieira",
       "stateCode": "RJ",
       "party": "PSDB",
-      "amountNet": 81600.0,
-      "amountGross": 81600.0,
+      "amountNet": 81800.0,
+      "amountGross": 81800.0,
       "amountAdjustments": 0.0,
-      "recordsCount": 9
+      "recordsCount": 10
     },
     {
       "id": 225846,
@@ -68,44 +88,24 @@
       "recordsCount": 4
     },
     {
+      "id": 204388,
+      "name": "Bibo Nunes",
+      "stateCode": "RS",
+      "party": "PL",
+      "amountNet": 61315.72,
+      "amountGross": 61315.72,
+      "amountAdjustments": 0.0,
+      "recordsCount": 11
+    },
+    {
       "id": 204360,
       "name": "Silvia Cristina",
       "stateCode": "RO",
       "party": "PP",
-      "amountNet": 60857.3,
-      "amountGross": 60857.3,
+      "amountNet": 61118.25,
+      "amountGross": 61118.25,
       "amountAdjustments": 0.0,
-      "recordsCount": 5
-    },
-    {
-      "id": 220568,
-      "name": "Gustavo Gayer",
-      "stateCode": "GO",
-      "party": "PL",
-      "amountNet": 52500.0,
-      "amountGross": 52500.0,
-      "amountAdjustments": 0.0,
-      "recordsCount": 1
-    },
-    {
-      "id": 74581,
-      "name": "Gilmar Machado",
-      "stateCode": "MG",
-      "party": "PT",
-      "amountNet": 50955.28,
-      "amountGross": 50955.28,
-      "amountAdjustments": 0.0,
-      "recordsCount": 10
-    },
-    {
-      "id": 220599,
-      "name": "Marcelo Crivella",
-      "stateCode": "RJ",
-      "party": "REPUBLICANOS",
-      "amountNet": 50948.5,
-      "amountGross": 50948.5,
-      "amountAdjustments": 0.0,
-      "recordsCount": 10
+      "recordsCount": 6
     }
   ],
   "bottom": [
@@ -140,16 +140,6 @@
       "recordsCount": 1
     },
     {
-      "id": 160604,
-      "name": "Pedro Uczai",
-      "stateCode": "SC",
-      "party": "PT",
-      "amountNet": 94.66,
-      "amountGross": 94.66,
-      "amountAdjustments": 0.0,
-      "recordsCount": 1
-    },
-    {
       "id": 204518,
       "name": "Dr. Frederico",
       "stateCode": "MG",
@@ -160,10 +150,10 @@
       "recordsCount": 1
     },
     {
-      "id": 204559,
-      "name": "Zé Neto",
-      "stateCode": "BA",
-      "party": "PT",
+      "id": 160640,
+      "name": "Eros Biondini",
+      "stateCode": "MG",
+      "party": "PL",
       "amountNet": 100.0,
       "amountGross": 100.0,
       "amountAdjustments": 0.0,
@@ -180,32 +170,42 @@
       "recordsCount": 1
     },
     {
-      "id": 220637,
-      "name": "Marina Silva",
-      "stateCode": "SP",
-      "party": "REDE",
-      "amountNet": 117.06,
-      "amountGross": 117.06,
-      "amountAdjustments": 0.0,
-      "recordsCount": 1
-    },
-    {
-      "id": 160558,
-      "name": "Paulo Freire Costa",
-      "stateCode": "SP",
-      "party": "PL",
-      "amountNet": 123.26,
-      "amountGross": 123.26,
-      "amountAdjustments": 0.0,
-      "recordsCount": 1
-    },
-    {
       "id": 204506,
       "name": "Marcos Pereira",
       "stateCode": "SP",
       "party": "REPUBLICANOS",
       "amountNet": 127.78,
       "amountGross": 127.78,
+      "amountAdjustments": 0.0,
+      "recordsCount": 1
+    },
+    {
+      "id": 178943,
+      "name": "Marcos Soares",
+      "stateCode": "RJ",
+      "party": "PSDB",
+      "amountNet": 172.72,
+      "amountGross": 172.72,
+      "amountAdjustments": 0.0,
+      "recordsCount": 1
+    },
+    {
+      "id": 204485,
+      "name": "Luiz Carlos Motta",
+      "stateCode": "SP",
+      "party": "PL",
+      "amountNet": 191.84,
+      "amountGross": 191.84,
+      "amountAdjustments": 0.0,
+      "recordsCount": 1
+    },
+    {
+      "id": 220654,
+      "name": "Delegado Paulo Bilynskyj",
+      "stateCode": "SP",
+      "party": "PL",
+      "amountNet": 199.67,
+      "amountGross": 199.67,
       "amountAdjustments": 0.0,
       "recordsCount": 1
     }
