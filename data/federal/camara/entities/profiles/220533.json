@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220533,
-    "generatedAt": "2026-12-21T10:45:45.777838Z",
+    "generatedAt": "2026-12-22T10:23:53.775275Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "prof-reginaldo-veras"
   },
   "mandateTotals": {
-    "amountNet": 1429163.75,
-    "amountGross": 1429163.75,
-    "amountAdjustments": 0.0,
+    "amountNet": 1391425.82,
+    "amountGross": 1410294.79,
+    "amountAdjustments": -18868.97,
     "recordsCount": 988,
     "byCategoryNet": {
       "ALIMENTACAO": 25259.05,
-      "COMBUSTIVEL": 96436.04,
+      "COMBUSTIVEL": 95906.92,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 9086.44,
       "DESLOCAMENTO": 309616.1,
       "DIVULGACAO": 509420.56,
-      "ESCRITORIO": 479345.56,
+      "ESCRITORIO": 442136.75,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 25259.05,
-      "COMBUSTIVEL": 96436.04,
+      "COMBUSTIVEL": 96171.48,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 9086.44,
       "DESLOCAMENTO": 309616.1,
       "DIVULGACAO": 509420.56,
-      "ESCRITORIO": 479345.56,
+      "ESCRITORIO": 460741.16,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -264.56,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -18604.41,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 147137.82,
     "2024": 434408.1,
     "2025": 419635.66,
-    "2026": 427982.17
+    "2026": 390244.24
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 18439.83,
     "2026-10": 53575.65,
     "2026-11": 33982.62,
-    "2026-12": 18868.96
+    "2026-12": -18868.97
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 509420.56,
-    "percent": 35.64
+    "percent": 36.61
   }
 }

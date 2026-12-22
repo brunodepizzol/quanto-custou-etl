@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 92776,
-    "generatedAt": "2026-12-21T10:45:45.664614Z",
+    "generatedAt": "2026-12-22T10:23:53.660205Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "stefano-aguiar"
   },
   "mandateTotals": {
-    "amountNet": 1937622.84,
-    "amountGross": 1941926.33,
-    "amountAdjustments": -4303.49,
+    "amountNet": 1937000.18,
+    "amountGross": 1941615.0,
+    "amountAdjustments": -4614.82,
     "recordsCount": 1591,
     "byCategoryNet": {
       "ALIMENTACAO": 9467.62,
-      "COMBUSTIVEL": 101679.96,
+      "COMBUSTIVEL": 101057.3,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 58871.06,
       "DESLOCAMENTO": 714003.08,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 9467.62,
-      "COMBUSTIVEL": 101679.96,
+      "COMBUSTIVEL": 101368.63,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 58871.06,
       "DESLOCAMENTO": 718306.57,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -311.33,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -4303.49,
@@ -57,7 +57,7 @@
     "2023": 508448.61,
     "2024": 514645.54,
     "2025": 488381.91,
-    "2026": 426146.78
+    "2026": 425524.12
   },
   "monthTotals": {
     "2023-01": 12548.19,
@@ -107,11 +107,11 @@
     "2026-09": 24175.84,
     "2026-10": 48862.35,
     "2026-11": 47675.34,
-    "2026-12": 311.33
+    "2026-12": -311.33
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 714003.08,
-    "percent": 36.85
+    "percent": 36.86
   }
 }

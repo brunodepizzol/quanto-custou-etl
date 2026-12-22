@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 178927,
-    "generatedAt": "2026-12-21T10:45:45.711546Z",
+    "generatedAt": "2026-12-22T10:23:53.711033Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,24 +15,24 @@
     "slug": "aliel-machado"
   },
   "mandateTotals": {
-    "amountNet": 1990658.4,
-    "amountGross": 2010399.54,
-    "amountAdjustments": -19741.14,
-    "recordsCount": 1949,
+    "amountNet": 1987583.92,
+    "amountGross": 2009362.3,
+    "amountAdjustments": -21778.38,
+    "recordsCount": 1950,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 186282.04,
+      "COMBUSTIVEL": 184207.56,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 787379.46,
-      "DIVULGACAO": 691476.68,
+      "DIVULGACAO": 690476.68,
       "ESCRITORIO": 275742.68,
       "HOSPEDAGEM": 49777.54,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 186282.04,
+      "COMBUSTIVEL": 185244.8,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 807120.6,
@@ -43,11 +43,11 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1037.24,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -19741.14,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -1000.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 540805.15,
     "2024": 530189.06,
     "2025": 525107.64,
-    "2026": 394556.55
+    "2026": 391482.07
   },
   "monthTotals": {
     "2023-01": 3020.0,
@@ -107,11 +107,11 @@
     "2026-09": 15005.52,
     "2026-10": 59007.67,
     "2026-11": 26936.31,
-    "2026-12": 1037.24
+    "2026-12": -2037.24
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 787379.46,
-    "percent": 39.55
+    "percent": 39.61
   }
 }

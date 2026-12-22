@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204464,
-    "generatedAt": "2026-12-21T10:45:45.743868Z",
+    "generatedAt": "2026-12-22T10:23:53.745998Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "talíria-petrone"
   },
   "mandateTotals": {
-    "amountNet": 1560968.31,
-    "amountGross": 1691634.01,
-    "amountAdjustments": -130665.7,
+    "amountNet": 1559404.49,
+    "amountGross": 1690852.1,
+    "amountAdjustments": -131447.61,
     "recordsCount": 2044,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 49936.45,
+      "COMBUSTIVEL": 48372.63,
       "CONSULTORIA_SERVICOS": 8358.14,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 642291.22,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 49936.45,
+      "COMBUSTIVEL": 49154.54,
       "CONSULTORIA_SERVICOS": 8358.14,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 772956.92,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -781.91,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -130665.7,
@@ -57,7 +57,7 @@
     "2023": 413108.3,
     "2024": 496119.18,
     "2025": 447543.15,
-    "2026": 204197.68
+    "2026": 202633.86
   },
   "monthTotals": {
     "2023-01": 8918.25,
@@ -107,11 +107,11 @@
     "2026-09": 5249.89,
     "2026-10": 20862.46,
     "2026-11": 6227.12,
-    "2026-12": 781.91
+    "2026-12": -781.91
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 642291.22,
-    "percent": 41.15
+    "percent": 41.19
   }
 }

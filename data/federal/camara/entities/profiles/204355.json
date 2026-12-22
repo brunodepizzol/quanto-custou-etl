@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204355,
-    "generatedAt": "2026-12-21T10:45:45.724444Z",
+    "generatedAt": "2026-12-22T10:23:53.725355Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "da-vitoria"
   },
   "mandateTotals": {
-    "amountNet": 1864633.93,
-    "amountGross": 1946361.58,
-    "amountAdjustments": -81727.65,
+    "amountNet": 1858617.91,
+    "amountGross": 1943353.57,
+    "amountAdjustments": -84735.66,
     "recordsCount": 1403,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 209658.71,
+      "COMBUSTIVEL": 203642.69,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 28854.64,
       "DESLOCAMENTO": 620594.54,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 209658.71,
+      "COMBUSTIVEL": 206650.7,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 28854.64,
       "DESLOCAMENTO": 702322.19,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -3008.01,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -81727.65,
@@ -57,7 +57,7 @@
     "2023": 453342.26,
     "2024": 512298.52,
     "2025": 526716.85,
-    "2026": 372276.3
+    "2026": 366260.28
   },
   "monthTotals": {
     "2023-01": 11363.33,
@@ -107,11 +107,11 @@
     "2026-09": 33320.96,
     "2026-10": 28599.9,
     "2026-11": 6772.59,
-    "2026-12": 3008.01
+    "2026-12": -3008.01
   },
   "topCategory": {
     "category": "ESCRITORIO",
     "amountNet": 836603.24,
-    "percent": 44.87
+    "percent": 45.01
   }
 }

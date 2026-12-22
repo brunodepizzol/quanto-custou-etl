@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220666,
-    "generatedAt": "2026-12-21T10:45:45.820404Z",
+    "generatedAt": "2026-12-22T10:23:53.829438Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,39 +15,39 @@
     "slug": "coronel-meira"
   },
   "mandateTotals": {
-    "amountNet": 1990590.7,
-    "amountGross": 1999761.92,
-    "amountAdjustments": -9171.22,
+    "amountNet": 1923480.3,
+    "amountGross": 1966206.72,
+    "amountAdjustments": -42726.42,
     "recordsCount": 1929,
     "byCategoryNet": {
       "ALIMENTACAO": 8261.21,
-      "COMBUSTIVEL": 155232.0,
+      "COMBUSTIVEL": 153851.6,
       "CONSULTORIA_SERVICOS": 19000.0,
       "CORREIOS_TELEFONIA": 14878.13,
       "DESLOCAMENTO": 323400.64,
-      "DIVULGACAO": 1028248.3,
+      "DIVULGACAO": 962518.3,
       "ESCRITORIO": 342083.65,
       "HOSPEDAGEM": 99486.77,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 8261.21,
-      "COMBUSTIVEL": 155232.0,
+      "COMBUSTIVEL": 154541.8,
       "CONSULTORIA_SERVICOS": 19000.0,
       "CORREIOS_TELEFONIA": 14878.13,
       "DESLOCAMENTO": 332571.86,
-      "DIVULGACAO": 1028248.3,
+      "DIVULGACAO": 995383.3,
       "ESCRITORIO": 342083.65,
       "HOSPEDAGEM": 99486.77,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -690.2,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -9171.22,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -32865.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 538461.12,
     "2024": 586393.78,
     "2025": 535219.35,
-    "2026": 330516.45
+    "2026": 263406.05
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 12192.43,
     "2026-10": 33532.54,
     "2026-11": 4963.6,
-    "2026-12": 33555.2
+    "2026-12": -33555.2
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 1028248.3,
-    "percent": 51.66
+    "amountNet": 962518.3,
+    "percent": 50.04
   }
 }

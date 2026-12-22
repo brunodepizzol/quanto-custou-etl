@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160640,
-    "generatedAt": "2026-12-21T10:45:45.696240Z",
+    "generatedAt": "2026-12-22T10:23:53.694324Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "eros-biondini"
   },
   "mandateTotals": {
-    "amountNet": 1560117.15,
-    "amountGross": 1631934.87,
-    "amountAdjustments": -71817.72,
+    "amountNet": 1559917.15,
+    "amountGross": 1631834.87,
+    "amountAdjustments": -71917.72,
     "recordsCount": 1802,
     "byCategoryNet": {
       "ALIMENTACAO": 371.6,
-      "COMBUSTIVEL": 213534.01,
+      "COMBUSTIVEL": 213334.01,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 17143.25,
       "DESLOCAMENTO": 744126.37,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 371.6,
-      "COMBUSTIVEL": 213534.01,
+      "COMBUSTIVEL": 213434.01,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 17143.25,
       "DESLOCAMENTO": 803474.09,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -100.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -59347.72,
@@ -57,7 +57,7 @@
     "2023": 351424.82,
     "2024": 454632.76,
     "2025": 477616.78,
-    "2026": 276442.79
+    "2026": 276242.79
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,7 +107,7 @@
     "2026-09": 21524.65,
     "2026-10": 20319.77,
     "2026-11": 2866.77,
-    "2026-12": 100.0
+    "2026-12": -100.0
   },
   "topCategory": {
     "category": "DESLOCAMENTO",

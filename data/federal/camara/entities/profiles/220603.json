@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220603,
-    "generatedAt": "2026-12-21T10:45:45.799595Z",
+    "generatedAt": "2026-12-22T10:23:53.807535Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "dani-cunha"
   },
   "mandateTotals": {
-    "amountNet": 1899039.49,
-    "amountGross": 2070835.03,
-    "amountAdjustments": -171795.54,
+    "amountNet": 1897818.59,
+    "amountGross": 2070224.58,
+    "amountAdjustments": -172405.99,
     "recordsCount": 2778,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 362117.37,
+      "COMBUSTIVEL": 360896.47,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 20967.52,
       "DESLOCAMENTO": 552824.96,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 362117.37,
+      "COMBUSTIVEL": 361506.92,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 20967.52,
       "DESLOCAMENTO": 724620.5,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -610.45,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -171795.54,
@@ -57,7 +57,7 @@
     "2023": 489275.08,
     "2024": 507886.27,
     "2025": 498657.99,
-    "2026": 403220.15
+    "2026": 401999.25
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 29717.81,
     "2026-10": 32105.48,
     "2026-11": 23804.22,
-    "2026-12": 610.45
+    "2026-12": -610.45
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 552824.96,
-    "percent": 29.11
+    "percent": 29.13
   }
 }

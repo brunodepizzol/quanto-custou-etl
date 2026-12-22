@@ -2,8 +2,8 @@
   "meta": {
     "scope": "federal/camara",
     "type": "home-insights",
-    "generatedAt": "2026-12-21T10:45:45.320161Z",
-    "freshUntil": "2026-12-22T10:45:45.320161Z",
+    "generatedAt": "2026-12-22T10:23:53.236247Z",
+    "freshUntil": "2026-12-23T10:23:53.236247Z",
     "schemaVersion": "1.0.0"
   },
   "items": [
@@ -19,17 +19,17 @@
       "enabled": true,
       "priority": 100,
       "weight": 1.0,
-      "generatedAt": "2026-12-21T10:45:45.320161Z",
-      "freshUntil": "2026-12-22T10:45:45.320161Z",
+      "generatedAt": "2026-12-22T10:23:53.236247Z",
+      "freshUntil": "2026-12-23T10:23:53.236247Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 853871287.89,
+        "amount": 846941621.51,
         "currency": "BRL"
       },
       "tags": [
         "Dados federais"
       ],
-      "referenceDate": "738791 lançamentos no período",
+      "referenceDate": "738961 lançamentos no período",
       "variationText": "Base: 544 • Com gasto: 540 • Sem gasto: 4"
     },
     {
@@ -44,8 +44,8 @@
       "enabled": true,
       "priority": 95,
       "weight": 0.95,
-      "generatedAt": "2026-12-21T10:45:45.320161Z",
-      "freshUntil": "2026-12-22T10:45:45.320161Z",
+      "generatedAt": "2026-12-22T10:23:53.236247Z",
+      "freshUntil": "2026-12-23T10:23:53.236247Z",
       "qualityScore": 1.0,
       "entity": {
         "id": 224117,
@@ -56,7 +56,7 @@
         "subtitle": "Deputado federal • REPUBLICANOS/RR"
       },
       "value": {
-        "amount": 2423616.41,
+        "amount": 2422861.73,
         "currency": "BRL"
       },
       "referenceDate": "Deputado com maior gasto no mandato",
@@ -74,27 +74,27 @@
       "enabled": true,
       "priority": 92,
       "weight": 0.9,
-      "generatedAt": "2026-12-21T10:45:45.320161Z",
-      "freshUntil": "2026-12-22T10:45:45.320161Z",
+      "generatedAt": "2026-12-22T10:23:53.236247Z",
+      "freshUntil": "2026-12-23T10:23:53.236247Z",
       "qualityScore": 1.0,
       "left": {
-        "amount": 23317320.56,
+        "amount": 23074134.08,
         "currency": "BRL"
       },
       "right": {
-        "amount": 853871287.89,
+        "amount": 846941621.51,
         "currency": "BRL"
       },
       "delta": {
-        "amount": -830553967.33,
-        "percent": 2.73,
+        "amount": -823867487.43,
+        "percent": 2.72,
         "direction": "up"
       },
       "tags": [
         "Top 10 deputados"
       ],
       "referenceDate": "540 deputados com gasto no período",
-      "variationText": "Montante Top 10: R$ 23.317.320,56"
+      "variationText": "Montante Top 10: R$ 23.074.134,08"
     },
     {
       "id": "federal-deputies-day-total-amount",
@@ -108,17 +108,17 @@
       "enabled": true,
       "priority": 90,
       "weight": 0.88,
-      "generatedAt": "2026-12-21T10:45:45.320161Z",
-      "freshUntil": "2026-12-22T10:45:45.320161Z",
+      "generatedAt": "2026-12-22T10:23:53.236247Z",
+      "freshUntil": "2026-12-23T10:23:53.236247Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 954.8,
+        "amount": -12131.11,
         "currency": "BRL"
       },
       "tags": [
         "Movimento do dia"
       ],
-      "referenceDate": "2026-12-18",
+      "referenceDate": "2026-12-21",
       "variationText": "Base: 544 • Com gasto: 540"
     },
     {
@@ -128,28 +128,28 @@
       "period": "day",
       "tag": "MAIOR GASTO DO DIA",
       "title": "Maior gasto no dia mais recente",
-      "context": "Maior despesa líquida no dia 18/12/2026.",
+      "context": "Maior despesa líquida no dia 21/12/2026.",
       "source": "Nível federal • Deputados federais",
       "enabled": true,
       "priority": 89,
       "weight": 0.86,
-      "generatedAt": "2026-12-21T10:45:45.320161Z",
-      "freshUntil": "2026-12-22T10:45:45.320161Z",
+      "generatedAt": "2026-12-22T10:23:53.236247Z",
+      "freshUntil": "2026-12-23T10:23:53.236247Z",
       "qualityScore": 1.0,
       "entity": {
-        "id": 178835,
-        "name": "Afonso Motta",
-        "party": "PDT",
-        "stateCode": "RS",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/178835.jpg",
-        "subtitle": "Deputado federal • PDT/RS"
+        "id": 220548,
+        "name": "Camila Jara",
+        "party": "PT",
+        "stateCode": "MS",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/220548.jpg",
+        "subtitle": "Deputado federal • PT/MS"
       },
       "value": {
-        "amount": 327.02,
+        "amount": -150.0,
         "currency": "BRL"
       },
-      "referenceDate": "2026-12-18",
-      "variationText": "Fornecedor: ABASTECEDORA DE COMBUSTIVEIS PILLON LTDA MATRIZ"
+      "referenceDate": "2026-12-21",
+      "variationText": "Fornecedor: 096 - MANGUEIRAL - CASCOL COMBUSTIVEIS PARA VEICULOS LTDA"
     },
     {
       "id": "federal-deputies-day-vs-previous-day",
@@ -163,27 +163,27 @@
       "enabled": true,
       "priority": 85,
       "weight": 0.82,
-      "generatedAt": "2026-12-21T10:45:45.320161Z",
-      "freshUntil": "2026-12-22T10:45:45.320161Z",
+      "generatedAt": "2026-12-22T10:23:53.236247Z",
+      "freshUntil": "2026-12-23T10:23:53.236247Z",
       "qualityScore": 1.0,
       "left": {
-        "amount": 954.8,
+        "amount": -12131.11,
         "currency": "BRL"
       },
       "right": {
-        "amount": 159962.95,
+        "amount": -1877.82,
         "currency": "BRL"
       },
       "delta": {
-        "amount": -159008.15,
-        "percent": -99.4,
+        "amount": -10253.29,
+        "percent": 0.0,
         "direction": "down"
       },
       "tags": [
         "Variação diária"
       ],
-      "referenceDate": "2026-12-18",
-      "variationText": "Dia anterior: R$ 159.962,95"
+      "referenceDate": "2026-12-21",
+      "variationText": "Dia anterior: R$ -1.877,82"
     },
     {
       "id": "federal-deputies-mandate-top-category",
@@ -197,18 +197,18 @@
       "enabled": true,
       "priority": 82,
       "weight": 0.78,
-      "generatedAt": "2026-12-21T10:45:45.320161Z",
-      "freshUntil": "2026-12-22T10:45:45.320161Z",
+      "generatedAt": "2026-12-22T10:23:53.236247Z",
+      "freshUntil": "2026-12-23T10:23:53.236247Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 335002414.13,
+        "amount": 330311259.1,
         "currency": "BRL"
       },
       "tags": [
         "DIVULGACAO"
       ],
       "referenceDate": "Participação no total do mandato",
-      "variationText": "Participação: 39,2%"
+      "variationText": "Participação: 39,0%"
     },
     {
       "id": "federal-deputies-mandate-top-state",
@@ -222,11 +222,11 @@
       "enabled": true,
       "priority": 80,
       "weight": 0.76,
-      "generatedAt": "2026-12-21T10:45:45.320161Z",
-      "freshUntil": "2026-12-22T10:45:45.320161Z",
+      "generatedAt": "2026-12-22T10:23:53.236247Z",
+      "freshUntil": "2026-12-23T10:23:53.236247Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 105696386.4,
+        "amount": 105015171.24,
         "currency": "BRL"
       },
       "tags": [
@@ -247,18 +247,18 @@
       "enabled": true,
       "priority": 78,
       "weight": 0.72,
-      "generatedAt": "2026-12-21T10:45:45.320161Z",
-      "freshUntil": "2026-12-22T10:45:45.320161Z",
+      "generatedAt": "2026-12-22T10:23:53.236247Z",
+      "freshUntil": "2026-12-23T10:23:53.236247Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 1581243.13,
+        "amount": 1568410.41,
         "currency": "BRL"
       },
       "tags": [
         "Média por agente"
       ],
       "referenceDate": "540 deputados com gasto no período",
-      "variationText": "Montante: R$ 853.871.287,89"
+      "variationText": "Montante: R$ 846.941.621,51"
     },
     {
       "id": "federal-deputies-day-top-share",
@@ -272,27 +272,27 @@
       "enabled": true,
       "priority": 74,
       "weight": 0.68,
-      "generatedAt": "2026-12-21T10:45:45.320161Z",
-      "freshUntil": "2026-12-22T10:45:45.320161Z",
+      "generatedAt": "2026-12-22T10:23:53.236247Z",
+      "freshUntil": "2026-12-23T10:23:53.236247Z",
       "qualityScore": 1.0,
       "left": {
-        "amount": 327.02,
+        "amount": -150.0,
         "currency": "BRL"
       },
       "right": {
-        "amount": 954.8,
+        "amount": -12131.11,
         "currency": "BRL"
       },
       "delta": {
-        "amount": -627.78,
-        "percent": 34.25,
-        "direction": "down"
+        "amount": 11981.11,
+        "percent": 0.0,
+        "direction": "up"
       },
       "tags": [
         "Peso do maior gasto no dia"
       ],
-      "referenceDate": "2026-12-18",
-      "variationText": "Valor líder: R$ 327,02"
+      "referenceDate": "2026-12-21",
+      "variationText": "Valor líder: R$ -150,00"
     },
     {
       "id": "federal-deputies-rolling7d-trend",
@@ -306,51 +306,51 @@
       "enabled": true,
       "priority": 72,
       "weight": 0.66,
-      "generatedAt": "2026-12-21T10:45:45.320161Z",
-      "freshUntil": "2026-12-22T10:45:45.320161Z",
+      "generatedAt": "2026-12-22T10:23:53.236247Z",
+      "freshUntil": "2026-12-23T10:23:53.236247Z",
       "qualityScore": 1.0,
       "tags": [
         "Totais diários"
       ],
       "series": [
         {
-          "date": "2026-12-12",
-          "amount": 33457.7,
-          "currency": "BRL"
-        },
-        {
-          "date": "2026-12-13",
-          "amount": 33797.67,
-          "currency": "BRL"
-        },
-        {
-          "date": "2026-12-14",
-          "amount": 228461.24,
-          "currency": "BRL"
-        },
-        {
           "date": "2026-12-15",
-          "amount": 380798.03,
+          "amount": -457042.32,
           "currency": "BRL"
         },
         {
           "date": "2026-12-16",
-          "amount": 60599.8,
+          "amount": -62892.3,
           "currency": "BRL"
         },
         {
           "date": "2026-12-17",
-          "amount": 159962.95,
+          "amount": -164984.36,
           "currency": "BRL"
         },
         {
           "date": "2026-12-18",
-          "amount": 954.8,
+          "amount": -15861.66,
+          "currency": "BRL"
+        },
+        {
+          "date": "2026-12-19",
+          "amount": -1167.27,
+          "currency": "BRL"
+        },
+        {
+          "date": "2026-12-20",
+          "amount": -1877.82,
+          "currency": "BRL"
+        },
+        {
+          "date": "2026-12-21",
+          "amount": -12131.11,
           "currency": "BRL"
         }
       ],
-      "referenceDate": "2026-12-18",
-      "variationText": "Janela 7d: R$ 898.032,19"
+      "referenceDate": "2026-12-21",
+      "variationText": "Janela 7d: R$ -715.956,84"
     }
   ]
 }

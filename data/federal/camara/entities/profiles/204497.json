@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204497,
-    "generatedAt": "2026-12-21T10:45:45.750563Z",
+    "generatedAt": "2026-12-22T10:23:53.752826Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "júnior-ferrari"
   },
   "mandateTotals": {
-    "amountNet": 1229096.33,
-    "amountGross": 1270046.81,
-    "amountAdjustments": -40950.48,
+    "amountNet": 1226474.89,
+    "amountGross": 1268736.09,
+    "amountAdjustments": -42261.2,
     "recordsCount": 840,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 146180.45,
+      "COMBUSTIVEL": 143559.01,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2371.71,
       "DESLOCAMENTO": 258163.78,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 146180.45,
+      "COMBUSTIVEL": 144869.73,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2371.71,
       "DESLOCAMENTO": 299114.26,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1310.72,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -40950.48,
@@ -57,7 +57,7 @@
     "2023": 335349.49,
     "2024": 382053.3,
     "2025": 359518.89,
-    "2026": 152174.65
+    "2026": 149553.21
   },
   "monthTotals": {
     "2023-01": 116.43,
@@ -107,11 +107,11 @@
     "2026-09": 1066.56,
     "2026-10": 19917.17,
     "2026-11": 2770.17,
-    "2026-12": 1310.72
+    "2026-12": -1310.72
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 822380.39,
-    "percent": 66.91
+    "percent": 67.05
   }
 }

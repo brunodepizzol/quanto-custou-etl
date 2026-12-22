@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220545,
-    "generatedAt": "2026-12-21T10:45:45.781744Z",
+    "generatedAt": "2026-12-22T10:23:53.779308Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "filipe-martins"
   },
   "mandateTotals": {
-    "amountNet": 1836405.87,
-    "amountGross": 1889127.96,
-    "amountAdjustments": -52722.09,
-    "recordsCount": 1145,
+    "amountNet": 1833940.39,
+    "amountGross": 1888095.22,
+    "amountAdjustments": -54154.83,
+    "recordsCount": 1147,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 187195.47,
+      "COMBUSTIVEL": 184729.99,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 3910.23,
       "DESLOCAMENTO": 433585.75,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 187195.47,
+      "COMBUSTIVEL": 186162.73,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 3910.23,
       "DESLOCAMENTO": 486307.84,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1432.74,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -52722.09,
@@ -57,7 +57,7 @@
     "2023": 514672.64,
     "2024": 509465.1,
     "2025": 529648.29,
-    "2026": 282619.84
+    "2026": 280154.36
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 10495.02,
     "2026-10": 105784.32,
     "2026-11": 6584.04,
-    "2026-12": 1032.74
+    "2026-12": -1432.74
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 825494.17,
-    "percent": 44.95
+    "percent": 45.01
   }
 }

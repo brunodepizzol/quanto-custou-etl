@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 123086,
-    "generatedAt": "2026-12-21T10:45:45.668724Z",
+    "generatedAt": "2026-12-22T10:23:53.664758Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "átila-lira"
   },
   "mandateTotals": {
-    "amountNet": 2016905.03,
-    "amountGross": 2037203.23,
-    "amountAdjustments": -20298.2,
+    "amountNet": 1998121.03,
+    "amountGross": 2027811.23,
+    "amountAdjustments": -29690.2,
     "recordsCount": 924,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 375032.17,
+      "COMBUSTIVEL": 356248.17,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 21943.29,
       "DESLOCAMENTO": 911718.59,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 375032.17,
+      "COMBUSTIVEL": 365640.17,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 21943.29,
       "DESLOCAMENTO": 932016.79,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -9392.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -20298.2,
@@ -57,7 +57,7 @@
     "2023": 513428.59,
     "2024": 580589.04,
     "2025": 539244.34,
-    "2026": 383643.06
+    "2026": 364859.06
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 36702.57,
     "2026-10": 40037.24,
     "2026-11": 10443.91,
-    "2026-12": 9392.0
+    "2026-12": -9392.0
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 911718.59,
-    "percent": 45.2
+    "percent": 45.63
   }
 }

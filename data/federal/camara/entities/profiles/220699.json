@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220699,
-    "generatedAt": "2026-12-21T10:45:45.831440Z",
+    "generatedAt": "2026-12-22T10:23:53.840694Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "castro-neto"
   },
   "mandateTotals": {
-    "amountNet": 2079956.64,
-    "amountGross": 2182873.39,
-    "amountAdjustments": -102916.75,
+    "amountNet": 2073262.5,
+    "amountGross": 2179526.32,
+    "amountAdjustments": -106263.82,
     "recordsCount": 1537,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 152455.07,
+      "COMBUSTIVEL": 145760.93,
       "CONSULTORIA_SERVICOS": 8500.0,
       "CORREIOS_TELEFONIA": 5575.19,
       "DESLOCAMENTO": 923926.59,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 152455.07,
+      "COMBUSTIVEL": 149108.0,
       "CONSULTORIA_SERVICOS": 8500.0,
       "CORREIOS_TELEFONIA": 5575.19,
       "DESLOCAMENTO": 1026843.34,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -3347.07,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -102916.75,
@@ -57,7 +57,7 @@
     "2023": 461690.79,
     "2024": 551984.45,
     "2025": 550578.22,
-    "2026": 515703.18
+    "2026": 509009.04
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 42416.89,
     "2026-10": 54878.77,
     "2026-11": 101604.47,
-    "2026-12": 3347.07
+    "2026-12": -3347.07
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 923926.59,
-    "percent": 44.42
+    "percent": 44.56
   }
 }

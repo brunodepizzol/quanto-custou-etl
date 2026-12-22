@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220573,
-    "generatedAt": "2026-12-21T10:45:45.791705Z",
+    "generatedAt": "2026-12-22T10:23:53.789946Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "dorinaldo-malafaia"
   },
   "mandateTotals": {
-    "amountNet": 1998161.8,
-    "amountGross": 2053227.18,
-    "amountAdjustments": -55065.38,
+    "amountNet": 1996864.92,
+    "amountGross": 2052578.74,
+    "amountAdjustments": -55713.82,
     "recordsCount": 880,
     "byCategoryNet": {
       "ALIMENTACAO": 9048.81,
-      "COMBUSTIVEL": 40864.79,
+      "COMBUSTIVEL": 39567.91,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 490142.08,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 9048.81,
-      "COMBUSTIVEL": 40864.79,
+      "COMBUSTIVEL": 40216.35,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 545207.46,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -648.44,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -55065.38,
@@ -57,7 +57,7 @@
     "2023": 538537.39,
     "2024": 567566.91,
     "2025": 553251.97,
-    "2026": 338805.53
+    "2026": 337508.65
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 729.33,
     "2026-10": 56440.75,
     "2026-11": 52043.34,
-    "2026-12": 648.44
+    "2026-12": -648.44
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1411659.31,
-    "percent": 70.65
+    "percent": 70.69
   }
 }

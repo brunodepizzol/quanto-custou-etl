@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74060,
-    "generatedAt": "2026-12-21T10:45:45.646289Z",
+    "generatedAt": "2026-12-22T10:23:53.640280Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,9 +15,9 @@
     "slug": "daniel-almeida"
   },
   "mandateTotals": {
-    "amountNet": 2186600.52,
-    "amountGross": 2289663.96,
-    "amountAdjustments": -103063.44,
+    "amountNet": 2184569.42,
+    "amountGross": 2288648.41,
+    "amountAdjustments": -104078.99,
     "recordsCount": 903,
     "byCategoryNet": {
       "ALIMENTACAO": 369.68,
@@ -26,7 +26,7 @@
       "CORREIOS_TELEFONIA": 19067.83,
       "DESLOCAMENTO": 384219.66,
       "DIVULGACAO": 1289016.41,
-      "ESCRITORIO": 211688.05,
+      "ESCRITORIO": 209656.95,
       "HOSPEDAGEM": 300.0,
       "OUTROS": 0.0
     },
@@ -37,7 +37,7 @@
       "CORREIOS_TELEFONIA": 19067.83,
       "DESLOCAMENTO": 487283.1,
       "DIVULGACAO": 1289016.41,
-      "ESCRITORIO": 211688.05,
+      "ESCRITORIO": 210672.5,
       "HOSPEDAGEM": 300.0,
       "OUTROS": 0.0
     },
@@ -48,7 +48,7 @@
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -103063.44,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -1015.55,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 544523.07,
     "2024": 568186.56,
     "2025": 553940.12,
-    "2026": 519950.77
+    "2026": 517919.67
   },
   "monthTotals": {
     "2023-01": 8915.87,
@@ -107,11 +107,11 @@
     "2026-09": 11567.37,
     "2026-10": 206210.3,
     "2026-11": 39232.42,
-    "2026-12": 1015.55
+    "2026-12": -1015.55
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1289016.41,
-    "percent": 58.95
+    "percent": 59.01
   }
 }

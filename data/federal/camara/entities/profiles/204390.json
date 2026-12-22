@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204390,
-    "generatedAt": "2026-12-21T10:45:45.730753Z",
+    "generatedAt": "2026-12-22T10:23:53.732188Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "professor-alcides"
   },
   "mandateTotals": {
-    "amountNet": 1790131.46,
-    "amountGross": 1790131.46,
-    "amountAdjustments": 0.0,
+    "amountNet": 1782332.94,
+    "amountGross": 1786232.2,
+    "amountAdjustments": -3899.26,
     "recordsCount": 212,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 322647.56,
+      "COMBUSTIVEL": 314849.04,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 167860.0,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 322647.56,
+      "COMBUSTIVEL": 318748.3,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 167860.0,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -3899.26,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
@@ -57,7 +57,7 @@
     "2023": 473183.55,
     "2024": 484974.59,
     "2025": 492568.73,
-    "2026": 339404.59
+    "2026": 331606.07
   },
   "monthTotals": {
     "2023-01": 35000.0,
@@ -107,11 +107,11 @@
     "2026-09": 3846.8,
     "2026-10": 32662.5,
     "2026-11": 8324.16,
-    "2026-12": 3899.26
+    "2026-12": -3899.26
   },
   "topCategory": {
     "category": "ESCRITORIO",
     "amountNet": 701363.9,
-    "percent": 39.18
+    "percent": 39.35
   }
 }

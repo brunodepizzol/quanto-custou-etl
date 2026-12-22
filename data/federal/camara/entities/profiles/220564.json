@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220564,
-    "generatedAt": "2026-12-21T10:45:45.788345Z",
+    "generatedAt": "2026-12-22T10:23:53.786386Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "yandra-moura"
   },
   "mandateTotals": {
-    "amountNet": 1613428.68,
-    "amountGross": 1693321.93,
-    "amountAdjustments": -79893.25,
+    "amountNet": 1606828.68,
+    "amountGross": 1690021.93,
+    "amountAdjustments": -83193.25,
     "recordsCount": 619,
     "byCategoryNet": {
       "ALIMENTACAO": 230.49,
-      "COMBUSTIVEL": 94807.86,
+      "COMBUSTIVEL": 94607.86,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2755.58,
       "DESLOCAMENTO": 713844.5,
       "DIVULGACAO": 766238.26,
-      "ESCRITORIO": 35106.9,
+      "ESCRITORIO": 28706.9,
       "HOSPEDAGEM": 445.09,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 230.49,
-      "COMBUSTIVEL": 94807.86,
+      "COMBUSTIVEL": 94707.86,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2755.58,
       "DESLOCAMENTO": 793737.75,
       "DIVULGACAO": 766238.26,
-      "ESCRITORIO": 35106.9,
+      "ESCRITORIO": 31906.9,
       "HOSPEDAGEM": 445.09,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -100.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -79893.25,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -3200.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 492020.35,
     "2024": 270419.55,
     "2025": 577343.04,
-    "2026": 273645.74
+    "2026": 267045.74
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 12416.56,
     "2026-10": 12200.0,
     "2026-11": 1449.0,
-    "2026-12": 3300.0
+    "2026-12": -3300.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 766238.26,
-    "percent": 47.49
+    "percent": 47.69
   }
 }

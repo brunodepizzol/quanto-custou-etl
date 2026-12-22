@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 92102,
-    "generatedAt": "2026-12-21T10:45:45.663879Z",
+    "generatedAt": "2026-12-22T10:23:53.659333Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,16 +15,16 @@
     "slug": "leur-lomanto-júnior"
   },
   "mandateTotals": {
-    "amountNet": 1916030.3,
-    "amountGross": 1932396.4,
-    "amountAdjustments": -16366.1,
+    "amountNet": 1872243.16,
+    "amountGross": 1910502.83,
+    "amountAdjustments": -38259.67,
     "recordsCount": 854,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 137168.74,
+      "COMBUSTIVEL": 129381.6,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 12829.65,
-      "DESLOCAMENTO": 876649.5,
+      "DESLOCAMENTO": 840649.5,
       "DIVULGACAO": 605256.34,
       "ESCRITORIO": 280604.77,
       "HOSPEDAGEM": 3521.3,
@@ -32,10 +32,10 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 137168.74,
+      "COMBUSTIVEL": 133275.17,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 12829.65,
-      "DESLOCAMENTO": 893015.6,
+      "DESLOCAMENTO": 875015.6,
       "DIVULGACAO": 605256.34,
       "ESCRITORIO": 280604.77,
       "HOSPEDAGEM": 3521.3,
@@ -43,10 +43,10 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -3893.57,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -16366.1,
+      "DESLOCAMENTO": -34366.1,
       "DIVULGACAO": 0.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
@@ -57,7 +57,7 @@
     "2023": 508014.31,
     "2024": 510210.47,
     "2025": 526547.79,
-    "2026": 371257.73
+    "2026": 327470.59
   },
   "monthTotals": {
     "2023-01": 26713.98,
@@ -107,11 +107,11 @@
     "2026-09": 7825.94,
     "2026-10": 14811.43,
     "2026-11": 38575.78,
-    "2026-12": 21893.57
+    "2026-12": -21893.57
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
-    "amountNet": 876649.5,
-    "percent": 45.75
+    "amountNet": 840649.5,
+    "percent": 44.9
   }
 }

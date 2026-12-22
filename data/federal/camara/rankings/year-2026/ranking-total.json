@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "ranking-total",
     "period": "year-2026",
-    "generatedAt": "2026-12-21T10:45:45.050035Z",
+    "generatedAt": "2026-12-22T10:23:52.927127Z",
     "schemaVersion": "1.0.0"
   },
   "top": [
@@ -12,9 +12,9 @@
       "name": "Gabriel Mota",
       "stateCode": "RR",
       "party": "UNIÃO",
-      "amountNet": 645648.58,
-      "amountGross": 645648.58,
-      "amountAdjustments": 0.0,
+      "amountNet": 644893.9,
+      "amountGross": 645271.24,
+      "amountAdjustments": -377.34,
       "recordsCount": 58
     },
     {
@@ -22,29 +22,19 @@
       "name": "Antonio Andrade",
       "stateCode": "TO",
       "party": "PSDB",
-      "amountNet": 643005.98,
-      "amountGross": 643005.98,
-      "amountAdjustments": 0.0,
+      "amountNet": 633311.5,
+      "amountGross": 638158.74,
+      "amountAdjustments": -4847.24,
       "recordsCount": 248
-    },
-    {
-      "id": 178908,
-      "name": "Delegado Éder Mauro",
-      "stateCode": "PA",
-      "party": "PL",
-      "amountNet": 638743.0,
-      "amountGross": 638743.0,
-      "amountAdjustments": 0.0,
-      "recordsCount": 25
     },
     {
       "id": 220536,
       "name": "Zé Haroldo Cathedral",
       "stateCode": "RR",
       "party": "UNIÃO",
-      "amountNet": 618679.06,
-      "amountGross": 618679.06,
-      "amountAdjustments": 0.0,
+      "amountNet": 616555.66,
+      "amountGross": 617617.36,
+      "amountAdjustments": -1061.7,
       "recordsCount": 125
     },
     {
@@ -56,16 +46,6 @@
       "amountGross": 593377.71,
       "amountAdjustments": 0.0,
       "recordsCount": 105
-    },
-    {
-      "id": 74374,
-      "name": "Geraldo Resende",
-      "stateCode": "MS",
-      "party": "UNIÃO",
-      "amountNet": 590776.73,
-      "amountGross": 590776.73,
-      "amountAdjustments": 0.0,
-      "recordsCount": 162
     },
     {
       "id": 230768,
@@ -82,33 +62,73 @@
       "name": "Rodolfo Nogueira",
       "stateCode": "MS",
       "party": "PL",
-      "amountNet": 586060.29,
-      "amountGross": 586060.29,
-      "amountAdjustments": 0.0,
-      "recordsCount": 362
+      "amountNet": 581251.63,
+      "amountGross": 583929.66,
+      "amountAdjustments": -2678.03,
+      "recordsCount": 363
     },
     {
       "id": 191923,
       "name": "Flávio Nogueira",
       "stateCode": "PI",
       "party": "PT",
-      "amountNet": 582351.59,
-      "amountGross": 582351.59,
-      "amountAdjustments": 0.0,
+      "amountNet": 579432.21,
+      "amountGross": 580891.9,
+      "amountAdjustments": -1459.69,
       "recordsCount": 353
     },
     {
-      "id": 74043,
-      "name": "Wellington Roberto",
-      "stateCode": "PB",
+      "id": 74374,
+      "name": "Geraldo Resende",
+      "stateCode": "MS",
+      "party": "UNIÃO",
+      "amountNet": 576355.31,
+      "amountGross": 583566.02,
+      "amountAdjustments": -7210.71,
+      "recordsCount": 162
+    },
+    {
+      "id": 178929,
+      "name": "Diego Garcia",
+      "stateCode": "PR",
+      "party": "UNIÃO",
+      "amountNet": 561948.56,
+      "amountGross": 566285.56,
+      "amountAdjustments": -4337.0,
+      "recordsCount": 1024
+    },
+    {
+      "id": 74090,
+      "name": "Átila Lins",
+      "stateCode": "AM",
       "party": "PSD",
-      "amountNet": 571470.24,
-      "amountGross": 571470.24,
-      "amountAdjustments": 0.0,
-      "recordsCount": 116
+      "amountNet": 558917.56,
+      "amountGross": 567769.32,
+      "amountAdjustments": -8851.76,
+      "recordsCount": 67
     }
   ],
   "bottom": [
+    {
+      "id": 220616,
+      "name": "Luciano Vieira",
+      "stateCode": "RJ",
+      "party": "PSDB",
+      "amountNet": -15385.91,
+      "amountGross": 87158.09,
+      "amountAdjustments": -102544.0,
+      "recordsCount": 102
+    },
+    {
+      "id": 74581,
+      "name": "Gilmar Machado",
+      "stateCode": "MG",
+      "party": "PT",
+      "amountNet": -6314.91,
+      "amountGross": 63215.56,
+      "amountAdjustments": -69530.47,
+      "recordsCount": 79
+    },
     {
       "id": 204553,
       "name": "Pastor Sargento Isidório",
@@ -134,80 +154,60 @@
       "name": "Inácio Arruda",
       "stateCode": "CE",
       "party": "PCdoB",
-      "amountNet": 27082.68,
-      "amountGross": 27082.68,
-      "amountAdjustments": 0.0,
+      "amountNet": 26542.68,
+      "amountGross": 26812.68,
+      "amountAdjustments": -270.0,
       "recordsCount": 163
+    },
+    {
+      "id": 204482,
+      "name": "Euclydes Pettersen",
+      "stateCode": "MG",
+      "party": "REPUBLICANOS",
+      "amountNet": 41658.1,
+      "amountGross": 123408.1,
+      "amountAdjustments": -81750.0,
+      "recordsCount": 25
     },
     {
       "id": 178882,
       "name": "André Fufuca",
       "stateCode": "MA",
       "party": "PP",
-      "amountNet": 44326.25,
-      "amountGross": 44326.25,
-      "amountAdjustments": 0.0,
+      "amountNet": 43176.37,
+      "amountGross": 43751.31,
+      "amountAdjustments": -574.94,
       "recordsCount": 39
+    },
+    {
+      "id": 220707,
+      "name": "Amanda Gentil",
+      "stateCode": "MA",
+      "party": "PP",
+      "amountNet": 44040.03,
+      "amountGross": 245140.03,
+      "amountAdjustments": -201100.0,
+      "recordsCount": 28
     },
     {
       "id": 152605,
       "name": "Glauber Braga",
       "stateCode": "RJ",
       "party": "PSOL",
-      "amountNet": 46322.13,
-      "amountGross": 46322.13,
-      "amountAdjustments": 0.0,
+      "amountNet": 44782.19,
+      "amountGross": 45552.16,
+      "amountAdjustments": -769.97,
       "recordsCount": 93
     },
     {
-      "id": 220650,
-      "name": "Paulo Alexandre Barbosa",
-      "stateCode": "SP",
-      "party": "PSD",
-      "amountNet": 58123.2,
-      "amountGross": 58123.2,
-      "amountAdjustments": 0.0,
-      "recordsCount": 49
-    },
-    {
-      "id": 220637,
-      "name": "Marina Silva",
-      "stateCode": "SP",
-      "party": "REDE",
-      "amountNet": 60176.6,
-      "amountGross": 78269.66,
-      "amountAdjustments": -18093.06,
-      "recordsCount": 148
-    },
-    {
-      "id": 204533,
-      "name": "Idilvan Alencar",
-      "stateCode": "CE",
-      "party": "PSB",
-      "amountNet": 66480.48,
-      "amountGross": 66480.48,
-      "amountAdjustments": 0.0,
-      "recordsCount": 65
-    },
-    {
-      "id": 204528,
-      "name": "Adriana Ventura",
-      "stateCode": "SP",
-      "party": "NOVO",
-      "amountNet": 71183.16,
-      "amountGross": 71183.16,
-      "amountAdjustments": 0.0,
-      "recordsCount": 164
-    },
-    {
-      "id": 74079,
-      "name": "José Priante",
-      "stateCode": "PA",
-      "party": "MDB",
-      "amountNet": 79578.95,
-      "amountGross": 79578.95,
-      "amountAdjustments": 0.0,
-      "recordsCount": 25
+      "id": 204395,
+      "name": "Pedro Lupion",
+      "stateCode": "PR",
+      "party": "REPUBLICANOS",
+      "amountNet": 48053.44,
+      "amountGross": 138253.44,
+      "amountAdjustments": -90200.0,
+      "recordsCount": 105
     }
   ]
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220614,
-    "generatedAt": "2026-12-21T10:45:45.803606Z",
+    "generatedAt": "2026-12-22T10:23:53.811983Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,46 +15,46 @@
     "slug": "dr-daniel-soranz"
   },
   "mandateTotals": {
-    "amountNet": 266271.03,
-    "amountGross": 266271.03,
-    "amountAdjustments": 0.0,
+    "amountNet": 262473.37,
+    "amountGross": 264372.2,
+    "amountAdjustments": -1898.83,
     "recordsCount": 313,
     "byCategoryNet": {
       "ALIMENTACAO": 861.42,
-      "COMBUSTIVEL": 39371.35,
+      "COMBUSTIVEL": 35586.69,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 112273.59,
       "DIVULGACAO": 22700.0,
-      "ESCRITORIO": 89792.38,
+      "ESCRITORIO": 89779.38,
       "HOSPEDAGEM": 1272.29,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 861.42,
-      "COMBUSTIVEL": 39371.35,
+      "COMBUSTIVEL": 37479.02,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 112273.59,
       "DIVULGACAO": 22700.0,
-      "ESCRITORIO": 89792.38,
+      "ESCRITORIO": 89785.88,
       "HOSPEDAGEM": 1272.29,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1892.33,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -6.5,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 266271.03
+    "2026": 262473.37
   },
   "monthTotals": {
     "2026-01": 0.0,
@@ -68,11 +68,11 @@
     "2026-09": 37279.75,
     "2026-10": 39263.02,
     "2026-11": 5398.32,
-    "2026-12": 1898.83
+    "2026-12": -1898.83
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 112273.59,
-    "percent": 42.17
+    "percent": 42.78
   }
 }

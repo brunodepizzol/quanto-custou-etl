@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204394,
-    "generatedAt": "2026-12-21T10:45:45.731556Z",
+    "generatedAt": "2026-12-22T10:23:53.732985Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,41 +15,41 @@
     "slug": "gervásio-maia"
   },
   "mandateTotals": {
-    "amountNet": 1684492.8,
-    "amountGross": 1854269.92,
-    "amountAdjustments": -169777.12,
+    "amountNet": 1662334.44,
+    "amountGross": 1843190.74,
+    "amountAdjustments": -180856.3,
     "recordsCount": 1979,
     "byCategoryNet": {
       "ALIMENTACAO": 490.94,
-      "COMBUSTIVEL": 193889.66,
+      "COMBUSTIVEL": 187091.3,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 29425.48,
       "DESLOCAMENTO": 726915.22,
       "DIVULGACAO": 464630.74,
-      "ESCRITORIO": 242109.36,
-      "HOSPEDAGEM": 27031.4,
+      "ESCRITORIO": 227309.36,
+      "HOSPEDAGEM": 26471.4,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 490.94,
-      "COMBUSTIVEL": 193889.66,
+      "COMBUSTIVEL": 190490.48,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 29425.48,
       "DESLOCAMENTO": 896692.34,
       "DIVULGACAO": 464630.74,
-      "ESCRITORIO": 242109.36,
-      "HOSPEDAGEM": 27031.4,
+      "ESCRITORIO": 234709.36,
+      "HOSPEDAGEM": 26751.4,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -3399.18,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -169777.12,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
-      "HOSPEDAGEM": 0.0,
+      "ESCRITORIO": -7400.0,
+      "HOSPEDAGEM": -280.0,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 419627.95,
     "2024": 391833.21,
     "2025": 532956.92,
-    "2026": 340074.72
+    "2026": 317916.36
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 23081.97,
     "2026-10": 26706.72,
     "2026-11": 13611.42,
-    "2026-12": 11079.18
+    "2026-12": -11079.18
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 726915.22,
-    "percent": 43.15
+    "percent": 43.73
   }
 }

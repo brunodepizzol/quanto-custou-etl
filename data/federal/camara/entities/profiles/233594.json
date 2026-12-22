@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 233594,
-    "generatedAt": "2026-12-21T10:45:45.844754Z",
+    "generatedAt": "2026-12-22T10:23:53.854370Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "rafael-fera"
   },
   "mandateTotals": {
-    "amountNet": 727628.62,
-    "amountGross": 727628.62,
-    "amountAdjustments": 0.0,
+    "amountNet": 723938.24,
+    "amountGross": 725783.43,
+    "amountAdjustments": -1845.19,
     "recordsCount": 793,
     "byCategoryNet": {
-      "ALIMENTACAO": 2954.3,
-      "COMBUSTIVEL": 73303.19,
+      "ALIMENTACAO": 2802.64,
+      "COMBUSTIVEL": 70014.47,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 6832.66,
       "DESLOCAMENTO": 186600.7,
       "DIVULGACAO": 352801.0,
-      "ESCRITORIO": 94064.92,
+      "ESCRITORIO": 93814.92,
       "HOSPEDAGEM": 11071.85,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 2954.3,
-      "COMBUSTIVEL": 73303.19,
+      "ALIMENTACAO": 2878.47,
+      "COMBUSTIVEL": 71658.83,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 6832.66,
       "DESLOCAMENTO": 186600.7,
       "DIVULGACAO": 352801.0,
-      "ESCRITORIO": 94064.92,
+      "ESCRITORIO": 93939.92,
       "HOSPEDAGEM": 11071.85,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": -75.83,
+      "COMBUSTIVEL": -1644.36,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -125.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 0.0,
     "2024": 0.0,
     "2025": 205411.6,
-    "2026": 522217.02
+    "2026": 518526.64
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 19442.49,
     "2026-10": 116504.26,
     "2026-11": 46603.9,
-    "2026-12": 1845.19
+    "2026-12": -1845.19
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 352801.0,
-    "percent": 48.49
+    "percent": 48.73
   }
 }

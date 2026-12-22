@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220552,
-    "generatedAt": "2026-12-21T10:45:45.784304Z",
+    "generatedAt": "2026-12-22T10:23:53.782103Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "zucco"
   },
   "mandateTotals": {
-    "amountNet": 1341448.93,
-    "amountGross": 1463232.16,
-    "amountAdjustments": -121783.23,
+    "amountNet": 1329637.97,
+    "amountGross": 1457326.68,
+    "amountAdjustments": -127688.71,
     "recordsCount": 1753,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 172340.43,
+      "COMBUSTIVEL": 166240.61,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 606596.61,
       "DIVULGACAO": 177273.0,
-      "ESCRITORIO": 377260.69,
+      "ESCRITORIO": 371549.55,
       "HOSPEDAGEM": 7978.2,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 172340.43,
+      "COMBUSTIVEL": 169290.52,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 728379.84,
       "DIVULGACAO": 177273.0,
-      "ESCRITORIO": 377260.69,
+      "ESCRITORIO": 374405.12,
       "HOSPEDAGEM": 7978.2,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -3049.91,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -121783.23,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -2855.57,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 278089.53,
     "2024": 408741.08,
     "2025": 462231.32,
-    "2026": 192387.0
+    "2026": 180576.04
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 8809.04,
     "2026-10": 23635.19,
     "2026-11": 16102.22,
-    "2026-12": 5905.48
+    "2026-12": -5905.48
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 606596.61,
-    "percent": 45.22
+    "percent": 45.62
   }
 }

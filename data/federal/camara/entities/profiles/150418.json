@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 150418,
-    "generatedAt": "2026-12-21T10:45:45.681253Z",
+    "generatedAt": "2026-12-22T10:23:53.677971Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "márcio-marinho"
   },
   "mandateTotals": {
-    "amountNet": 1996870.51,
-    "amountGross": 2029161.1,
-    "amountAdjustments": -32290.59,
+    "amountNet": 1977548.05,
+    "amountGross": 2019499.87,
+    "amountAdjustments": -41951.82,
     "recordsCount": 1038,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 155873.2,
+      "COMBUSTIVEL": 154973.2,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 28071.39,
       "DESLOCAMENTO": 667121.94,
       "DIVULGACAO": 612650.0,
-      "ESCRITORIO": 513453.72,
+      "ESCRITORIO": 495031.26,
       "HOSPEDAGEM": 19700.26,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 155873.2,
+      "COMBUSTIVEL": 155423.2,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 28071.39,
       "DESLOCAMENTO": 699412.53,
       "DIVULGACAO": 612650.0,
-      "ESCRITORIO": 513453.72,
+      "ESCRITORIO": 504242.49,
       "HOSPEDAGEM": 19700.26,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -450.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -32290.59,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -9211.23,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 491985.67,
     "2024": 500698.74,
     "2025": 507427.98,
-    "2026": 496758.12
+    "2026": 477435.66
   },
   "monthTotals": {
     "2023-01": 1753.49,
@@ -107,11 +107,11 @@
     "2026-09": 29651.92,
     "2026-10": 132206.37,
     "2026-11": 10349.53,
-    "2026-12": 9661.23
+    "2026-12": -9661.23
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 667121.94,
-    "percent": 33.41
+    "percent": 33.73
   }
 }

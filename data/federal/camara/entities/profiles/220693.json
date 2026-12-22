@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220693,
-    "generatedAt": "2026-12-21T10:45:45.829249Z",
+    "generatedAt": "2026-12-22T10:23:53.838390Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "roberta-roma"
   },
   "mandateTotals": {
-    "amountNet": 1879037.02,
-    "amountGross": 1963577.82,
-    "amountAdjustments": -84540.8,
+    "amountNet": 1871142.68,
+    "amountGross": 1959630.65,
+    "amountAdjustments": -88487.97,
     "recordsCount": 1607,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 305509.79,
+      "COMBUSTIVEL": 303650.45,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 1428.79,
       "DESLOCAMENTO": 524259.65,
       "DIVULGACAO": 874342.47,
-      "ESCRITORIO": 173496.32,
+      "ESCRITORIO": 167461.32,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 305509.79,
+      "COMBUSTIVEL": 304580.12,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 1428.79,
       "DESLOCAMENTO": 608800.45,
       "DIVULGACAO": 874342.47,
-      "ESCRITORIO": 173496.32,
+      "ESCRITORIO": 170478.82,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -929.67,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -84540.8,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -3017.5,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 462315.08,
     "2024": 475742.61,
     "2025": 532798.01,
-    "2026": 408181.32
+    "2026": 400286.98
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 13164.12,
     "2026-10": 43965.2,
     "2026-11": 5952.3,
-    "2026-12": 3947.17
+    "2026-12": -3947.17
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 874342.47,
-    "percent": 46.53
+    "percent": 46.73
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 141456,
-    "generatedAt": "2026-12-21T10:45:45.675223Z",
+    "generatedAt": "2026-12-22T10:23:53.671542Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "jilmar-tatto"
   },
   "mandateTotals": {
-    "amountNet": 1989145.44,
-    "amountGross": 2028597.09,
-    "amountAdjustments": -39451.65,
+    "amountNet": 1831406.48,
+    "amountGross": 1949727.61,
+    "amountAdjustments": -118321.13,
     "recordsCount": 692,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 44084.37,
+      "COMBUSTIVEL": 41945.41,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 171405.38,
-      "DIVULGACAO": 1582772.17,
-      "ESCRITORIO": 190883.52,
+      "DIVULGACAO": 1431572.17,
+      "ESCRITORIO": 186483.52,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 44084.37,
+      "COMBUSTIVEL": 43014.89,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 210857.03,
-      "DIVULGACAO": 1582772.17,
-      "ESCRITORIO": 190883.52,
+      "DIVULGACAO": 1507172.17,
+      "ESCRITORIO": 188683.52,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1069.48,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -39451.65,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "DIVULGACAO": -75600.0,
+      "ESCRITORIO": -2200.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 481528.65,
     "2024": 514467.57,
     "2025": 509256.11,
-    "2026": 483893.11
+    "2026": 326154.15
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 12076.26,
     "2026-10": 103863.06,
     "2026-11": 81579.89,
-    "2026-12": 78869.48
+    "2026-12": -78869.48
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 1582772.17,
-    "percent": 79.57
+    "amountNet": 1431572.17,
+    "percent": 78.17
   }
 }

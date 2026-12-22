@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220527,
-    "generatedAt": "2026-12-21T10:45:45.775969Z",
+    "generatedAt": "2026-12-22T10:23:53.773304Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "jack-rocha"
   },
   "mandateTotals": {
-    "amountNet": 1794664.96,
-    "amountGross": 1829895.52,
-    "amountAdjustments": -35230.56,
+    "amountNet": 1788494.96,
+    "amountGross": 1826810.52,
+    "amountAdjustments": -38315.56,
     "recordsCount": 1554,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 108007.92,
+      "COMBUSTIVEL": 106247.92,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 3639.19,
       "DESLOCAMENTO": 692938.86,
       "DIVULGACAO": 704542.65,
-      "ESCRITORIO": 273703.61,
+      "ESCRITORIO": 269293.61,
       "HOSPEDAGEM": 37902.73,
       "OUTROS": -26070.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 108007.92,
+      "COMBUSTIVEL": 107127.92,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 3639.19,
       "DESLOCAMENTO": 702099.42,
       "DIVULGACAO": 704542.65,
-      "ESCRITORIO": 273703.61,
+      "ESCRITORIO": 271498.61,
       "HOSPEDAGEM": 37902.73,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -880.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -9160.56,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -2205.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": -26070.0
     }
@@ -57,7 +57,7 @@
     "2023": 490132.24,
     "2024": 487268.37,
     "2025": 494314.89,
-    "2026": 322949.46
+    "2026": 316779.46
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 26249.31,
     "2026-10": 23575.36,
     "2026-11": 21795.49,
-    "2026-12": 3085.0
+    "2026-12": -3085.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 704542.65,
-    "percent": 39.26
+    "percent": 39.39
   }
 }

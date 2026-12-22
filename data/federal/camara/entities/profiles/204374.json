@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204374,
-    "generatedAt": "2026-12-21T10:45:45.728918Z",
+    "generatedAt": "2026-12-22T10:23:53.730220Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "bia-kicis"
   },
   "mandateTotals": {
-    "amountNet": 1538035.44,
-    "amountGross": 1540926.92,
-    "amountAdjustments": -2891.48,
+    "amountNet": 1532873.2,
+    "amountGross": 1538345.8,
+    "amountAdjustments": -5472.6,
     "recordsCount": 1255,
     "byCategoryNet": {
       "ALIMENTACAO": 74.0,
-      "COMBUSTIVEL": 152711.48,
+      "COMBUSTIVEL": 147549.24,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 259118.13,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 74.0,
-      "COMBUSTIVEL": 152711.48,
+      "COMBUSTIVEL": 150130.36,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 262009.61,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -2581.12,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -2891.48,
@@ -57,7 +57,7 @@
     "2023": 355112.03,
     "2024": 404175.86,
     "2025": 415996.04,
-    "2026": 362751.51
+    "2026": 357589.27
   },
   "monthTotals": {
     "2023-01": 3635.33,
@@ -107,11 +107,11 @@
     "2026-09": 21060.22,
     "2026-10": 34112.29,
     "2026-11": 19774.36,
-    "2026-12": 2581.12
+    "2026-12": -2581.12
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 658500.0,
-    "percent": 42.81
+    "percent": 42.96
   }
 }

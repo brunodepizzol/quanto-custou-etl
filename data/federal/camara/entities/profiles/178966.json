@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 178966,
-    "generatedAt": "2026-12-21T10:45:45.716676Z",
+    "generatedAt": "2026-12-22T10:23:53.716752Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "geovania-de-sá"
   },
   "mandateTotals": {
-    "amountNet": 1531372.99,
-    "amountGross": 1575996.42,
-    "amountAdjustments": -44623.43,
+    "amountNet": 1525351.15,
+    "amountGross": 1572985.5,
+    "amountAdjustments": -47634.35,
     "recordsCount": 2089,
     "byCategoryNet": {
       "ALIMENTACAO": 20586.51,
-      "COMBUSTIVEL": 256898.92,
+      "COMBUSTIVEL": 250877.08,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 13057.87,
       "DESLOCAMENTO": 481694.32,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 20586.51,
-      "COMBUSTIVEL": 256898.92,
+      "COMBUSTIVEL": 253888.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 13057.87,
       "DESLOCAMENTO": 509847.75,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -3010.92,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -28153.43,
@@ -57,7 +57,7 @@
     "2023": 394559.57,
     "2024": 236356.76,
     "2025": 518186.24,
-    "2026": 382270.42
+    "2026": 376248.58
   },
   "monthTotals": {
     "2023-01": 6000.0,
@@ -107,11 +107,11 @@
     "2026-09": 12640.85,
     "2026-10": 47971.37,
     "2026-11": 12196.27,
-    "2026-12": 3010.92
+    "2026-12": -3010.92
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 481694.32,
-    "percent": 31.46
+    "percent": 31.58
   }
 }

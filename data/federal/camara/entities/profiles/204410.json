@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204410,
-    "generatedAt": "2026-12-21T10:45:45.734891Z",
+    "generatedAt": "2026-12-22T10:23:53.736550Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "luisa-canziani"
   },
   "mandateTotals": {
-    "amountNet": 1978606.58,
-    "amountGross": 1998280.89,
-    "amountAdjustments": -19674.31,
+    "amountNet": 1960192.9,
+    "amountGross": 1989074.05,
+    "amountAdjustments": -28881.15,
     "recordsCount": 1111,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 271937.6,
+      "COMBUSTIVEL": 253523.92,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 11555.55,
       "DESLOCAMENTO": 534141.96,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 271937.6,
+      "COMBUSTIVEL": 262730.76,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 11555.55,
       "DESLOCAMENTO": 553816.27,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -9206.84,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -19674.31,
@@ -57,7 +57,7 @@
     "2023": 523317.3,
     "2024": 449015.33,
     "2025": 514965.11,
-    "2026": 491308.84
+    "2026": 472895.16
   },
   "monthTotals": {
     "2023-01": 116.43,
@@ -107,11 +107,11 @@
     "2026-09": 19652.71,
     "2026-10": 80008.68,
     "2026-11": 32894.6,
-    "2026-12": 9206.84
+    "2026-12": -9206.84
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 650197.92,
-    "percent": 32.86
+    "percent": 33.17
   }
 }

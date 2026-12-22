@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220547,
-    "generatedAt": "2026-12-21T10:45:45.782483Z",
+    "generatedAt": "2026-12-22T10:23:53.780114Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "marcos-pollon"
   },
   "mandateTotals": {
-    "amountNet": 1755626.03,
-    "amountGross": 1790769.46,
-    "amountAdjustments": -35143.43,
+    "amountNet": 1748247.85,
+    "amountGross": 1787080.37,
+    "amountAdjustments": -38832.52,
     "recordsCount": 1101,
     "byCategoryNet": {
       "ALIMENTACAO": 1200.54,
-      "COMBUSTIVEL": 129539.97,
+      "COMBUSTIVEL": 122161.79,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 7499.54,
       "DESLOCAMENTO": 396444.47,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 1200.54,
-      "COMBUSTIVEL": 129539.97,
+      "COMBUSTIVEL": 125850.88,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 7499.54,
       "DESLOCAMENTO": 431587.9,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -3689.09,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -35143.43,
@@ -57,7 +57,7 @@
     "2023": 491252.85,
     "2024": 499747.44,
     "2025": 534564.85,
-    "2026": 230060.89
+    "2026": 222682.71
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 9181.52,
     "2026-10": 8849.37,
     "2026-11": 2496.17,
-    "2026-12": 3689.09
+    "2026-12": -3689.09
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 956184.96,
-    "percent": 54.46
+    "percent": 54.69
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204482,
-    "generatedAt": "2026-12-21T10:45:45.746402Z",
+    "generatedAt": "2026-12-22T10:23:53.748689Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,17 +15,17 @@
     "slug": "euclydes-pettersen"
   },
   "mandateTotals": {
-    "amountNet": 1173414.54,
+    "amountNet": 1091664.54,
     "amountGross": 1217120.87,
-    "amountAdjustments": -43706.33,
-    "recordsCount": 401,
+    "amountAdjustments": -125456.33,
+    "recordsCount": 403,
     "byCategoryNet": {
       "ALIMENTACAO": 62500.0,
       "COMBUSTIVEL": 210504.77,
       "CONSULTORIA_SERVICOS": 12000.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 234213.94,
-      "DIVULGACAO": 650694.07,
+      "DIVULGACAO": 568944.07,
       "ESCRITORIO": 2123.3,
       "HOSPEDAGEM": 1378.46,
       "OUTROS": 0.0
@@ -47,7 +47,7 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -43706.33,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -81750.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 440093.6,
     "2024": 302311.04,
     "2025": 307601.8,
-    "2026": 123408.1
+    "2026": 41658.1
   },
   "monthTotals": {
     "2023-01": 13500.0,
@@ -107,11 +107,11 @@
     "2026-09": 0.0,
     "2026-10": 10892.0,
     "2026-11": 64000.0,
-    "2026-12": 0.0
+    "2026-12": -81750.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 650694.07,
-    "percent": 55.45
+    "amountNet": 568944.07,
+    "percent": 52.12
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220672,
-    "generatedAt": "2026-12-21T10:45:45.822684Z",
+    "generatedAt": "2026-12-22T10:23:53.831746Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "henderson-pinto"
   },
   "mandateTotals": {
-    "amountNet": 2058317.85,
-    "amountGross": 2077752.51,
-    "amountAdjustments": -19434.66,
+    "amountNet": 2055051.65,
+    "amountGross": 2076119.41,
+    "amountAdjustments": -21067.76,
     "recordsCount": 1274,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 148835.55,
+      "COMBUSTIVEL": 146570.35,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 13011.43,
       "DESLOCAMENTO": 852439.32,
       "DIVULGACAO": 866500.6,
-      "ESCRITORIO": 156834.99,
+      "ESCRITORIO": 155833.99,
       "HOSPEDAGEM": 20695.96,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 148835.55,
+      "COMBUSTIVEL": 147702.95,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 13011.43,
       "DESLOCAMENTO": 871873.98,
       "DIVULGACAO": 866500.6,
-      "ESCRITORIO": 156834.99,
+      "ESCRITORIO": 156334.49,
       "HOSPEDAGEM": 20695.96,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1132.6,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -19434.66,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -500.5,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 553834.45,
     "2024": 558439.41,
     "2025": 564584.27,
-    "2026": 381459.72
+    "2026": 378193.52
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 5884.31,
     "2026-10": 27763.35,
     "2026-11": 43055.8,
-    "2026-12": 1633.1
+    "2026-12": -1633.1
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 866500.6,
-    "percent": 42.1
+    "percent": 42.16
   }
 }

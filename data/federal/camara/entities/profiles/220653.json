@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220653,
-    "generatedAt": "2026-12-21T10:45:45.816037Z",
+    "generatedAt": "2026-12-22T10:23:53.825033Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "fábio-teruel"
   },
   "mandateTotals": {
-    "amountNet": 1076235.96,
-    "amountGross": 1320861.77,
-    "amountAdjustments": -244625.81,
+    "amountNet": 1073903.12,
+    "amountGross": 1319695.35,
+    "amountAdjustments": -245792.23,
     "recordsCount": 1910,
     "byCategoryNet": {
       "ALIMENTACAO": 7045.13,
-      "COMBUSTIVEL": 141685.9,
+      "COMBUSTIVEL": 139353.06,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 33894.77,
       "DESLOCAMENTO": 710483.26,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 7045.13,
-      "COMBUSTIVEL": 141685.9,
+      "COMBUSTIVEL": 140519.48,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 33894.77,
       "DESLOCAMENTO": 919505.78,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1166.42,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -209022.52,
@@ -57,7 +57,7 @@
     "2023": 335394.81,
     "2024": 340696.18,
     "2025": 239923.4,
-    "2026": 160221.57
+    "2026": 157888.73
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 12562.3,
     "2026-10": 11220.99,
     "2026-11": 13922.96,
-    "2026-12": 1166.42
+    "2026-12": -1166.42
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 710483.26,
-    "percent": 66.02
+    "percent": 66.16
   }
 }

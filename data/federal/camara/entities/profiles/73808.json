@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 73808,
-    "generatedAt": "2026-12-21T10:45:45.644430Z",
+    "generatedAt": "2026-12-22T10:23:53.638224Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "sérgio-brito"
   },
   "mandateTotals": {
-    "amountNet": 362501.65,
-    "amountGross": 362649.2,
-    "amountAdjustments": -147.55,
+    "amountNet": 356748.77,
+    "amountGross": 359772.76,
+    "amountAdjustments": -3023.99,
     "recordsCount": 420,
     "byCategoryNet": {
-      "ALIMENTACAO": 3958.66,
-      "COMBUSTIVEL": 68593.32,
+      "ALIMENTACAO": 1760.06,
+      "COMBUSTIVEL": 65194.38,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 3542.57,
       "DESLOCAMENTO": 73299.02,
       "DIVULGACAO": 114800.0,
-      "ESCRITORIO": 83453.12,
+      "ESCRITORIO": 83297.78,
       "HOSPEDAGEM": 14854.96,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 3958.66,
-      "COMBUSTIVEL": 68593.32,
+      "ALIMENTACAO": 2859.36,
+      "COMBUSTIVEL": 66893.85,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 3542.57,
       "DESLOCAMENTO": 73446.57,
       "DIVULGACAO": 114800.0,
-      "ESCRITORIO": 83453.12,
+      "ESCRITORIO": 83375.45,
       "HOSPEDAGEM": 14854.96,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": -1099.3,
+      "COMBUSTIVEL": -1699.47,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -147.55,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -77.67,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 30070.05,
     "2024": 8192.5,
     "2025": 50259.91,
-    "2026": 273979.19
+    "2026": 268226.31
   },
   "monthTotals": {
     "2023-01": 116.43,
@@ -107,11 +107,11 @@
     "2026-09": 24552.29,
     "2026-10": 29659.32,
     "2026-11": 16375.98,
-    "2026-12": 2876.44
+    "2026-12": -2876.44
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 114800.0,
-    "percent": 31.67
+    "percent": 32.18
   }
 }

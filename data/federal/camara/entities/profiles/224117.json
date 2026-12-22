@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 224117,
-    "generatedAt": "2026-12-21T10:45:45.838714Z",
+    "generatedAt": "2026-12-22T10:23:53.848177Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "gabriel-mota"
   },
   "mandateTotals": {
-    "amountNet": 2423616.41,
-    "amountGross": 2441748.0,
-    "amountAdjustments": -18131.59,
+    "amountNet": 2422861.73,
+    "amountGross": 2441370.66,
+    "amountAdjustments": -18508.93,
     "recordsCount": 277,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 15635.5,
+      "COMBUSTIVEL": 14880.82,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 280746.44,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 15635.5,
+      "COMBUSTIVEL": 15258.16,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 298878.03,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -377.34,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -18131.59,
@@ -57,7 +57,7 @@
     "2023": 516019.27,
     "2024": 627373.83,
     "2025": 634574.73,
-    "2026": 645648.58
+    "2026": 644893.9
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 49736.13,
     "2026-10": 104743.92,
     "2026-11": 86012.75,
-    "2026-12": 377.34
+    "2026-12": -377.34
   },
   "topCategory": {
     "category": "ESCRITORIO",
     "amountNet": 1165652.17,
-    "percent": 48.1
+    "percent": 48.11
   }
 }

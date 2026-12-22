@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160527,
-    "generatedAt": "2026-12-21T10:45:45.685695Z",
+    "generatedAt": "2026-12-22T10:23:53.682829Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "aguinaldo-ribeiro"
   },
   "mandateTotals": {
-    "amountNet": 1746112.83,
-    "amountGross": 2014131.01,
-    "amountAdjustments": -268018.18,
+    "amountNet": 1744466.07,
+    "amountGross": 2013307.63,
+    "amountAdjustments": -268841.56,
     "recordsCount": 1789,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 173831.55,
+      "COMBUSTIVEL": 172184.79,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 42242.81,
       "DESLOCAMENTO": 902540.56,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 173831.55,
+      "COMBUSTIVEL": 173008.17,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 42242.81,
       "DESLOCAMENTO": 1170558.74,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -823.38,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -268018.18,
@@ -57,7 +57,7 @@
     "2023": 501497.65,
     "2024": 503134.93,
     "2025": 524348.51,
-    "2026": 217131.74
+    "2026": 215484.98
   },
   "monthTotals": {
     "2023-01": 6435.8,
@@ -107,11 +107,11 @@
     "2026-09": 15157.13,
     "2026-10": 16757.72,
     "2026-11": 1158.14,
-    "2026-12": 823.38
+    "2026-12": -823.38
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 902540.56,
-    "percent": 51.69
+    "percent": 51.74
   }
 }

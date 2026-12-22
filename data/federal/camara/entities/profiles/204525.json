@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204525,
-    "generatedAt": "2026-12-21T10:45:45.755469Z",
+    "generatedAt": "2026-12-22T10:23:53.758038Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,16 +15,16 @@
     "slug": "rosana-valle"
   },
   "mandateTotals": {
-    "amountNet": 1735554.8,
-    "amountGross": 1742896.58,
-    "amountAdjustments": -7341.78,
-    "recordsCount": 2165,
+    "amountNet": 1730812.64,
+    "amountGross": 1742370.5,
+    "amountAdjustments": -11557.86,
+    "recordsCount": 2166,
     "byCategoryNet": {
       "ALIMENTACAO": 959.92,
-      "COMBUSTIVEL": 191430.14,
+      "COMBUSTIVEL": 190377.98,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 32262.5,
-      "DESLOCAMENTO": 403989.65,
+      "DESLOCAMENTO": 400299.65,
       "DIVULGACAO": 434911.59,
       "ESCRITORIO": 648095.79,
       "HOSPEDAGEM": 23905.21,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 959.92,
-      "COMBUSTIVEL": 191430.14,
+      "COMBUSTIVEL": 190904.06,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 32262.5,
       "DESLOCAMENTO": 411331.43,
@@ -43,10 +43,10 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -526.08,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -7341.78,
+      "DESLOCAMENTO": -11031.78,
       "DIVULGACAO": 0.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
@@ -57,7 +57,7 @@
     "2023": 508790.83,
     "2024": 376810.87,
     "2025": 467456.85,
-    "2026": 382496.25
+    "2026": 377754.09
   },
   "monthTotals": {
     "2023-01": 2406.44,
@@ -107,11 +107,11 @@
     "2026-09": 23476.25,
     "2026-10": 34775.82,
     "2026-11": 18376.19,
-    "2026-12": 526.08
+    "2026-12": -4216.08
   },
   "topCategory": {
     "category": "ESCRITORIO",
     "amountNet": 648095.79,
-    "percent": 37.34
+    "percent": 37.44
   }
 }

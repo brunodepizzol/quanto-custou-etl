@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204441,
-    "generatedAt": "2026-12-21T10:45:45.739327Z",
+    "generatedAt": "2026-12-22T10:23:53.741191Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,24 +15,24 @@
     "slug": "otoni-de-paula"
   },
   "mandateTotals": {
-    "amountNet": 1628988.02,
-    "amountGross": 1714406.42,
-    "amountAdjustments": -85418.4,
-    "recordsCount": 1194,
+    "amountNet": 1523186.26,
+    "amountGross": 1713180.54,
+    "amountAdjustments": -189994.28,
+    "recordsCount": 1195,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 186039.97,
+      "COMBUSTIVEL": 183588.21,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 53678.5,
       "DESLOCAMENTO": 510956.9,
-      "DIVULGACAO": 859555.2,
+      "DIVULGACAO": 756205.2,
       "ESCRITORIO": 39227.45,
       "HOSPEDAGEM": 0.0,
       "OUTROS": -20470.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 186039.97,
+      "COMBUSTIVEL": 184814.09,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 53678.5,
       "DESLOCAMENTO": 575905.3,
@@ -43,11 +43,11 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1225.88,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -64948.4,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -103350.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": -20470.0
@@ -57,7 +57,7 @@
     "2023": 440980.32,
     "2024": 471838.85,
     "2025": 479311.98,
-    "2026": 236856.87
+    "2026": 131055.11
   },
   "monthTotals": {
     "2023-01": 8000.0,
@@ -107,11 +107,11 @@
     "2026-09": 9635.82,
     "2026-10": 34094.17,
     "2026-11": 10110.14,
-    "2026-12": 1225.88
+    "2026-12": -104575.88
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 859555.2,
-    "percent": 52.77
+    "amountNet": 756205.2,
+    "percent": 49.65
   }
 }

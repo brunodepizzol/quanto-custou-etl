@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204540,
-    "generatedAt": "2026-12-21T10:45:45.758896Z",
+    "generatedAt": "2026-12-22T10:23:53.761723Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,39 +15,39 @@
     "slug": "maria-rosas"
   },
   "mandateTotals": {
-    "amountNet": 1890132.64,
-    "amountGross": 1939520.51,
-    "amountAdjustments": -49387.87,
+    "amountNet": 1886054.14,
+    "amountGross": 1937481.26,
+    "amountAdjustments": -51427.12,
     "recordsCount": 1969,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 199545.9,
+      "COMBUSTIVEL": 198467.4,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 17732.37,
       "DESLOCAMENTO": 798556.82,
-      "DIVULGACAO": 562100.0,
+      "DIVULGACAO": 559100.0,
       "ESCRITORIO": 292472.8,
       "HOSPEDAGEM": 19724.75,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 199545.9,
+      "COMBUSTIVEL": 199006.65,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 17732.37,
       "DESLOCAMENTO": 847944.69,
-      "DIVULGACAO": 562100.0,
+      "DIVULGACAO": 560600.0,
       "ESCRITORIO": 292472.8,
       "HOSPEDAGEM": 19724.75,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -539.25,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -49387.87,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -1500.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 462899.85,
     "2024": 494207.14,
     "2025": 488964.84,
-    "2026": 444060.81
+    "2026": 439982.31
   },
   "monthTotals": {
     "2023-01": 21551.28,
@@ -107,11 +107,11 @@
     "2026-09": 29413.28,
     "2026-10": 42249.71,
     "2026-11": 37787.33,
-    "2026-12": 2039.25
+    "2026-12": -2039.25
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 798556.82,
-    "percent": 42.25
+    "percent": 42.34
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 162067,
-    "generatedAt": "2026-12-21T10:45:45.700302Z",
+    "generatedAt": "2026-12-22T10:23:53.698779Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,24 +15,24 @@
     "slug": "kiko-celeguim"
   },
   "mandateTotals": {
-    "amountNet": 2020257.63,
-    "amountGross": 2067870.14,
-    "amountAdjustments": -47612.51,
-    "recordsCount": 1231,
+    "amountNet": 2019309.75,
+    "amountGross": 2067568.1,
+    "amountAdjustments": -48258.35,
+    "recordsCount": 1232,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 173908.62,
+      "COMBUSTIVEL": 173304.54,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 3148.33,
       "DESLOCAMENTO": 716025.36,
       "DIVULGACAO": 287545.4,
-      "ESCRITORIO": 820452.3,
+      "ESCRITORIO": 820108.5,
       "HOSPEDAGEM": 19177.62,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 173908.62,
+      "COMBUSTIVEL": 173606.58,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 3148.33,
       "DESLOCAMENTO": 763637.87,
@@ -43,12 +43,12 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -302.04,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -47612.51,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -343.8,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 516288.69,
     "2024": 534486.98,
     "2025": 521289.33,
-    "2026": 448192.63
+    "2026": 447244.75
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 40366.19,
     "2026-10": 40232.24,
     "2026-11": 35964.1,
-    "2026-12": 302.04
+    "2026-12": -645.84
   },
   "topCategory": {
     "category": "ESCRITORIO",
-    "amountNet": 820452.3,
+    "amountNet": 820108.5,
     "percent": 40.61
   }
 }

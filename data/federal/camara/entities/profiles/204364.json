@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204364,
-    "generatedAt": "2026-12-21T10:45:45.726698Z",
+    "generatedAt": "2026-12-22T10:23:53.727775Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "eli-borges"
   },
   "mandateTotals": {
-    "amountNet": 1762727.35,
-    "amountGross": 1762727.35,
-    "amountAdjustments": 0.0,
+    "amountNet": 1752659.81,
+    "amountGross": 1757693.58,
+    "amountAdjustments": -5033.77,
     "recordsCount": 1765,
     "byCategoryNet": {
       "ALIMENTACAO": 791.95,
-      "COMBUSTIVEL": 351786.83,
+      "COMBUSTIVEL": 342018.69,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 3513.47,
       "DESLOCAMENTO": 422056.08,
       "DIVULGACAO": 771350.72,
-      "ESCRITORIO": 194924.3,
+      "ESCRITORIO": 194624.9,
       "HOSPEDAGEM": 18304.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 791.95,
-      "COMBUSTIVEL": 351786.83,
+      "COMBUSTIVEL": 346902.76,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 3513.47,
       "DESLOCAMENTO": 422056.08,
       "DIVULGACAO": 771350.72,
-      "ESCRITORIO": 194924.3,
+      "ESCRITORIO": 194774.6,
       "HOSPEDAGEM": 18304.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -4884.07,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -149.7,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 469126.86,
     "2024": 343025.98,
     "2025": 479821.96,
-    "2026": 470752.55
+    "2026": 460685.01
   },
   "monthTotals": {
     "2023-01": 3509.46,
@@ -107,11 +107,11 @@
     "2026-09": 28859.6,
     "2026-10": 54590.62,
     "2026-11": 55559.7,
-    "2026-12": 5033.77
+    "2026-12": -5033.77
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 771350.72,
-    "percent": 43.76
+    "percent": 44.01
   }
 }

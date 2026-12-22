@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160673,
-    "generatedAt": "2026-12-21T10:45:45.698130Z",
+    "generatedAt": "2026-12-22T10:23:53.696291Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "giovani-cherini"
   },
   "mandateTotals": {
-    "amountNet": 2042590.39,
-    "amountGross": 2070175.58,
-    "amountAdjustments": -27585.19,
-    "recordsCount": 2780,
+    "amountNet": 2031524.7,
+    "amountGross": 2065097.84,
+    "amountAdjustments": -33573.14,
+    "recordsCount": 2785,
     "byCategoryNet": {
-      "ALIMENTACAO": 16293.29,
-      "COMBUSTIVEL": 229158.6,
+      "ALIMENTACAO": 16113.29,
+      "COMBUSTIVEL": 222759.11,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 58980.23,
       "DESLOCAMENTO": 451641.07,
       "DIVULGACAO": 610328.54,
-      "ESCRITORIO": 610476.28,
+      "ESCRITORIO": 605990.08,
       "HOSPEDAGEM": 65712.38,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 16293.29,
-      "COMBUSTIVEL": 229158.6,
+      "ALIMENTACAO": 16203.29,
+      "COMBUSTIVEL": 226413.96,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 58980.23,
       "DESLOCAMENTO": 479226.26,
       "DIVULGACAO": 610328.54,
-      "ESCRITORIO": 610476.28,
+      "ESCRITORIO": 608233.18,
       "HOSPEDAGEM": 65712.38,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": -90.0,
+      "COMBUSTIVEL": -3654.85,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -27585.19,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -2243.1,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 548766.79,
     "2024": 524519.25,
     "2025": 550434.9,
-    "2026": 418869.45
+    "2026": 407803.76
   },
   "monthTotals": {
     "2023-01": 12759.0,
@@ -107,11 +107,11 @@
     "2026-09": 20446.1,
     "2026-10": 39453.7,
     "2026-11": 24993.98,
-    "2026-12": 5077.74
+    "2026-12": -5987.95
   },
   "topCategory": {
-    "category": "ESCRITORIO",
-    "amountNet": 610476.28,
-    "percent": 29.89
+    "category": "DIVULGACAO",
+    "amountNet": 610328.54,
+    "percent": 30.04
   }
 }

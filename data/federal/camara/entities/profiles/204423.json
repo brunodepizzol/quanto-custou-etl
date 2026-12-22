@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204423,
-    "generatedAt": "2026-12-21T10:45:45.737115Z",
+    "generatedAt": "2026-12-22T10:23:53.738912Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "andré-ferreira"
   },
   "mandateTotals": {
-    "amountNet": 2115469.49,
-    "amountGross": 2159068.41,
-    "amountAdjustments": -43598.92,
+    "amountNet": 2107838.65,
+    "amountGross": 2155252.99,
+    "amountAdjustments": -47414.34,
     "recordsCount": 2119,
     "byCategoryNet": {
       "ALIMENTACAO": 4028.89,
-      "COMBUSTIVEL": 298257.45,
+      "COMBUSTIVEL": 290626.61,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 31269.19,
       "DESLOCAMENTO": 690569.84,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 4028.89,
-      "COMBUSTIVEL": 298257.45,
+      "COMBUSTIVEL": 294442.03,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 31269.19,
       "DESLOCAMENTO": 734168.76,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -3815.42,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -43598.92,
@@ -57,7 +57,7 @@
     "2023": 604737.94,
     "2024": 615871.97,
     "2025": 575933.4,
-    "2026": 318926.18
+    "2026": 311295.34
   },
   "monthTotals": {
     "2023-01": 9921.44,
@@ -107,11 +107,11 @@
     "2026-09": 26374.61,
     "2026-10": 24917.92,
     "2026-11": 24756.9,
-    "2026-12": 3815.42
+    "2026-12": -3815.42
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 690569.84,
-    "percent": 32.64
+    "percent": 32.76
   }
 }

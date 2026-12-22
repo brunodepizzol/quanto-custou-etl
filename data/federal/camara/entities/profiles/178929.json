@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 178929,
-    "generatedAt": "2026-12-21T10:45:45.711906Z",
+    "generatedAt": "2026-12-22T10:23:53.711425Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "diego-garcia"
   },
   "mandateTotals": {
-    "amountNet": 2133080.1,
-    "amountGross": 2177444.29,
-    "amountAdjustments": -44364.19,
-    "recordsCount": 5083,
+    "amountNet": 2127203.95,
+    "amountGross": 2175905.14,
+    "amountAdjustments": -48701.19,
+    "recordsCount": 5085,
     "byCategoryNet": {
-      "ALIMENTACAO": 19498.36,
-      "COMBUSTIVEL": 279623.31,
+      "ALIMENTACAO": 19344.82,
+      "COMBUSTIVEL": 276812.75,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 71831.67,
-      "DESLOCAMENTO": 900928.02,
+      "DESLOCAMENTO": 898238.69,
       "DIVULGACAO": 406900.58,
-      "ESCRITORIO": 392147.07,
+      "ESCRITORIO": 391924.35,
       "HOSPEDAGEM": 62151.09,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 19498.36,
-      "COMBUSTIVEL": 279623.31,
+      "ALIMENTACAO": 19421.59,
+      "COMBUSTIVEL": 278218.03,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 71831.67,
       "DESLOCAMENTO": 945292.21,
       "DIVULGACAO": 406900.58,
-      "ESCRITORIO": 392147.07,
+      "ESCRITORIO": 392089.97,
       "HOSPEDAGEM": 62151.09,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": -76.77,
+      "COMBUSTIVEL": -1405.28,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -44364.19,
+      "DESLOCAMENTO": -47053.52,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -165.62,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 523928.77,
     "2024": 515577.24,
     "2025": 525749.38,
-    "2026": 567824.71
+    "2026": 561948.56
   },
   "monthTotals": {
     "2023-01": 1396.94,
@@ -107,11 +107,11 @@
     "2026-09": 18234.44,
     "2026-10": 91989.89,
     "2026-11": 33177.63,
-    "2026-12": 1539.15
+    "2026-12": -4337.0
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
-    "amountNet": 900928.02,
-    "percent": 42.24
+    "amountNet": 898238.69,
+    "percent": 42.23
   }
 }

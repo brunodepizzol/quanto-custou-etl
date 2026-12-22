@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160161,
-    "generatedAt": "2026-12-21T10:45:45.683443Z",
+    "generatedAt": "2026-12-22T10:23:53.680413Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,38 +15,38 @@
     "slug": "marcelo-queiroz"
   },
   "mandateTotals": {
-    "amountNet": 1616316.62,
-    "amountGross": 1676996.27,
-    "amountAdjustments": -60679.65,
+    "amountNet": 1588578.04,
+    "amountGross": 1663126.98,
+    "amountAdjustments": -74548.94,
     "recordsCount": 891,
     "byCategoryNet": {
-      "ALIMENTACAO": 2847.02,
-      "COMBUSTIVEL": 78393.33,
+      "ALIMENTACAO": 2417.16,
+      "COMBUSTIVEL": 76484.61,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 1235.96,
-      "DESLOCAMENTO": 579773.39,
+      "DESLOCAMENTO": 554373.39,
       "DIVULGACAO": 926545.44,
       "ESCRITORIO": 24815.04,
       "HOSPEDAGEM": 2706.44,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 2847.02,
-      "COMBUSTIVEL": 78393.33,
+      "ALIMENTACAO": 2632.09,
+      "COMBUSTIVEL": 77438.97,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 1235.96,
-      "DESLOCAMENTO": 640453.04,
+      "DESLOCAMENTO": 627753.04,
       "DIVULGACAO": 926545.44,
       "ESCRITORIO": 24815.04,
       "HOSPEDAGEM": 2706.44,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": -214.93,
+      "COMBUSTIVEL": -954.36,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -60679.65,
+      "DESLOCAMENTO": -73379.65,
       "DIVULGACAO": 0.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
@@ -57,7 +57,7 @@
     "2023": 481520.98,
     "2024": 472506.53,
     "2025": 340775.2,
-    "2026": 321513.91
+    "2026": 293775.33
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 22674.83,
     "2026-10": 67769.11,
     "2026-11": 24089.72,
-    "2026-12": 13869.29
+    "2026-12": -13869.29
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 926545.44,
-    "percent": 57.32
+    "percent": 58.33
   }
 }

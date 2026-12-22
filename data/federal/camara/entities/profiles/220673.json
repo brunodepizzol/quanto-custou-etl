@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220673,
-    "generatedAt": "2026-12-21T10:45:45.823049Z",
+    "generatedAt": "2026-12-22T10:23:53.832122Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "delegado-caveira"
   },
   "mandateTotals": {
-    "amountNet": 825795.88,
-    "amountGross": 834004.61,
-    "amountAdjustments": -8208.73,
+    "amountNet": 824425.62,
+    "amountGross": 833319.48,
+    "amountAdjustments": -8893.86,
     "recordsCount": 636,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 132603.55,
+      "COMBUSTIVEL": 131233.29,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 86887.05,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 132603.55,
+      "COMBUSTIVEL": 131918.42,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 95095.78,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -685.13,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -8208.73,
@@ -57,7 +57,7 @@
     "2023": 184868.97,
     "2024": 224013.33,
     "2025": 271853.95,
-    "2026": 145059.63
+    "2026": 143689.37
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 0.0,
     "2026-10": 15725.35,
     "2026-11": 3785.26,
-    "2026-12": 685.13
+    "2026-12": -685.13
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 551767.0,
-    "percent": 66.82
+    "percent": 66.93
   }
 }

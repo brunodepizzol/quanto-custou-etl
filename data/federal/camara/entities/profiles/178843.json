@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 178843,
-    "generatedAt": "2026-12-21T10:45:45.704600Z",
+    "generatedAt": "2026-12-22T10:23:53.703459Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "marx-beltrão"
   },
   "mandateTotals": {
-    "amountNet": 1911833.77,
-    "amountGross": 2123534.87,
-    "amountAdjustments": -211701.1,
+    "amountNet": 1906243.83,
+    "amountGross": 2120739.9,
+    "amountAdjustments": -214496.07,
     "recordsCount": 962,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 110414.24,
+      "COMBUSTIVEL": 104824.3,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 297269.13,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 110414.24,
+      "COMBUSTIVEL": 107619.27,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 508970.23,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -2794.97,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -211701.1,
@@ -57,7 +57,7 @@
     "2023": 523824.96,
     "2024": 523036.41,
     "2025": 537673.87,
-    "2026": 327298.53
+    "2026": 321708.59
   },
   "monthTotals": {
     "2023-01": 34320.0,
@@ -107,11 +107,11 @@
     "2026-09": 0.0,
     "2026-10": 78924.48,
     "2026-11": 4235.24,
-    "2026-12": 2794.97
+    "2026-12": -2794.97
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1501605.0,
-    "percent": 78.54
+    "percent": 78.77
   }
 }

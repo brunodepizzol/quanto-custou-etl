@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 107283,
-    "generatedAt": "2026-12-21T10:45:45.666512Z",
+    "generatedAt": "2026-12-22T10:23:53.662224Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,46 +15,46 @@
     "slug": "gleisi-hoffmann"
   },
   "mandateTotals": {
-    "amountNet": 267890.26,
-    "amountGross": 267890.26,
-    "amountAdjustments": 0.0,
-    "recordsCount": 181,
+    "amountNet": 140102.48,
+    "amountGross": 204582.29,
+    "amountAdjustments": -64479.81,
+    "recordsCount": 185,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 20244.47,
+      "COMBUSTIVEL": 15441.09,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4789.81,
       "DESLOCAMENTO": 2515.9,
-      "DIVULGACAO": 105852.76,
-      "ESCRITORIO": 116495.64,
+      "DIVULGACAO": -14142.24,
+      "ESCRITORIO": 113506.24,
       "HOSPEDAGEM": 17991.68,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 20244.47,
+      "COMBUSTIVEL": 18428.7,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4789.81,
       "DESLOCAMENTO": 2515.9,
-      "DIVULGACAO": 105852.76,
-      "ESCRITORIO": 116495.64,
+      "DIVULGACAO": 45855.26,
+      "ESCRITORIO": 115000.94,
       "HOSPEDAGEM": 17991.68,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -2987.61,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "DIVULGACAO": -59997.5,
+      "ESCRITORIO": -1494.7,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 267890.26
+    "2026": 140102.48
   },
   "monthTotals": {
     "2026-01": 0.0,
@@ -68,11 +68,11 @@
     "2026-09": 16941.26,
     "2026-10": 20728.58,
     "2026-11": 53702.92,
-    "2026-12": 63307.97
+    "2026-12": -64479.81
   },
   "topCategory": {
     "category": "ESCRITORIO",
-    "amountNet": 116495.64,
-    "percent": 43.49
+    "amountNet": 113506.24,
+    "percent": 81.02
   }
 }

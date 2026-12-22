@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204419,
-    "generatedAt": "2026-12-21T10:45:45.736388Z",
+    "generatedAt": "2026-12-22T10:23:53.738134Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,9 +15,9 @@
     "slug": "glaustin-da-fokus"
   },
   "mandateTotals": {
-    "amountNet": 1659773.77,
-    "amountGross": 1659773.77,
-    "amountAdjustments": 0.0,
+    "amountNet": 1416027.51,
+    "amountGross": 1537900.77,
+    "amountAdjustments": -121873.26,
     "recordsCount": 79,
     "byCategoryNet": {
       "ALIMENTACAO": 78.73,
@@ -25,7 +25,7 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 260709.0,
-      "DIVULGACAO": 1387272.3,
+      "DIVULGACAO": 1143526.04,
       "ESCRITORIO": 11713.74,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -36,7 +36,7 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 260709.0,
-      "DIVULGACAO": 1387272.3,
+      "DIVULGACAO": 1265399.3,
       "ESCRITORIO": 11713.74,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -47,7 +47,7 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -121873.26,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 457776.77,
     "2024": 379767.7,
     "2025": 311132.8,
-    "2026": 511096.5
+    "2026": 267350.24
   },
   "monthTotals": {
     "2023-01": 55402.94,
@@ -107,11 +107,11 @@
     "2026-09": 12707.0,
     "2026-10": 52555.5,
     "2026-11": 51781.0,
-    "2026-12": 121873.0
+    "2026-12": -121873.26
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 1387272.3,
-    "percent": 83.58
+    "amountNet": 1143526.04,
+    "percent": 80.76
   }
 }

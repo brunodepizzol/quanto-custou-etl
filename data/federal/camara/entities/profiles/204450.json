@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204450,
-    "generatedAt": "2026-12-21T10:45:45.740940Z",
+    "generatedAt": "2026-12-22T10:23:53.742867Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,18 +15,18 @@
     "slug": "doutor-luizinho"
   },
   "mandateTotals": {
-    "amountNet": 1082497.29,
-    "amountGross": 1202891.95,
-    "amountAdjustments": -120394.66,
-    "recordsCount": 910,
+    "amountNet": 1079247.6,
+    "amountGross": 1201679.95,
+    "amountAdjustments": -122432.35,
+    "recordsCount": 912,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 168506.45,
+      "COMBUSTIVEL": 167680.76,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 33094.98,
       "DESLOCAMENTO": 583924.93,
       "DIVULGACAO": 276307.0,
-      "ESCRITORIO": 20663.93,
+      "ESCRITORIO": 18239.93,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
@@ -37,18 +37,18 @@
       "CORREIOS_TELEFONIA": 33094.98,
       "DESLOCAMENTO": 704319.59,
       "DIVULGACAO": 276307.0,
-      "ESCRITORIO": 20663.93,
+      "ESCRITORIO": 19451.93,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -825.69,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -120394.66,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -1212.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 53109.84,
     "2024": 413469.74,
     "2025": 429467.16,
-    "2026": 186450.55
+    "2026": 183200.86
   },
   "monthTotals": {
     "2023-01": 235.8,
@@ -107,11 +107,11 @@
     "2026-09": 13455.77,
     "2026-10": 16480.09,
     "2026-11": 3390.49,
-    "2026-12": 1212.0
+    "2026-12": -2037.69
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 583924.93,
-    "percent": 53.94
+    "percent": 54.1
   }
 }

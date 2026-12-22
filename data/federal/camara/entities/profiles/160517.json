@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160517,
-    "generatedAt": "2026-12-21T10:45:45.684921Z",
+    "generatedAt": "2026-12-22T10:23:53.682013Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "paulo-folletto"
   },
   "mandateTotals": {
-    "amountNet": 1911263.39,
-    "amountGross": 1939009.05,
-    "amountAdjustments": -27745.66,
+    "amountNet": 1909137.07,
+    "amountGross": 1937945.89,
+    "amountAdjustments": -28808.82,
     "recordsCount": 1031,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 153082.76,
+      "COMBUSTIVEL": 150956.44,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 22948.44,
       "DESLOCAMENTO": 535013.04,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 153082.76,
+      "COMBUSTIVEL": 152019.6,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 22948.44,
       "DESLOCAMENTO": 562758.7,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1063.16,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -27745.66,
@@ -57,7 +57,7 @@
     "2023": 499000.78,
     "2024": 520060.13,
     "2025": 569479.23,
-    "2026": 322723.25
+    "2026": 320596.93
   },
   "monthTotals": {
     "2023-01": 6845.6,
@@ -107,11 +107,11 @@
     "2026-09": 16027.81,
     "2026-10": 48338.3,
     "2026-11": 9585.45,
-    "2026-12": 1063.16
+    "2026-12": -1063.16
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 765437.8,
-    "percent": 40.05
+    "percent": 40.09
   }
 }

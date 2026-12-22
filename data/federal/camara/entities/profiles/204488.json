@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204488,
-    "generatedAt": "2026-12-21T10:45:45.747511Z",
+    "generatedAt": "2026-12-22T10:23:53.749870Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "célio-studart"
   },
   "mandateTotals": {
-    "amountNet": 1910896.62,
-    "amountGross": 1959941.25,
-    "amountAdjustments": -49044.63,
+    "amountNet": 1904378.42,
+    "amountGross": 1956682.15,
+    "amountAdjustments": -52303.73,
     "recordsCount": 699,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 251219.88,
+      "COMBUSTIVEL": 245219.88,
       "CONSULTORIA_SERVICOS": 10000.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 251715.91,
       "DIVULGACAO": 1162552.21,
-      "ESCRITORIO": 233616.87,
+      "ESCRITORIO": 233098.67,
       "HOSPEDAGEM": 1791.75,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 251219.88,
+      "COMBUSTIVEL": 248219.88,
       "CONSULTORIA_SERVICOS": 10000.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 300760.54,
       "DIVULGACAO": 1162552.21,
-      "ESCRITORIO": 233616.87,
+      "ESCRITORIO": 233357.77,
       "HOSPEDAGEM": 1791.75,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -3000.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -49044.63,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -259.1,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 436685.22,
     "2024": 540527.13,
     "2025": 572934.97,
-    "2026": 360749.3
+    "2026": 354231.1
   },
   "monthTotals": {
     "2023-01": 19793.93,
@@ -107,11 +107,11 @@
     "2026-09": 13500.0,
     "2026-10": 66230.0,
     "2026-11": 45180.0,
-    "2026-12": 3259.1
+    "2026-12": -3259.1
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1162552.21,
-    "percent": 60.84
+    "percent": 61.05
   }
 }

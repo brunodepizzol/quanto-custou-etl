@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220588,
-    "generatedAt": "2026-12-21T10:45:45.795278Z",
+    "generatedAt": "2026-12-22T10:23:53.803072Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "roberto-duarte"
   },
   "mandateTotals": {
-    "amountNet": 2011940.29,
-    "amountGross": 2049564.55,
-    "amountAdjustments": -37624.26,
+    "amountNet": 2008660.55,
+    "amountGross": 2047924.68,
+    "amountAdjustments": -39264.13,
     "recordsCount": 1622,
     "byCategoryNet": {
       "ALIMENTACAO": 551.41,
-      "COMBUSTIVEL": 229021.49,
+      "COMBUSTIVEL": 225741.75,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 18677.67,
       "DESLOCAMENTO": 689907.99,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 551.41,
-      "COMBUSTIVEL": 229021.49,
+      "COMBUSTIVEL": 227381.62,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 18677.67,
       "DESLOCAMENTO": 727532.25,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1639.87,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -37624.26,
@@ -57,7 +57,7 @@
     "2023": 419649.43,
     "2024": 568839.67,
     "2025": 602959.62,
-    "2026": 420491.57
+    "2026": 417211.83
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 21732.79,
     "2026-10": 51229.55,
     "2026-11": 44840.59,
-    "2026-12": 1639.87
+    "2026-12": -1639.87
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 747815.1,
-    "percent": 37.17
+    "percent": 37.23
   }
 }

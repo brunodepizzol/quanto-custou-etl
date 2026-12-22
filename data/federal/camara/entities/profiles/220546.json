@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220546,
-    "generatedAt": "2026-12-21T10:45:45.782112Z",
+    "generatedAt": "2026-12-22T10:23:53.779719Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,24 +15,24 @@
     "slug": "rodolfo-nogueira"
   },
   "mandateTotals": {
-    "amountNet": 2236147.69,
-    "amountGross": 2444602.81,
-    "amountAdjustments": -208455.12,
-    "recordsCount": 1528,
+    "amountNet": 2231339.03,
+    "amountGross": 2442472.18,
+    "amountAdjustments": -211133.15,
+    "recordsCount": 1529,
     "byCategoryNet": {
       "ALIMENTACAO": 519.4,
-      "COMBUSTIVEL": 252525.16,
+      "COMBUSTIVEL": 248263.9,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 36978.18,
       "DESLOCAMENTO": 617910.06,
       "DIVULGACAO": 1173177.21,
-      "ESCRITORIO": 132938.13,
+      "ESCRITORIO": 132390.73,
       "HOSPEDAGEM": 22099.55,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 519.4,
-      "COMBUSTIVEL": 252525.16,
+      "COMBUSTIVEL": 250394.53,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 36978.18,
       "DESLOCAMENTO": 826365.18,
@@ -43,12 +43,12 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -2130.63,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -208455.12,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -547.4,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 520642.09,
     "2024": 555486.91,
     "2025": 573958.4,
-    "2026": 586060.29
+    "2026": 581251.63
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 20462.82,
     "2026-10": 81638.86,
     "2026-11": 96754.16,
-    "2026-12": 2130.63
+    "2026-12": -2678.03
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1173177.21,
-    "percent": 52.46
+    "percent": 52.58
   }
 }

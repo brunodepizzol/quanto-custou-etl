@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 152605,
-    "generatedAt": "2026-12-21T10:45:45.681675Z",
+    "generatedAt": "2026-12-22T10:23:53.678448Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,46 +15,46 @@
     "slug": "glauber-braga"
   },
   "mandateTotals": {
-    "amountNet": 46322.13,
-    "amountGross": 46322.13,
-    "amountAdjustments": 0.0,
+    "amountNet": 44782.19,
+    "amountGross": 45552.16,
+    "amountAdjustments": -769.97,
     "recordsCount": 93,
     "byCategoryNet": {
-      "ALIMENTACAO": 41.75,
-      "COMBUSTIVEL": 12411.4,
+      "ALIMENTACAO": -21.77,
+      "COMBUSTIVEL": 12037.88,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4347.2,
       "DESLOCAMENTO": 0.0,
       "DIVULGACAO": 7000.0,
-      "ESCRITORIO": 22107.98,
+      "ESCRITORIO": 21005.08,
       "HOSPEDAGEM": 413.8,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 41.75,
-      "COMBUSTIVEL": 12411.4,
+      "ALIMENTACAO": 9.99,
+      "COMBUSTIVEL": 12224.64,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4347.2,
       "DESLOCAMENTO": 0.0,
       "DIVULGACAO": 7000.0,
-      "ESCRITORIO": 22107.98,
+      "ESCRITORIO": 21556.53,
       "HOSPEDAGEM": 413.8,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": -31.76,
+      "COMBUSTIVEL": -186.76,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -551.45,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 46322.13
+    "2026": 44782.19
   },
   "monthTotals": {
     "2026-01": 0.0,
@@ -68,11 +68,11 @@
     "2026-09": 4014.13,
     "2026-10": 14810.7,
     "2026-11": 3726.93,
-    "2026-12": 769.97
+    "2026-12": -769.97
   },
   "topCategory": {
     "category": "ESCRITORIO",
-    "amountNet": 22107.98,
-    "percent": 47.73
+    "amountNet": 21005.08,
+    "percent": 46.9
   }
 }

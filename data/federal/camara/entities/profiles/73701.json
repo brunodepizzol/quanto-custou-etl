@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 73701,
-    "generatedAt": "2026-12-21T10:45:45.642545Z",
+    "generatedAt": "2026-12-22T10:23:53.636255Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "benedita-da-silva"
   },
   "mandateTotals": {
-    "amountNet": 1587834.57,
-    "amountGross": 1650002.39,
-    "amountAdjustments": -62167.82,
+    "amountNet": 1584529.05,
+    "amountGross": 1648349.63,
+    "amountAdjustments": -63820.58,
     "recordsCount": 1244,
     "byCategoryNet": {
       "ALIMENTACAO": 5881.88,
-      "COMBUSTIVEL": 137783.44,
+      "COMBUSTIVEL": 134477.92,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 19935.04,
       "DESLOCAMENTO": 222129.46,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 5881.88,
-      "COMBUSTIVEL": 137783.44,
+      "COMBUSTIVEL": 136130.68,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 19935.04,
       "DESLOCAMENTO": 284297.28,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1652.76,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -62167.82,
@@ -57,7 +57,7 @@
     "2023": 422878.51,
     "2024": 422317.3,
     "2025": 463586.16,
-    "2026": 279052.6
+    "2026": 275747.08
   },
   "monthTotals": {
     "2023-01": 16235.95,
@@ -107,11 +107,11 @@
     "2026-09": 6617.63,
     "2026-10": 38867.87,
     "2026-11": 41895.55,
-    "2026-12": 1652.76
+    "2026-12": -1652.76
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 774100.0,
-    "percent": 48.75
+    "percent": 48.85
   }
 }

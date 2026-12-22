@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220714,
-    "generatedAt": "2026-12-21T10:45:45.835432Z",
+    "generatedAt": "2026-12-22T10:23:53.844863Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "adail-filho"
   },
   "mandateTotals": {
-    "amountNet": 2050526.64,
-    "amountGross": 2072819.83,
-    "amountAdjustments": -22293.19,
+    "amountNet": 2048426.64,
+    "amountGross": 2071769.83,
+    "amountAdjustments": -23343.19,
     "recordsCount": 829,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 138890.96,
+      "COMBUSTIVEL": 136790.96,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 1864.35,
       "DESLOCAMENTO": 782876.13,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 138890.96,
+      "COMBUSTIVEL": 137840.96,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 1864.35,
       "DESLOCAMENTO": 805169.32,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1050.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -22293.19,
@@ -57,7 +57,7 @@
     "2023": 560994.45,
     "2024": 597331.79,
     "2025": 578439.87,
-    "2026": 313760.53
+    "2026": 311660.53
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 6713.96,
     "2026-10": 7846.25,
     "2026-11": 8320.38,
-    "2026-12": 1050.0
+    "2026-12": -1050.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1125950.0,
-    "percent": 54.91
+    "percent": 54.97
   }
 }

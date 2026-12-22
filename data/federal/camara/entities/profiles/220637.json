@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220637,
-    "generatedAt": "2026-12-21T10:45:45.810519Z",
+    "generatedAt": "2026-12-22T10:23:53.819424Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,46 +15,46 @@
     "slug": "marina-silva"
   },
   "mandateTotals": {
-    "amountNet": 60176.6,
-    "amountGross": 78269.66,
-    "amountAdjustments": -18093.06,
-    "recordsCount": 148,
+    "amountNet": 58249.6,
+    "amountGross": 77806.16,
+    "amountAdjustments": -19556.56,
+    "recordsCount": 149,
     "byCategoryNet": {
       "ALIMENTACAO": 2110.52,
-      "COMBUSTIVEL": 10990.21,
+      "COMBUSTIVEL": 9364.41,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 708.61,
       "DESLOCAMENTO": 47040.0,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 11295.85,
+      "ESCRITORIO": 10994.65,
       "HOSPEDAGEM": 6124.47,
       "OUTROS": -18093.06
     },
     "byCategoryGross": {
       "ALIMENTACAO": 2110.52,
-      "COMBUSTIVEL": 10990.21,
+      "COMBUSTIVEL": 10677.31,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 708.61,
       "DESLOCAMENTO": 47040.0,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 11295.85,
+      "ESCRITORIO": 11145.25,
       "HOSPEDAGEM": 6124.47,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1312.9,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -150.6,
       "HOSPEDAGEM": 0.0,
       "OUTROS": -18093.06
     }
   },
   "yearTotals": {
-    "2026": 60176.6
+    "2026": 58249.6
   },
   "monthTotals": {
     "2026-01": 0.0,
@@ -68,11 +68,11 @@
     "2026-09": 11856.18,
     "2026-10": 1988.73,
     "2026-11": 0.0,
-    "2026-12": 463.5
+    "2026-12": -1463.5
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 47040.0,
-    "percent": 78.17
+    "percent": 80.76
   }
 }

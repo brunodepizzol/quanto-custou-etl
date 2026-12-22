@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 73801,
-    "generatedAt": "2026-12-21T10:45:45.644062Z",
+    "generatedAt": "2026-12-22T10:23:53.637827Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "renildo-calheiros"
   },
   "mandateTotals": {
-    "amountNet": 1620005.36,
-    "amountGross": 1651632.15,
-    "amountAdjustments": -31626.79,
-    "recordsCount": 1371,
+    "amountNet": 1616878.36,
+    "amountGross": 1650862.15,
+    "amountAdjustments": -33983.79,
+    "recordsCount": 1377,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 184402.96,
+      "COMBUSTIVEL": 181275.96,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 29252.11,
       "DESLOCAMENTO": 670477.63,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 184402.96,
+      "COMBUSTIVEL": 183632.96,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 29252.11,
       "DESLOCAMENTO": 702104.42,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -2357.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -31626.79,
@@ -57,7 +57,7 @@
     "2023": 393980.18,
     "2024": 424750.05,
     "2025": 438325.36,
-    "2026": 362949.77
+    "2026": 359822.77
   },
   "monthTotals": {
     "2023-01": 10276.81,
@@ -107,11 +107,11 @@
     "2026-09": 27674.32,
     "2026-10": 30514.63,
     "2026-11": 12059.29,
-    "2026-12": 770.0
+    "2026-12": -2357.0
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 670477.63,
-    "percent": 41.39
+    "percent": 41.47
   }
 }

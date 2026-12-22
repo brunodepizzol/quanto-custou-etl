@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 221338,
-    "generatedAt": "2026-12-21T10:45:45.837239Z",
+    "generatedAt": "2026-12-22T10:23:53.846737Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,16 +15,16 @@
     "slug": "professora-luciene-cavalcante"
   },
   "mandateTotals": {
-    "amountNet": 1438244.71,
-    "amountGross": 1460586.57,
-    "amountAdjustments": -22341.86,
-    "recordsCount": 1391,
+    "amountNet": 1437255.17,
+    "amountGross": 1460518.32,
+    "amountAdjustments": -23263.15,
+    "recordsCount": 1392,
     "byCategoryNet": {
       "ALIMENTACAO": 161.25,
-      "COMBUSTIVEL": 13710.23,
+      "COMBUSTIVEL": 13573.73,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 546822.27,
+      "DESLOCAMENTO": 545969.23,
       "DIVULGACAO": 634752.01,
       "ESCRITORIO": 215182.54,
       "HOSPEDAGEM": 27616.41,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 161.25,
-      "COMBUSTIVEL": 13710.23,
+      "COMBUSTIVEL": 13641.98,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 569164.13,
@@ -43,10 +43,10 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -68.25,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -22341.86,
+      "DESLOCAMENTO": -23194.9,
       "DIVULGACAO": 0.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
@@ -57,7 +57,7 @@
     "2023": 278880.45,
     "2024": 452092.85,
     "2025": 468842.3,
-    "2026": 238429.11
+    "2026": 237439.57
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 18046.43,
     "2026-10": 10660.03,
     "2026-11": 3183.03,
-    "2026-12": 68.25
+    "2026-12": -921.29
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 634752.01,
-    "percent": 44.13
+    "percent": 44.16
   }
 }

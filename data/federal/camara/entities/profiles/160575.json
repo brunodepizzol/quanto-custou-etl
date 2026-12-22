@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160575,
-    "generatedAt": "2026-12-21T10:45:45.691006Z",
+    "generatedAt": "2026-12-22T10:23:53.688248Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "erika-kokay"
   },
   "mandateTotals": {
-    "amountNet": 1485799.54,
-    "amountGross": 1485799.54,
-    "amountAdjustments": 0.0,
+    "amountNet": 1481059.88,
+    "amountGross": 1483429.71,
+    "amountAdjustments": -2369.83,
     "recordsCount": 2136,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 102929.7,
+      "COMBUSTIVEL": 99540.16,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 7766.45,
       "DESLOCAMENTO": 0.0,
       "DIVULGACAO": 1299479.67,
-      "ESCRITORIO": 75623.72,
+      "ESCRITORIO": 74273.6,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 102929.7,
+      "COMBUSTIVEL": 101234.93,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 7766.45,
       "DESLOCAMENTO": 0.0,
       "DIVULGACAO": 1299479.67,
-      "ESCRITORIO": 75623.72,
+      "ESCRITORIO": 74948.66,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1694.77,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -675.06,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 389967.48,
     "2024": 402214.44,
     "2025": 432742.97,
-    "2026": 260874.65
+    "2026": 256134.99
   },
   "monthTotals": {
     "2023-01": 340.1,
@@ -107,11 +107,11 @@
     "2026-09": 643.23,
     "2026-10": 33221.47,
     "2026-11": 3489.61,
-    "2026-12": 2369.83
+    "2026-12": -2369.83
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1299479.67,
-    "percent": 87.46
+    "percent": 87.74
   }
 }

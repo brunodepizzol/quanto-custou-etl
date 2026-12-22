@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220629,
-    "generatedAt": "2026-12-21T10:45:45.808347Z",
+    "generatedAt": "2026-12-22T10:23:53.817045Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,9 +15,9 @@
     "slug": "dandara"
   },
   "mandateTotals": {
-    "amountNet": 1551891.66,
-    "amountGross": 1568261.16,
-    "amountAdjustments": -16369.5,
+    "amountNet": 1527891.66,
+    "amountGross": 1556261.16,
+    "amountAdjustments": -28369.5,
     "recordsCount": 880,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
@@ -25,7 +25,7 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 1481.71,
       "DESLOCAMENTO": 468002.85,
-      "DIVULGACAO": 897273.82,
+      "DIVULGACAO": 873273.82,
       "ESCRITORIO": 142688.14,
       "HOSPEDAGEM": 16972.19,
       "OUTROS": 0.0
@@ -36,7 +36,7 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 1481.71,
       "DESLOCAMENTO": 484372.35,
-      "DIVULGACAO": 897273.82,
+      "DIVULGACAO": 885273.82,
       "ESCRITORIO": 142688.14,
       "HOSPEDAGEM": 16972.19,
       "OUTROS": 0.0
@@ -47,7 +47,7 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -16369.5,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -12000.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 378274.41,
     "2024": 457438.15,
     "2025": 497622.13,
-    "2026": 218556.97
+    "2026": 194556.97
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 1723.56,
     "2026-10": 39500.0,
     "2026-11": 0.0,
-    "2026-12": 12000.0
+    "2026-12": -12000.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 897273.82,
-    "percent": 57.82
+    "amountNet": 873273.82,
+    "percent": 57.16
   }
 }

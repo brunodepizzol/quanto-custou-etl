@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 178989,
-    "generatedAt": "2026-12-21T10:45:45.719590Z",
+    "generatedAt": "2026-12-22T10:23:53.720009Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "renata-abreu"
   },
   "mandateTotals": {
-    "amountNet": 1624609.22,
-    "amountGross": 1715189.31,
-    "amountAdjustments": -90580.09,
+    "amountNet": 1624009.22,
+    "amountGross": 1714889.31,
+    "amountAdjustments": -90880.09,
     "recordsCount": 862,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 105449.63,
+      "COMBUSTIVEL": 104849.63,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 47297.15,
       "DESLOCAMENTO": 300764.19,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 105449.63,
+      "COMBUSTIVEL": 105149.63,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 47297.15,
       "DESLOCAMENTO": 391344.28,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -300.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -90580.09,
@@ -57,7 +57,7 @@
     "2023": 504783.88,
     "2024": 349041.83,
     "2025": 538579.34,
-    "2026": 232204.17
+    "2026": 231604.17
   },
   "monthTotals": {
     "2023-01": 869.87,
@@ -107,11 +107,11 @@
     "2026-09": 0.0,
     "2026-10": 14450.07,
     "2026-11": 15663.46,
-    "2026-12": 300.0
+    "2026-12": -300.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 944180.87,
-    "percent": 58.12
+    "percent": 58.14
   }
 }

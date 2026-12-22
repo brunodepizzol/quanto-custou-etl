@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204391,
-    "generatedAt": "2026-12-21T10:45:45.731176Z",
+    "generatedAt": "2026-12-22T10:23:53.732576Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,39 +15,39 @@
     "slug": "josé-nelto"
   },
   "mandateTotals": {
-    "amountNet": 1814983.08,
-    "amountGross": 1814983.08,
-    "amountAdjustments": 0.0,
+    "amountNet": 1795957.6,
+    "amountGross": 1805470.34,
+    "amountAdjustments": -9512.74,
     "recordsCount": 800,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 245833.44,
+      "COMBUSTIVEL": 238807.96,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 28857.33,
-      "DIVULGACAO": 1509010.8,
+      "DIVULGACAO": 1497010.8,
       "ESCRITORIO": 2021.4,
       "HOSPEDAGEM": 29260.11,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 245833.44,
+      "COMBUSTIVEL": 242320.7,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 28857.33,
-      "DIVULGACAO": 1509010.8,
+      "DIVULGACAO": 1503010.8,
       "ESCRITORIO": 2021.4,
       "HOSPEDAGEM": 29260.11,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -3512.74,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -6000.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 464091.7,
     "2024": 495383.31,
     "2025": 495504.84,
-    "2026": 360003.23
+    "2026": 340977.75
   },
   "monthTotals": {
     "2023-01": 13000.0,
@@ -107,11 +107,11 @@
     "2026-09": 0.0,
     "2026-10": 2973.42,
     "2026-11": 47002.11,
-    "2026-12": 9512.74
+    "2026-12": -9512.74
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 1509010.8,
-    "percent": 83.14
+    "amountNet": 1497010.8,
+    "percent": 83.35
   }
 }

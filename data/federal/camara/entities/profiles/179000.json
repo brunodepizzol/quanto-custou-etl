@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 179000,
-    "generatedAt": "2026-12-21T10:45:45.721069Z",
+    "generatedAt": "2026-12-22T10:23:53.721759Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "marcelo-álvaro-antônio"
   },
   "mandateTotals": {
-    "amountNet": 1834971.84,
-    "amountGross": 1924197.42,
-    "amountAdjustments": -89225.58,
+    "amountNet": 1825696.74,
+    "amountGross": 1919559.87,
+    "amountAdjustments": -93863.13,
     "recordsCount": 2047,
     "byCategoryNet": {
       "ALIMENTACAO": 17584.1,
-      "COMBUSTIVEL": 222426.94,
+      "COMBUSTIVEL": 216561.84,
       "CONSULTORIA_SERVICOS": 9000.0,
       "CORREIOS_TELEFONIA": 33589.7,
       "DESLOCAMENTO": 764982.15,
       "DIVULGACAO": 393090.0,
-      "ESCRITORIO": 361359.61,
+      "ESCRITORIO": 357949.61,
       "HOSPEDAGEM": 32939.34,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 17584.1,
-      "COMBUSTIVEL": 222426.94,
+      "COMBUSTIVEL": 219494.39,
       "CONSULTORIA_SERVICOS": 9000.0,
       "CORREIOS_TELEFONIA": 33589.7,
       "DESLOCAMENTO": 854207.73,
       "DIVULGACAO": 393090.0,
-      "ESCRITORIO": 361359.61,
+      "ESCRITORIO": 359654.61,
       "HOSPEDAGEM": 32939.34,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -2932.55,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -89225.58,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -1705.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 465248.09,
     "2024": 503066.25,
     "2025": 484771.67,
-    "2026": 381885.83
+    "2026": 372610.73
   },
   "monthTotals": {
     "2023-01": 2621.66,
@@ -107,11 +107,11 @@
     "2026-09": 21416.89,
     "2026-10": 46523.26,
     "2026-11": 26443.56,
-    "2026-12": 4637.55
+    "2026-12": -4637.55
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 764982.15,
-    "percent": 41.69
+    "percent": 41.9
   }
 }

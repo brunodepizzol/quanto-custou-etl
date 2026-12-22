@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204559,
-    "generatedAt": "2026-12-21T10:45:45.761411Z",
+    "generatedAt": "2026-12-22T10:23:53.764539Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "zé-neto"
   },
   "mandateTotals": {
-    "amountNet": 1663604.88,
-    "amountGross": 1702633.55,
-    "amountAdjustments": -39028.67,
+    "amountNet": 1662874.88,
+    "amountGross": 1702268.55,
+    "amountAdjustments": -39393.67,
     "recordsCount": 1388,
     "byCategoryNet": {
-      "ALIMENTACAO": 5963.89,
-      "COMBUSTIVEL": 319074.34,
+      "ALIMENTACAO": 5633.89,
+      "COMBUSTIVEL": 318674.34,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 51228.7,
       "DESLOCAMENTO": 326885.37,
@@ -31,8 +31,8 @@
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 5963.89,
-      "COMBUSTIVEL": 319074.34,
+      "ALIMENTACAO": 5798.89,
+      "COMBUSTIVEL": 318874.34,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 51228.7,
       "DESLOCAMENTO": 365914.04,
@@ -42,8 +42,8 @@
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": -165.0,
+      "COMBUSTIVEL": -200.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -39028.67,
@@ -57,7 +57,7 @@
     "2023": 535766.88,
     "2024": 314769.58,
     "2025": 511314.2,
-    "2026": 301754.22
+    "2026": 301024.22
   },
   "monthTotals": {
     "2023-01": 26423.99,
@@ -107,11 +107,11 @@
     "2026-09": 21363.39,
     "2026-10": 30203.31,
     "2026-11": 23389.0,
-    "2026-12": 365.0
+    "2026-12": -365.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 632369.53,
-    "percent": 38.01
+    "percent": 38.03
   }
 }

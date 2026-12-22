@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220548,
-    "generatedAt": "2026-12-21T10:45:45.782868Z",
+    "generatedAt": "2026-12-22T10:23:53.780505Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "camila-jara"
   },
   "mandateTotals": {
-    "amountNet": 2102372.63,
-    "amountGross": 2122877.67,
-    "amountAdjustments": -20505.04,
-    "recordsCount": 1971,
+    "amountNet": 2099793.12,
+    "amountGross": 2121717.74,
+    "amountAdjustments": -21924.62,
+    "recordsCount": 1973,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 209042.96,
+      "COMBUSTIVEL": 206463.45,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 20183.07,
       "DESLOCAMENTO": 570368.72,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 209042.96,
+      "COMBUSTIVEL": 207883.03,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 20183.07,
       "DESLOCAMENTO": 590873.76,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1419.58,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -20505.04,
@@ -57,7 +57,7 @@
     "2023": 513822.43,
     "2024": 549396.26,
     "2025": 541641.28,
-    "2026": 497512.66
+    "2026": 494933.15
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 25197.53,
     "2026-10": 91477.44,
     "2026-11": 64339.69,
-    "2026-12": 1159.93
+    "2026-12": -1419.58
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 936841.74,
-    "percent": 44.56
+    "percent": 44.62
   }
 }

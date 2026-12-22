@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 98615,
-    "generatedAt": "2026-12-21T10:45:45.665734Z",
+    "generatedAt": "2026-12-22T10:23:53.661426Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "ismael"
   },
   "mandateTotals": {
-    "amountNet": 1662110.53,
-    "amountGross": 1725344.03,
-    "amountAdjustments": -63233.5,
+    "amountNet": 1644843.25,
+    "amountGross": 1716710.39,
+    "amountAdjustments": -71867.14,
     "recordsCount": 2010,
     "byCategoryNet": {
       "ALIMENTACAO": 1369.67,
-      "COMBUSTIVEL": 273804.59,
+      "COMBUSTIVEL": 266927.71,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2561.08,
       "DESLOCAMENTO": 762661.02,
       "DIVULGACAO": 429211.3,
-      "ESCRITORIO": 152742.3,
+      "ESCRITORIO": 142351.9,
       "HOSPEDAGEM": 67230.57,
       "OUTROS": -27470.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 1369.67,
-      "COMBUSTIVEL": 273804.59,
+      "COMBUSTIVEL": 270366.15,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2561.08,
       "DESLOCAMENTO": 798424.52,
       "DIVULGACAO": 429211.3,
-      "ESCRITORIO": 152742.3,
+      "ESCRITORIO": 147547.1,
       "HOSPEDAGEM": 67230.57,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -3438.44,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -35763.5,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -5195.2,
       "HOSPEDAGEM": 0.0,
       "OUTROS": -27470.0
     }
@@ -57,7 +57,7 @@
     "2023": 349801.52,
     "2024": 497468.23,
     "2025": 516847.21,
-    "2026": 297993.57
+    "2026": 280726.29
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 24194.13,
     "2026-10": 23391.37,
     "2026-11": 10924.45,
-    "2026-12": 8633.64
+    "2026-12": -8633.64
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 762661.02,
-    "percent": 45.89
+    "percent": 46.37
   }
 }

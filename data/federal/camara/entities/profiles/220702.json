@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220702,
-    "generatedAt": "2026-12-21T10:45:45.832562Z",
+    "generatedAt": "2026-12-22T10:23:53.841877Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "geraldo-mendes"
   },
   "mandateTotals": {
-    "amountNet": 1787615.47,
-    "amountGross": 1824592.89,
-    "amountAdjustments": -36977.42,
+    "amountNet": 1786932.61,
+    "amountGross": 1824251.46,
+    "amountAdjustments": -37318.85,
     "recordsCount": 1055,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 72854.14,
+      "COMBUSTIVEL": 72171.28,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2738.6,
       "DESLOCAMENTO": 505766.54,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 72854.14,
+      "COMBUSTIVEL": 72512.71,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2738.6,
       "DESLOCAMENTO": 542743.96,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -341.43,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -36977.42,
@@ -57,7 +57,7 @@
     "2023": 520730.64,
     "2024": 270695.85,
     "2025": 516507.64,
-    "2026": 479681.34
+    "2026": 478998.48
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 28011.87,
     "2026-10": 64130.82,
     "2026-11": 86730.02,
-    "2026-12": 341.43
+    "2026-12": -341.43
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 876101.38,
-    "percent": 49.01
+    "percent": 49.03
   }
 }

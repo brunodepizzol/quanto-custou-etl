@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220578,
-    "generatedAt": "2026-12-21T10:45:45.792789Z",
+    "generatedAt": "2026-12-22T10:23:53.800127Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "josenildo"
   },
   "mandateTotals": {
-    "amountNet": 2135352.25,
-    "amountGross": 2196455.94,
-    "amountAdjustments": -61103.69,
+    "amountNet": 2132158.79,
+    "amountGross": 2194859.21,
+    "amountAdjustments": -62700.42,
     "recordsCount": 1166,
     "byCategoryNet": {
-      "ALIMENTACAO": 9051.49,
-      "COMBUSTIVEL": 119731.74,
+      "ALIMENTACAO": 8847.03,
+      "COMBUSTIVEL": 116742.74,
       "CONSULTORIA_SERVICOS": 9145.61,
       "CORREIOS_TELEFONIA": 13713.3,
       "DESLOCAMENTO": 792599.51,
@@ -31,8 +31,8 @@
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 9051.49,
-      "COMBUSTIVEL": 119731.74,
+      "ALIMENTACAO": 8949.26,
+      "COMBUSTIVEL": 118237.24,
       "CONSULTORIA_SERVICOS": 9145.61,
       "CORREIOS_TELEFONIA": 13713.3,
       "DESLOCAMENTO": 853703.2,
@@ -42,8 +42,8 @@
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": -102.23,
+      "COMBUSTIVEL": -1494.5,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -61103.69,
@@ -57,7 +57,7 @@
     "2023": 525951.21,
     "2024": 545397.98,
     "2025": 615316.41,
-    "2026": 448686.65
+    "2026": 445493.19
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 18402.87,
     "2026-10": 57884.68,
     "2026-11": 52502.46,
-    "2026-12": 1596.73
+    "2026-12": -1596.73
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1025901.29,
-    "percent": 48.04
+    "percent": 48.12
   }
 }

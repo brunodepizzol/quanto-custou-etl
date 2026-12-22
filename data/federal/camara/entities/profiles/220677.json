@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220677,
-    "generatedAt": "2026-12-21T10:45:45.824553Z",
+    "generatedAt": "2026-12-22T10:23:53.833595Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,9 +15,9 @@
     "slug": "keniston-braga"
   },
   "mandateTotals": {
-    "amountNet": 2178161.32,
-    "amountGross": 2214667.22,
-    "amountAdjustments": -36505.9,
+    "amountNet": 2176381.32,
+    "amountGross": 2213777.22,
+    "amountAdjustments": -37395.9,
     "recordsCount": 878,
     "byCategoryNet": {
       "ALIMENTACAO": 905.79,
@@ -26,7 +26,7 @@
       "CORREIOS_TELEFONIA": 22765.14,
       "DESLOCAMENTO": 839007.93,
       "DIVULGACAO": 1085108.93,
-      "ESCRITORIO": 79798.57,
+      "ESCRITORIO": 78018.57,
       "HOSPEDAGEM": 34137.23,
       "OUTROS": 0.0
     },
@@ -37,7 +37,7 @@
       "CORREIOS_TELEFONIA": 22765.14,
       "DESLOCAMENTO": 875513.83,
       "DIVULGACAO": 1085108.93,
-      "ESCRITORIO": 79798.57,
+      "ESCRITORIO": 78908.57,
       "HOSPEDAGEM": 34137.23,
       "OUTROS": 0.0
     },
@@ -48,7 +48,7 @@
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -36505.9,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -890.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 537352.42,
     "2024": 565200.7,
     "2025": 556444.28,
-    "2026": 519163.92
+    "2026": 517383.92
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 20623.12,
     "2026-10": 91106.56,
     "2026-11": 26663.14,
-    "2026-12": 890.0
+    "2026-12": -890.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1085108.93,
-    "percent": 49.82
+    "percent": 49.86
   }
 }

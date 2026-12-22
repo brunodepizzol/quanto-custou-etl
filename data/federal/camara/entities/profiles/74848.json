@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74848,
-    "generatedAt": "2026-12-21T10:45:45.660858Z",
+    "generatedAt": "2026-12-22T10:23:53.656108Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "jandira-feghali"
   },
   "mandateTotals": {
-    "amountNet": 1648001.39,
-    "amountGross": 1803432.43,
-    "amountAdjustments": -155431.04,
-    "recordsCount": 1227,
+    "amountNet": 1644948.92,
+    "amountGross": 1802180.14,
+    "amountAdjustments": -157231.22,
+    "recordsCount": 1229,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 88672.7,
+      "COMBUSTIVEL": 85620.23,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 20174.57,
       "DESLOCAMENTO": 556311.01,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 88672.7,
+      "COMBUSTIVEL": 87420.41,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 20174.57,
       "DESLOCAMENTO": 711742.05,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1800.18,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -155431.04,
@@ -57,7 +57,7 @@
     "2023": 395859.06,
     "2024": 378610.72,
     "2025": 479369.63,
-    "2026": 394161.98
+    "2026": 391109.51
   },
   "monthTotals": {
     "2023-01": 9790.43,
@@ -107,11 +107,11 @@
     "2026-09": 30730.0,
     "2026-10": 54593.38,
     "2026-11": 54697.95,
-    "2026-12": 1252.29
+    "2026-12": -1800.18
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 556311.01,
-    "percent": 33.76
+    "percent": 33.82
   }
 }

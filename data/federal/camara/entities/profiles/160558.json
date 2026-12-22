@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160558,
-    "generatedAt": "2026-12-21T10:45:45.689274Z",
+    "generatedAt": "2026-12-22T10:23:53.686510Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "paulo-freire-costa"
   },
   "mandateTotals": {
-    "amountNet": 1610924.6,
-    "amountGross": 1668718.5,
-    "amountAdjustments": -57793.9,
-    "recordsCount": 873,
+    "amountNet": 1580568.88,
+    "amountGross": 1668215.64,
+    "amountAdjustments": -87646.76,
+    "recordsCount": 874,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 16103.88,
+      "COMBUSTIVEL": 15857.36,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 8407.69,
       "DESLOCAMENTO": 466585.93,
-      "DIVULGACAO": 884880.0,
-      "ESCRITORIO": 234947.1,
+      "DIVULGACAO": 855530.0,
+      "ESCRITORIO": 234187.9,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 16103.88,
+      "COMBUSTIVEL": 15980.62,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 8407.69,
       "DESLOCAMENTO": 524379.83,
       "DIVULGACAO": 884880.0,
-      "ESCRITORIO": 234947.1,
+      "ESCRITORIO": 234567.5,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -123.26,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -57793.9,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "DIVULGACAO": -29350.0,
+      "ESCRITORIO": -379.6,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 476741.97,
     "2024": 467118.77,
     "2025": 459073.71,
-    "2026": 207990.15
+    "2026": 177634.43
   },
   "monthTotals": {
     "2023-01": 12324.27,
@@ -107,11 +107,11 @@
     "2026-09": 6428.8,
     "2026-10": 46933.81,
     "2026-11": 28174.5,
-    "2026-12": 502.86
+    "2026-12": -29852.86
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 884880.0,
-    "percent": 54.93
+    "amountNet": 855530.0,
+    "percent": 54.13
   }
 }

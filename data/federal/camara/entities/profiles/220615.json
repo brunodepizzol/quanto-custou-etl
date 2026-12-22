@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220615,
-    "generatedAt": "2026-12-21T10:45:45.803927Z",
+    "generatedAt": "2026-12-22T10:23:53.812341Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,24 +15,24 @@
     "slug": "pastor-henrique-vieira"
   },
   "mandateTotals": {
-    "amountNet": 1884770.74,
-    "amountGross": 1956515.62,
-    "amountAdjustments": -71744.88,
-    "recordsCount": 1488,
+    "amountNet": 1880035.89,
+    "amountGross": 1954973.6,
+    "amountAdjustments": -74937.71,
+    "recordsCount": 1489,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 98285.32,
+      "COMBUSTIVEL": 95201.28,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 11814.24,
       "DESLOCAMENTO": 793657.27,
       "DIVULGACAO": 799069.38,
-      "ESCRITORIO": 170756.3,
+      "ESCRITORIO": 169105.49,
       "HOSPEDAGEM": 11188.23,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 98285.32,
+      "COMBUSTIVEL": 96743.3,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 11814.24,
       "DESLOCAMENTO": 865402.15,
@@ -43,12 +43,12 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1542.02,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -71744.88,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -1650.81,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 473201.94,
     "2024": 497562.49,
     "2025": 499341.38,
-    "2026": 414664.93
+    "2026": 409930.08
   },
   "monthTotals": {
     "2023-01": 1060.1,
@@ -107,11 +107,11 @@
     "2026-09": 4462.71,
     "2026-10": 50099.52,
     "2026-11": 85302.44,
-    "2026-12": 1542.02
+    "2026-12": -3192.83
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 799069.38,
-    "percent": 42.4
+    "percent": 42.5
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74090,
-    "generatedAt": "2026-12-21T10:45:45.648328Z",
+    "generatedAt": "2026-12-22T10:23:53.642455Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,17 +15,17 @@
     "slug": "átila-lins"
   },
   "mandateTotals": {
-    "amountNet": 2244187.99,
+    "amountNet": 2235336.23,
     "amountGross": 2258469.95,
-    "amountAdjustments": -14281.96,
-    "recordsCount": 469,
+    "amountAdjustments": -23133.72,
+    "recordsCount": 472,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
       "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 78837.76,
+      "CORREIOS_TELEFONIA": 76986.0,
       "DESLOCAMENTO": 1902999.73,
-      "DIVULGACAO": 257000.0,
+      "DIVULGACAO": 250000.0,
       "ESCRITORIO": 5350.5,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -45,9 +45,9 @@
       "ALIMENTACAO": 0.0,
       "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
+      "CORREIOS_TELEFONIA": -1851.76,
       "DESLOCAMENTO": -14281.96,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -7000.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 541489.23,
     "2024": 598487.34,
     "2025": 536442.1,
-    "2026": 567769.32
+    "2026": 558917.56
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 3749.76,
     "2026-10": 72321.7,
     "2026-11": 60851.76,
-    "2026-12": 0.0
+    "2026-12": -8851.76
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 1902999.73,
-    "percent": 84.8
+    "percent": 85.13
   }
 }

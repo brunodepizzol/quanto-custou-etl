@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74398,
-    "generatedAt": "2026-12-21T10:45:45.655582Z",
+    "generatedAt": "2026-12-22T10:23:53.650398Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "maria-do-rosário"
   },
   "mandateTotals": {
-    "amountNet": 2085192.55,
-    "amountGross": 2108781.52,
-    "amountAdjustments": -23588.97,
+    "amountNet": 2072084.63,
+    "amountGross": 2102227.56,
+    "amountAdjustments": -30142.93,
     "recordsCount": 4490,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 283747.91,
+      "COMBUSTIVEL": 272911.47,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 55218.9,
       "DESLOCAMENTO": 545586.78,
       "DIVULGACAO": 366589.94,
-      "ESCRITORIO": 809721.04,
+      "ESCRITORIO": 807449.56,
       "HOSPEDAGEM": 24327.98,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 283747.91,
+      "COMBUSTIVEL": 278329.69,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 55218.9,
       "DESLOCAMENTO": 569175.75,
       "DIVULGACAO": 366589.94,
-      "ESCRITORIO": 809721.04,
+      "ESCRITORIO": 808585.3,
       "HOSPEDAGEM": 24327.98,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -5418.22,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -23588.97,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -1135.74,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 565400.3,
     "2024": 528176.8,
     "2025": 549502.47,
-    "2026": 442112.98
+    "2026": 429005.06
   },
   "monthTotals": {
     "2023-01": 13126.85,
@@ -107,11 +107,11 @@
     "2026-09": 12485.18,
     "2026-10": 24179.83,
     "2026-11": 17685.81,
-    "2026-12": 6553.96
+    "2026-12": -6553.96
   },
   "topCategory": {
     "category": "ESCRITORIO",
-    "amountNet": 809721.04,
-    "percent": 38.83
+    "amountNet": 807449.56,
+    "percent": 38.97
   }
 }

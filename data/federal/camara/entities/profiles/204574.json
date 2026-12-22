@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204574,
-    "generatedAt": "2026-12-21T10:45:45.764279Z",
+    "generatedAt": "2026-12-22T10:23:53.768050Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "junior-lourenço"
   },
   "mandateTotals": {
-    "amountNet": 1886941.78,
-    "amountGross": 1940480.04,
-    "amountAdjustments": -53538.26,
+    "amountNet": 1885114.64,
+    "amountGross": 1939566.47,
+    "amountAdjustments": -54451.83,
     "recordsCount": 670,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 169442.37,
+      "COMBUSTIVEL": 168926.23,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 26211.91,
       "DESLOCAMENTO": 817579.59,
       "DIVULGACAO": 210650.0,
-      "ESCRITORIO": 663057.91,
+      "ESCRITORIO": 661746.91,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 169442.37,
+      "COMBUSTIVEL": 169184.3,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 26211.91,
       "DESLOCAMENTO": 871117.85,
       "DIVULGACAO": 210650.0,
-      "ESCRITORIO": 663057.91,
+      "ESCRITORIO": 662402.41,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -258.07,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -53538.26,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -655.5,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 519974.06,
     "2024": 423420.84,
     "2025": 537628.1,
-    "2026": 405918.78
+    "2026": 404091.64
   },
   "monthTotals": {
     "2023-01": 6161.25,
@@ -107,11 +107,11 @@
     "2026-09": 10698.68,
     "2026-10": 20620.0,
     "2026-11": 10000.0,
-    "2026-12": 913.57
+    "2026-12": -913.57
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 817579.59,
-    "percent": 43.33
+    "percent": 43.37
   }
 }

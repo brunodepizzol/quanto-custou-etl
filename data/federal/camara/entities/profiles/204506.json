@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204506,
-    "generatedAt": "2026-12-21T10:45:45.752044Z",
+    "generatedAt": "2026-12-22T10:23:53.754408Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "marcos-pereira"
   },
   "mandateTotals": {
-    "amountNet": 1792477.21,
-    "amountGross": 1845984.19,
-    "amountAdjustments": -53506.98,
+    "amountNet": 1792221.65,
+    "amountGross": 1845856.41,
+    "amountAdjustments": -53634.76,
     "recordsCount": 541,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 43622.12,
+      "COMBUSTIVEL": 43366.56,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 8397.41,
       "DESLOCAMENTO": 118270.79,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 43622.12,
+      "COMBUSTIVEL": 43494.34,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 8397.41,
       "DESLOCAMENTO": 171777.77,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -127.78,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -53506.98,
@@ -57,7 +57,7 @@
     "2023": 463417.64,
     "2024": 489898.4,
     "2025": 509232.25,
-    "2026": 329928.92
+    "2026": 329673.36
   },
   "monthTotals": {
     "2023-01": 15000.0,
@@ -107,11 +107,11 @@
     "2026-09": 3340.67,
     "2026-10": 34973.57,
     "2026-11": 72682.52,
-    "2026-12": 127.78
+    "2026-12": -127.78
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1568999.6,
-    "percent": 87.53
+    "percent": 87.54
   }
 }

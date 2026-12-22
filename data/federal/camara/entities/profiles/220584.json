@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220584,
-    "generatedAt": "2026-12-21T10:45:45.794216Z",
+    "generatedAt": "2026-12-22T10:23:53.801934Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "murilo-galdino"
   },
   "mandateTotals": {
-    "amountNet": 1910964.08,
-    "amountGross": 2017939.88,
-    "amountAdjustments": -106975.8,
+    "amountNet": 1902533.28,
+    "amountGross": 2013724.48,
+    "amountAdjustments": -111191.2,
     "recordsCount": 1052,
     "byCategoryNet": {
       "ALIMENTACAO": 831.79,
-      "COMBUSTIVEL": 158512.28,
+      "COMBUSTIVEL": 150081.48,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 677866.16,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 831.79,
-      "COMBUSTIVEL": 158512.28,
+      "COMBUSTIVEL": 154296.88,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 784841.96,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -4215.4,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -106975.8,
@@ -57,7 +57,7 @@
     "2023": 527567.19,
     "2024": 534210.32,
     "2025": 554304.68,
-    "2026": 294881.89
+    "2026": 286451.09
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 0.0,
     "2026-10": 22700.04,
     "2026-11": 5892.72,
-    "2026-12": 4215.4
+    "2026-12": -4215.4
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1002466.67,
-    "percent": 52.46
+    "percent": 52.69
   }
 }

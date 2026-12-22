@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204473,
-    "generatedAt": "2026-12-21T10:45:45.744585Z",
+    "generatedAt": "2026-12-22T10:23:53.746745Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,9 +15,9 @@
     "slug": "general-girão"
   },
   "mandateTotals": {
-    "amountNet": 2228538.39,
-    "amountGross": 2303487.15,
-    "amountAdjustments": -74948.76,
+    "amountNet": 2176738.39,
+    "amountGross": 2277587.15,
+    "amountAdjustments": -100848.76,
     "recordsCount": 2456,
     "byCategoryNet": {
       "ALIMENTACAO": 11237.12,
@@ -25,8 +25,8 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 23270.49,
       "DESLOCAMENTO": 616525.06,
-      "DIVULGACAO": 659545.0,
-      "ESCRITORIO": 745977.63,
+      "DIVULGACAO": 634545.0,
+      "ESCRITORIO": 719177.63,
       "HOSPEDAGEM": 36269.81,
       "OUTROS": 0.0
     },
@@ -36,8 +36,8 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 23270.49,
       "DESLOCAMENTO": 691473.82,
-      "DIVULGACAO": 659545.0,
-      "ESCRITORIO": 745977.63,
+      "DIVULGACAO": 647045.0,
+      "ESCRITORIO": 732577.63,
       "HOSPEDAGEM": 36269.81,
       "OUTROS": 0.0
     },
@@ -47,8 +47,8 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -74948.76,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "DIVULGACAO": -12500.0,
+      "ESCRITORIO": -13400.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 590048.97,
     "2024": 600795.27,
     "2025": 590987.07,
-    "2026": 446707.08
+    "2026": 394907.08
   },
   "monthTotals": {
     "2023-01": 1062.29,
@@ -107,11 +107,11 @@
     "2026-09": 16887.13,
     "2026-10": 33479.15,
     "2026-11": 25278.79,
-    "2026-12": 25900.0
+    "2026-12": -25900.0
   },
   "topCategory": {
     "category": "ESCRITORIO",
-    "amountNet": 745977.63,
-    "percent": 33.47
+    "amountNet": 719177.63,
+    "percent": 33.04
   }
 }

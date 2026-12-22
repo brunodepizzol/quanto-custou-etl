@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204531,
-    "generatedAt": "2026-12-21T10:45:45.756601Z",
+    "generatedAt": "2026-12-22T10:23:53.759163Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "guilherme-derrite"
   },
   "mandateTotals": {
-    "amountNet": 258590.8,
-    "amountGross": 258590.8,
-    "amountAdjustments": 0.0,
+    "amountNet": 253997.36,
+    "amountGross": 256294.08,
+    "amountAdjustments": -2296.72,
     "recordsCount": 238,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 33217.28,
+      "COMBUSTIVEL": 28623.84,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 53224.42,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 33217.28,
+      "COMBUSTIVEL": 30920.56,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 53224.42,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -2296.72,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
@@ -57,7 +57,7 @@
     "2023": 1638.0,
     "2024": 1392.2,
     "2025": 8241.97,
-    "2026": 247318.63
+    "2026": 242725.19
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 14178.81,
     "2026-10": 39548.43,
     "2026-11": 46965.13,
-    "2026-12": 2296.72
+    "2026-12": -2296.72
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 82500.0,
-    "percent": 31.9
+    "percent": 32.48
   }
 }

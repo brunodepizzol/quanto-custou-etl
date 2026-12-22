@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 133439,
-    "generatedAt": "2026-12-21T10:45:45.670144Z",
+    "generatedAt": "2026-12-22T10:23:53.666272Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "andré-figueiredo"
   },
   "mandateTotals": {
-    "amountNet": 1864117.97,
-    "amountGross": 1971911.6,
-    "amountAdjustments": -107793.63,
+    "amountNet": 1863717.97,
+    "amountGross": 1971711.6,
+    "amountAdjustments": -107993.63,
     "recordsCount": 1256,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 197300.94,
+      "COMBUSTIVEL": 196900.94,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 39541.94,
       "DESLOCAMENTO": 846699.21,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 197300.94,
+      "COMBUSTIVEL": 197100.94,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 39541.94,
       "DESLOCAMENTO": 954492.84,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -200.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -107793.63,
@@ -57,7 +57,7 @@
     "2023": 501519.85,
     "2024": 516378.76,
     "2025": 559979.13,
-    "2026": 286240.23
+    "2026": 285840.23
   },
   "monthTotals": {
     "2023-01": 9116.43,
@@ -107,11 +107,11 @@
     "2026-09": 7181.61,
     "2026-10": 30971.27,
     "2026-11": 3143.0,
-    "2026-12": 200.0
+    "2026-12": -200.0
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 846699.21,
-    "percent": 45.42
+    "percent": 45.43
   }
 }

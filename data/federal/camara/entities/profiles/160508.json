@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160508,
-    "generatedAt": "2026-12-21T10:45:45.683826Z",
+    "generatedAt": "2026-12-22T10:23:53.680831Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,10 +15,10 @@
     "slug": "afonso-florence"
   },
   "mandateTotals": {
-    "amountNet": 306652.99,
-    "amountGross": 309836.4,
-    "amountAdjustments": -3183.41,
-    "recordsCount": 315,
+    "amountNet": 299646.34,
+    "amountGross": 309303.8,
+    "amountAdjustments": -9657.46,
+    "recordsCount": 316,
     "byCategoryNet": {
       "ALIMENTACAO": 3364.86,
       "COMBUSTIVEL": 38727.67,
@@ -26,7 +26,7 @@
       "CORREIOS_TELEFONIA": 1805.04,
       "DESLOCAMENTO": 106577.88,
       "DIVULGACAO": 90000.0,
-      "ESCRITORIO": 54195.08,
+      "ESCRITORIO": 47188.43,
       "HOSPEDAGEM": 15165.87,
       "OUTROS": -3183.41
     },
@@ -37,7 +37,7 @@
       "CORREIOS_TELEFONIA": 1805.04,
       "DESLOCAMENTO": 106577.88,
       "DIVULGACAO": 90000.0,
-      "ESCRITORIO": 54195.08,
+      "ESCRITORIO": 53662.48,
       "HOSPEDAGEM": 15165.87,
       "OUTROS": 0.0
     },
@@ -48,13 +48,13 @@
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -6474.05,
       "HOSPEDAGEM": 0.0,
       "OUTROS": -3183.41
     }
   },
   "yearTotals": {
-    "2026": 306652.99
+    "2026": 299646.34
   },
   "monthTotals": {
     "2026-01": 0.0,
@@ -68,11 +68,11 @@
     "2026-09": 33774.34,
     "2026-10": 46140.61,
     "2026-11": 27568.26,
-    "2026-12": 532.6
+    "2026-12": -6474.05
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 106577.88,
-    "percent": 34.76
+    "percent": 35.57
   }
 }

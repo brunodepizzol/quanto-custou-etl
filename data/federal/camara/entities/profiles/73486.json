@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 73486,
-    "generatedAt": "2026-12-21T10:45:45.640229Z",
+    "generatedAt": "2026-12-22T10:23:53.634255Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "pompeo-de-mattos"
   },
   "mandateTotals": {
-    "amountNet": 2321553.1,
-    "amountGross": 2339056.66,
-    "amountAdjustments": -17503.56,
+    "amountNet": 2317435.84,
+    "amountGross": 2336998.03,
+    "amountAdjustments": -19562.19,
     "recordsCount": 2976,
     "byCategoryNet": {
       "ALIMENTACAO": 12500.63,
-      "COMBUSTIVEL": 259868.02,
+      "COMBUSTIVEL": 256922.76,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 39797.78,
       "DESLOCAMENTO": 638831.42,
       "DIVULGACAO": 1162608.15,
-      "ESCRITORIO": 173344.79,
+      "ESCRITORIO": 172172.79,
       "HOSPEDAGEM": 34602.31,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 12500.63,
-      "COMBUSTIVEL": 259868.02,
+      "COMBUSTIVEL": 258395.39,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 39797.78,
       "DESLOCAMENTO": 656334.98,
       "DIVULGACAO": 1162608.15,
-      "ESCRITORIO": 173344.79,
+      "ESCRITORIO": 172758.79,
       "HOSPEDAGEM": 34602.31,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1472.63,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -17503.56,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -586.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 644056.54,
     "2024": 667780.27,
     "2025": 604167.07,
-    "2026": 405549.22
+    "2026": 401431.96
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 12647.57,
     "2026-10": 21684.31,
     "2026-11": 10233.31,
-    "2026-12": 2058.63
+    "2026-12": -2058.63
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1162608.15,
-    "percent": 50.08
+    "percent": 50.17
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 205550,
-    "generatedAt": "2026-12-21T10:45:45.765087Z",
+    "generatedAt": "2026-12-22T10:23:53.768823Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "jorge-braz"
   },
   "mandateTotals": {
-    "amountNet": 1782373.11,
-    "amountGross": 1864875.84,
-    "amountAdjustments": -82502.73,
-    "recordsCount": 1139,
+    "amountNet": 1781243.88,
+    "amountGross": 1864436.24,
+    "amountAdjustments": -83192.36,
+    "recordsCount": 1140,
     "byCategoryNet": {
       "ALIMENTACAO": 15669.68,
-      "COMBUSTIVEL": 58218.86,
+      "COMBUSTIVEL": 57089.63,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 6090.9,
       "DESLOCAMENTO": 604234.33,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 15669.68,
-      "COMBUSTIVEL": 58218.86,
+      "COMBUSTIVEL": 57779.26,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 6090.9,
       "DESLOCAMENTO": 686737.06,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -689.63,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -82502.73,
@@ -57,7 +57,7 @@
     "2023": 461378.69,
     "2024": 443011.04,
     "2025": 510077.61,
-    "2026": 367905.77
+    "2026": 366776.54
   },
   "monthTotals": {
     "2023-01": 18000.0,
@@ -107,11 +107,11 @@
     "2026-09": 26194.91,
     "2026-10": 39091.63,
     "2026-11": 2253.08,
-    "2026-12": 439.6
+    "2026-12": -689.63
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 810551.06,
-    "percent": 45.48
+    "percent": 45.5
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204351,
-    "generatedAt": "2026-12-21T10:45:45.723748Z",
+    "generatedAt": "2026-12-22T10:23:53.724590Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "dr-luiz-ovando"
   },
   "mandateTotals": {
-    "amountNet": 1861840.17,
-    "amountGross": 1898422.65,
-    "amountAdjustments": -36582.48,
+    "amountNet": 1859664.35,
+    "amountGross": 1897334.74,
+    "amountAdjustments": -37670.39,
     "recordsCount": 2300,
     "byCategoryNet": {
       "ALIMENTACAO": 3072.48,
-      "COMBUSTIVEL": 217268.18,
+      "COMBUSTIVEL": 215857.12,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 11727.49,
       "DESLOCAMENTO": 594083.47,
       "DIVULGACAO": 690102.55,
-      "ESCRITORIO": 344474.8,
+      "ESCRITORIO": 343710.04,
       "HOSPEDAGEM": 27781.2,
       "OUTROS": -26670.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 3072.48,
-      "COMBUSTIVEL": 217268.18,
+      "COMBUSTIVEL": 216562.65,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 11727.49,
       "DESLOCAMENTO": 603995.95,
       "DIVULGACAO": 690102.55,
-      "ESCRITORIO": 344474.8,
+      "ESCRITORIO": 344092.42,
       "HOSPEDAGEM": 27781.2,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -705.53,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -9912.48,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -382.38,
       "HOSPEDAGEM": 0.0,
       "OUTROS": -26670.0
     }
@@ -57,7 +57,7 @@
     "2023": 528035.59,
     "2024": 523597.42,
     "2025": 529496.54,
-    "2026": 280710.62
+    "2026": 278534.8
   },
   "monthTotals": {
     "2023-01": 11849.06,
@@ -107,11 +107,11 @@
     "2026-09": 7792.72,
     "2026-10": 40440.59,
     "2026-11": 27606.18,
-    "2026-12": 1087.91
+    "2026-12": -1087.91
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 690102.55,
-    "percent": 37.07
+    "percent": 37.11
   }
 }

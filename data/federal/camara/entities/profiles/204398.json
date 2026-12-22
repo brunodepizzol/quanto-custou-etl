@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204398,
-    "generatedAt": "2026-12-21T10:45:45.732690Z",
+    "generatedAt": "2026-12-22T10:23:53.734254Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,24 +15,24 @@
     "slug": "felipe-francischini"
   },
   "mandateTotals": {
-    "amountNet": 1971758.14,
-    "amountGross": 2029587.96,
-    "amountAdjustments": -57829.82,
-    "recordsCount": 1552,
+    "amountNet": 1969636.96,
+    "amountGross": 2028746.76,
+    "amountAdjustments": -59109.8,
+    "recordsCount": 1553,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 216549.7,
+      "COMBUSTIVEL": 214867.3,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 15067.33,
       "DESLOCAMENTO": 277608.9,
       "DIVULGACAO": 1204777.62,
       "ESCRITORIO": 210694.31,
-      "HOSPEDAGEM": 47060.28,
+      "HOSPEDAGEM": 46621.5,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 216549.7,
+      "COMBUSTIVEL": 215708.5,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 15067.33,
       "DESLOCAMENTO": 335438.72,
@@ -43,13 +43,13 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -841.2,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -57829.82,
       "DIVULGACAO": 0.0,
       "ESCRITORIO": 0.0,
-      "HOSPEDAGEM": 0.0,
+      "HOSPEDAGEM": -438.78,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 514749.22,
     "2024": 504296.6,
     "2025": 506905.87,
-    "2026": 445806.45
+    "2026": 443685.27
   },
   "monthTotals": {
     "2023-01": 3280.0,
@@ -107,11 +107,11 @@
     "2026-09": 20669.77,
     "2026-10": 68477.96,
     "2026-11": 4779.95,
-    "2026-12": 841.2
+    "2026-12": -1279.98
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1204777.62,
-    "percent": 61.1
+    "percent": 61.17
   }
 }

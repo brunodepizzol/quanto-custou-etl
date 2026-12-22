@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220675,
-    "generatedAt": "2026-12-21T10:45:45.823832Z",
+    "generatedAt": "2026-12-22T10:23:53.832868Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "antônio-doido"
   },
   "mandateTotals": {
-    "amountNet": 1987222.38,
-    "amountGross": 2169218.13,
-    "amountAdjustments": -181995.75,
+    "amountNet": 1985230.18,
+    "amountGross": 2168222.03,
+    "amountAdjustments": -182991.85,
     "recordsCount": 972,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 126643.25,
+      "COMBUSTIVEL": 124651.05,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 17064.33,
       "DESLOCAMENTO": 1101580.13,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 126643.25,
+      "COMBUSTIVEL": 125647.15,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 17064.33,
       "DESLOCAMENTO": 1283575.88,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -996.1,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -181995.75,
@@ -57,7 +57,7 @@
     "2023": 538093.59,
     "2024": 554693.9,
     "2025": 422422.1,
-    "2026": 472012.79
+    "2026": 470020.59
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 9857.15,
     "2026-10": 12106.79,
     "2026-11": 12992.29,
-    "2026-12": 996.1
+    "2026-12": -996.1
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 1101580.13,
-    "percent": 55.43
+    "percent": 55.49
   }
 }

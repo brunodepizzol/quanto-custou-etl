@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204457,
-    "generatedAt": "2026-12-21T10:45:45.742403Z",
+    "generatedAt": "2026-12-22T10:23:53.744427Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "juninho-do-pneu"
   },
   "mandateTotals": {
-    "amountNet": 2017793.29,
-    "amountGross": 2088857.36,
-    "amountAdjustments": -71064.07,
-    "recordsCount": 1468,
+    "amountNet": 2009490.63,
+    "amountGross": 2085355.7,
+    "amountAdjustments": -75865.07,
+    "recordsCount": 1471,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 225676.97,
+      "COMBUSTIVEL": 217374.31,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 21997.43,
       "DESLOCAMENTO": 634231.61,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 225676.97,
+      "COMBUSTIVEL": 222175.31,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 21997.43,
       "DESLOCAMENTO": 705295.68,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -4801.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -71064.07,
@@ -57,7 +57,7 @@
     "2023": 491002.84,
     "2024": 497066.99,
     "2025": 472225.72,
-    "2026": 557497.74
+    "2026": 549195.08
   },
   "monthTotals": {
     "2023-01": 533.57,
@@ -107,11 +107,11 @@
     "2026-09": 33767.66,
     "2026-10": 87064.13,
     "2026-11": 83982.57,
-    "2026-12": 3501.66
+    "2026-12": -4801.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 794635.54,
-    "percent": 39.38
+    "percent": 39.54
   }
 }

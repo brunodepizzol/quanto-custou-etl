@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160665,
-    "generatedAt": "2026-12-21T10:45:45.697334Z",
+    "generatedAt": "2026-12-22T10:23:53.695472Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "augusto-coutinho"
   },
   "mandateTotals": {
-    "amountNet": 2101852.1,
-    "amountGross": 2144112.04,
-    "amountAdjustments": -42259.94,
-    "recordsCount": 2034,
+    "amountNet": 2098470.73,
+    "amountGross": 2142918.66,
+    "amountAdjustments": -44447.93,
+    "recordsCount": 2038,
     "byCategoryNet": {
-      "ALIMENTACAO": 1936.28,
-      "COMBUSTIVEL": 154637.97,
+      "ALIMENTACAO": 1731.82,
+      "COMBUSTIVEL": 151461.06,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 23725.42,
       "DESLOCAMENTO": 810335.83,
@@ -31,8 +31,8 @@
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 1936.28,
-      "COMBUSTIVEL": 154637.97,
+      "ALIMENTACAO": 1834.05,
+      "COMBUSTIVEL": 153546.82,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 23725.42,
       "DESLOCAMENTO": 852595.77,
@@ -42,8 +42,8 @@
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": -102.23,
+      "COMBUSTIVEL": -2085.76,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -42259.94,
@@ -57,7 +57,7 @@
     "2023": 548916.2,
     "2024": 545789.76,
     "2025": 565438.68,
-    "2026": 441707.46
+    "2026": 438326.09
   },
   "monthTotals": {
     "2023-01": 12723.18,
@@ -107,11 +107,11 @@
     "2026-09": 41634.54,
     "2026-10": 41996.33,
     "2026-11": 18900.83,
-    "2026-12": 1193.38
+    "2026-12": -2187.99
   },
   "topCategory": {
     "category": "ESCRITORIO",
     "amountNet": 875501.47,
-    "percent": 41.65
+    "percent": 41.72
   }
 }

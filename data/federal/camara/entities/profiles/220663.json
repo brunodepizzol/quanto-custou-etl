@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220663,
-    "generatedAt": "2026-12-21T10:45:45.819270Z",
+    "generatedAt": "2026-12-22T10:23:53.828345Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "eriberto-medeiros"
   },
   "mandateTotals": {
-    "amountNet": 2086112.55,
-    "amountGross": 2135168.72,
-    "amountAdjustments": -49056.17,
+    "amountNet": 2084632.43,
+    "amountGross": 2134428.66,
+    "amountAdjustments": -49796.23,
     "recordsCount": 1145,
     "byCategoryNet": {
       "ALIMENTACAO": 3140.23,
-      "COMBUSTIVEL": 182541.59,
+      "COMBUSTIVEL": 181061.47,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 16008.31,
       "DESLOCAMENTO": 680814.48,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 3140.23,
-      "COMBUSTIVEL": 182541.59,
+      "COMBUSTIVEL": 181801.53,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 16008.31,
       "DESLOCAMENTO": 729870.65,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -740.06,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -49056.17,
@@ -57,7 +57,7 @@
     "2023": 508308.53,
     "2024": 550827.82,
     "2025": 546724.74,
-    "2026": 480251.46
+    "2026": 478771.34
   },
   "monthTotals": {
     "2023-01": 1985.64,
@@ -107,11 +107,11 @@
     "2026-09": 81093.95,
     "2026-10": 40756.98,
     "2026-11": 9808.76,
-    "2026-12": 740.06
+    "2026-12": -740.06
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 912500.0,
-    "percent": 43.74
+    "percent": 43.77
   }
 }

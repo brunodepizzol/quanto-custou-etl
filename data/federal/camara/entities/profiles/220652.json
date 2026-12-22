@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220652,
-    "generatedAt": "2026-12-21T10:45:45.815675Z",
+    "generatedAt": "2026-12-22T10:23:53.824658Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "delegado-palumbo"
   },
   "mandateTotals": {
-    "amountNet": 1737797.81,
-    "amountGross": 1851642.97,
-    "amountAdjustments": -113845.16,
+    "amountNet": 1719461.71,
+    "amountGross": 1842474.92,
+    "amountAdjustments": -123013.21,
     "recordsCount": 2202,
     "byCategoryNet": {
-      "ALIMENTACAO": 28792.88,
-      "COMBUSTIVEL": 131155.33,
+      "ALIMENTACAO": 28102.7,
+      "COMBUSTIVEL": 129766.07,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 22880.76,
       "DESLOCAMENTO": 392049.15,
       "DIVULGACAO": 556000.0,
-      "ESCRITORIO": 623683.42,
+      "ESCRITORIO": 607426.76,
       "HOSPEDAGEM": 6286.92,
       "OUTROS": -23050.65
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 28792.88,
-      "COMBUSTIVEL": 131155.33,
+      "ALIMENTACAO": 28447.79,
+      "COMBUSTIVEL": 130460.7,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 22880.76,
       "DESLOCAMENTO": 482843.66,
       "DIVULGACAO": 556000.0,
-      "ESCRITORIO": 623683.42,
+      "ESCRITORIO": 615555.09,
       "HOSPEDAGEM": 6286.92,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": -345.09,
+      "COMBUSTIVEL": -694.63,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -90794.51,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -8128.33,
       "HOSPEDAGEM": 0.0,
       "OUTROS": -23050.65
     }
@@ -57,7 +57,7 @@
     "2023": 481263.6,
     "2024": 485474.61,
     "2025": 477686.95,
-    "2026": 293372.65
+    "2026": 275036.55
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -2347.0,
     "2026-10": 41769.57,
     "2026-11": 12253.8,
-    "2026-12": 9168.05
+    "2026-12": -9168.05
   },
   "topCategory": {
     "category": "ESCRITORIO",
-    "amountNet": 623683.42,
-    "percent": 35.89
+    "amountNet": 607426.76,
+    "percent": 35.33
   }
 }

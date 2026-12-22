@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204472,
-    "generatedAt": "2026-12-21T10:45:45.744226Z",
+    "generatedAt": "2026-12-22T10:23:53.746378Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "josé-medeiros"
   },
   "mandateTotals": {
-    "amountNet": 1941876.18,
-    "amountGross": 1987738.04,
-    "amountAdjustments": -45861.86,
+    "amountNet": 1936474.24,
+    "amountGross": 1985037.07,
+    "amountAdjustments": -48562.83,
     "recordsCount": 3081,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 212620.53,
+      "COMBUSTIVEL": 207218.59,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 34459.28,
       "DESLOCAMENTO": 704202.89,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 212620.53,
+      "COMBUSTIVEL": 209919.56,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 34459.28,
       "DESLOCAMENTO": 750064.75,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -2700.97,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -45861.86,
@@ -57,7 +57,7 @@
     "2023": 545652.52,
     "2024": 534215.21,
     "2025": 521583.27,
-    "2026": 340425.18
+    "2026": 335023.24
   },
   "monthTotals": {
     "2023-01": 18288.51,
@@ -107,11 +107,11 @@
     "2026-09": 16219.27,
     "2026-10": 24143.1,
     "2026-11": 17793.75,
-    "2026-12": 2700.97
+    "2026-12": -2700.97
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 704202.89,
-    "percent": 36.26
+    "percent": 36.37
   }
 }

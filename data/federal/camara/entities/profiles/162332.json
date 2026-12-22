@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 162332,
-    "generatedAt": "2026-12-21T10:45:45.700679Z",
+    "generatedAt": "2026-12-22T10:23:53.699165Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "luiz-nishimori"
   },
   "mandateTotals": {
-    "amountNet": 1917089.49,
-    "amountGross": 1962020.17,
-    "amountAdjustments": -44930.68,
+    "amountNet": 1899984.61,
+    "amountGross": 1953467.73,
+    "amountAdjustments": -53483.12,
     "recordsCount": 1078,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 134028.63,
+      "COMBUSTIVEL": 116923.75,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 5624.75,
       "DESLOCAMENTO": 485560.88,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 134028.63,
+      "COMBUSTIVEL": 125476.19,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 5624.75,
       "DESLOCAMENTO": 530491.56,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -8552.44,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -44930.68,
@@ -57,7 +57,7 @@
     "2023": 499572.56,
     "2024": 518844.8,
     "2025": 531516.58,
-    "2026": 367155.55
+    "2026": 350050.67
   },
   "monthTotals": {
     "2023-01": 4589.63,
@@ -107,11 +107,11 @@
     "2026-09": 10257.23,
     "2026-10": 52541.21,
     "2026-11": 0.0,
-    "2026-12": 8552.44
+    "2026-12": -8552.44
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1055293.67,
-    "percent": 55.05
+    "percent": 55.54
   }
 }

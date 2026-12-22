@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220626,
-    "generatedAt": "2026-12-21T10:45:45.807605Z",
+    "generatedAt": "2026-12-22T10:23:53.816289Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "rafael-simoes"
   },
   "mandateTotals": {
-    "amountNet": 1877142.78,
-    "amountGross": 1886824.0,
-    "amountAdjustments": -9681.22,
+    "amountNet": 1876169.94,
+    "amountGross": 1886337.58,
+    "amountAdjustments": -10167.64,
     "recordsCount": 1374,
     "byCategoryNet": {
       "ALIMENTACAO": 810.7,
-      "COMBUSTIVEL": 368688.44,
+      "COMBUSTIVEL": 367715.6,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 16474.52,
       "DESLOCAMENTO": 391431.01,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 810.7,
-      "COMBUSTIVEL": 368688.44,
+      "COMBUSTIVEL": 368202.02,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 16474.52,
       "DESLOCAMENTO": 401112.23,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -486.42,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -9681.22,
@@ -57,7 +57,7 @@
     "2023": 484330.72,
     "2024": 505068.55,
     "2025": 483807.26,
-    "2026": 403936.25
+    "2026": 402963.41
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 28915.76,
     "2026-10": 43412.07,
     "2026-11": 5058.0,
-    "2026-12": 486.42
+    "2026-12": -486.42
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 596830.0,
-    "percent": 31.79
+    "percent": 31.81
   }
 }

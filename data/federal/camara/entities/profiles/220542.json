@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220542,
-    "generatedAt": "2026-12-21T10:45:45.780592Z",
+    "generatedAt": "2026-12-22T10:23:53.777985Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "alexandre-guimarães"
   },
   "mandateTotals": {
-    "amountNet": 1982511.85,
-    "amountGross": 1984325.67,
-    "amountAdjustments": -1813.82,
+    "amountNet": 1980146.61,
+    "amountGross": 1983143.05,
+    "amountAdjustments": -2996.44,
     "recordsCount": 1332,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 211318.95,
+      "COMBUSTIVEL": 208953.71,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4972.29,
       "DESLOCAMENTO": 363194.41,
@@ -32,7 +32,7 @@
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 211318.95,
+      "COMBUSTIVEL": 210136.33,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4972.29,
       "DESLOCAMENTO": 365008.23,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -1182.62,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -1813.82,
@@ -57,7 +57,7 @@
     "2023": 515326.64,
     "2024": 541760.27,
     "2025": 535395.19,
-    "2026": 390029.75
+    "2026": 387664.51
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 15059.35,
     "2026-10": 11484.9,
     "2026-11": 800.0,
-    "2026-12": 1182.62
+    "2026-12": -1182.62
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1268639.33,
-    "percent": 63.99
+    "percent": 64.07
   }
 }
