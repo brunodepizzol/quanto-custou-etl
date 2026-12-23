@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "ranking-total",
     "period": "year-2026",
-    "generatedAt": "2026-12-22T10:23:52.927127Z",
+    "generatedAt": "2026-12-23T10:17:04.808216Z",
     "schemaVersion": "1.0.0"
   },
   "top": [
@@ -22,10 +22,10 @@
       "name": "Antonio Andrade",
       "stateCode": "TO",
       "party": "PSDB",
-      "amountNet": 633311.5,
+      "amountNet": 631789.53,
       "amountGross": 638158.74,
-      "amountAdjustments": -4847.24,
-      "recordsCount": 248
+      "amountAdjustments": -6369.21,
+      "recordsCount": 252
     },
     {
       "id": 220536,
@@ -78,16 +78,6 @@
       "recordsCount": 353
     },
     {
-      "id": 74374,
-      "name": "Geraldo Resende",
-      "stateCode": "MS",
-      "party": "UNIÃO",
-      "amountNet": 576355.31,
-      "amountGross": 583566.02,
-      "amountAdjustments": -7210.71,
-      "recordsCount": 162
-    },
-    {
       "id": 178929,
       "name": "Diego Garcia",
       "stateCode": "PR",
@@ -96,6 +86,16 @@
       "amountGross": 566285.56,
       "amountAdjustments": -4337.0,
       "recordsCount": 1024
+    },
+    {
+      "id": 74374,
+      "name": "Geraldo Resende",
+      "stateCode": "MS",
+      "party": "UNIÃO",
+      "amountNet": 559355.31,
+      "amountGross": 583566.02,
+      "amountAdjustments": -24210.71,
+      "recordsCount": 163
     },
     {
       "id": 74090,
@@ -109,6 +109,16 @@
     }
   ],
   "bottom": [
+    {
+      "id": 141518,
+      "name": "Paulinho da Força",
+      "stateCode": "SP",
+      "party": "SOLIDARIEDADE",
+      "amountNet": -67376.32,
+      "amountGross": 186373.68,
+      "amountAdjustments": -253750.0,
+      "recordsCount": 82
+    },
     {
       "id": 220616,
       "name": "Luciano Vieira",
@@ -198,16 +208,6 @@
       "amountGross": 45552.16,
       "amountAdjustments": -769.97,
       "recordsCount": 93
-    },
-    {
-      "id": 204395,
-      "name": "Pedro Lupion",
-      "stateCode": "PR",
-      "party": "REPUBLICANOS",
-      "amountNet": 48053.44,
-      "amountGross": 138253.44,
-      "amountAdjustments": -90200.0,
-      "recordsCount": 105
     }
   ]
 }

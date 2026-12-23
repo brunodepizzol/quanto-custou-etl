@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74374,
-    "generatedAt": "2026-12-22T10:23:53.649243Z",
+    "generatedAt": "2026-12-23T10:17:05.242131Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,17 +15,17 @@
     "slug": "geraldo-resende"
   },
   "mandateTotals": {
-    "amountNet": 2246436.46,
+    "amountNet": 2229436.46,
     "amountGross": 2280701.91,
-    "amountAdjustments": -34265.45,
-    "recordsCount": 713,
+    "amountAdjustments": -51265.45,
+    "recordsCount": 714,
     "byCategoryNet": {
       "ALIMENTACAO": 2811.33,
       "COMBUSTIVEL": 273358.74,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4115.87,
       "DESLOCAMENTO": 404649.15,
-      "DIVULGACAO": 1198397.97,
+      "DIVULGACAO": 1181397.97,
       "ESCRITORIO": 351667.0,
       "HOSPEDAGEM": 11436.4,
       "OUTROS": 0.0
@@ -47,7 +47,7 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -1485.58,
       "DESLOCAMENTO": -27054.74,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -17000.0,
       "ESCRITORIO": -1126.97,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 524343.8,
     "2024": 574031.55,
     "2025": 571705.8,
-    "2026": 576355.31
+    "2026": 559355.31
   },
   "monthTotals": {
     "2023-01": 1716.46,
@@ -107,11 +107,11 @@
     "2026-09": 17210.72,
     "2026-10": 79858.84,
     "2026-11": 73949.48,
-    "2026-12": -7210.71
+    "2026-12": -24210.71
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 1198397.97,
-    "percent": 53.35
+    "amountNet": 1181397.97,
+    "percent": 52.99
   }
 }

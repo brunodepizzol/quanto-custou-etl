@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 141531,
-    "generatedAt": "2026-12-22T10:23:53.675568Z",
+    "generatedAt": "2026-12-23T10:17:05.265759Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "rodrigo-de-castro"
   },
   "mandateTotals": {
-    "amountNet": 1675552.42,
+    "amountNet": 1674586.74,
     "amountGross": 1760843.34,
-    "amountAdjustments": -85290.92,
-    "recordsCount": 2198,
+    "amountAdjustments": -86256.6,
+    "recordsCount": 2201,
     "byCategoryNet": {
       "ALIMENTACAO": 1496.64,
-      "COMBUSTIVEL": 255511.14,
+      "COMBUSTIVEL": 254545.46,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 15842.44,
       "DESLOCAMENTO": 872581.92,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -1244.16,
+      "COMBUSTIVEL": -2209.84,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -77546.76,
@@ -57,7 +57,7 @@
     "2023": 423674.78,
     "2024": 483668.35,
     "2025": 493103.05,
-    "2026": 275106.24
+    "2026": 274140.56
   },
   "monthTotals": {
     "2023-01": 6578.43,
@@ -107,11 +107,11 @@
     "2026-09": 3129.71,
     "2026-10": 25134.23,
     "2026-11": 12405.44,
-    "2026-12": -7744.16
+    "2026-12": -8709.84
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 872581.92,
-    "percent": 52.08
+    "percent": 52.11
   }
 }

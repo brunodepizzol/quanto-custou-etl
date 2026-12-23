@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220691,
-    "generatedAt": "2026-12-22T10:23:53.837614Z",
+    "generatedAt": "2026-12-23T10:17:05.374611Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "diego-coronel"
   },
   "mandateTotals": {
-    "amountNet": 1725333.94,
+    "amountNet": 1724663.92,
     "amountGross": 1923215.04,
-    "amountAdjustments": -197881.1,
-    "recordsCount": 1896,
+    "amountAdjustments": -198551.12,
+    "recordsCount": 1898,
     "byCategoryNet": {
       "ALIMENTACAO": 814.28,
-      "COMBUSTIVEL": 274728.15,
+      "COMBUSTIVEL": 274058.13,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 15193.28,
       "DESLOCAMENTO": 808820.55,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -2875.03,
+      "COMBUSTIVEL": -3545.05,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -194006.07,
@@ -57,7 +57,7 @@
     "2023": 356942.2,
     "2024": 509903.32,
     "2025": 508276.18,
-    "2026": 350212.24
+    "2026": 349542.22
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 23460.27,
     "2026-10": 34598.91,
     "2026-11": 6821.15,
-    "2026-12": -3875.03
+    "2026-12": -4545.05
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 808820.55,
-    "percent": 46.88
+    "percent": 46.9
   }
 }

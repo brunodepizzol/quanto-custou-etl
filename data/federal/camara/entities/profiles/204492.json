@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204492,
-    "generatedAt": "2026-12-22T10:23:53.751212Z",
+    "generatedAt": "2026-12-23T10:17:05.321132Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,17 +15,17 @@
     "slug": "paulo-guedes"
   },
   "mandateTotals": {
-    "amountNet": 1797243.45,
+    "amountNet": 1793243.45,
     "amountGross": 1822424.66,
-    "amountAdjustments": -25181.21,
-    "recordsCount": 1157,
+    "amountAdjustments": -29181.21,
+    "recordsCount": 1158,
     "byCategoryNet": {
       "ALIMENTACAO": 554.71,
       "COMBUSTIVEL": 136002.83,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2371.71,
       "DESLOCAMENTO": 799612.72,
-      "DIVULGACAO": 683614.28,
+      "DIVULGACAO": 679614.28,
       "ESCRITORIO": 166408.46,
       "HOSPEDAGEM": 8678.74,
       "OUTROS": 0.0
@@ -47,7 +47,7 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -24105.86,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -4000.0,
       "ESCRITORIO": -760.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 491048.19,
     "2024": 534620.78,
     "2025": 469393.97,
-    "2026": 302180.51
+    "2026": 298180.51
   },
   "monthTotals": {
     "2023-01": 10293.43,
@@ -107,11 +107,11 @@
     "2026-09": 21506.04,
     "2026-10": 37359.86,
     "2026-11": 23053.33,
-    "2026-12": -1075.35
+    "2026-12": -5075.35
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 799612.72,
-    "percent": 44.49
+    "percent": 44.59
   }
 }

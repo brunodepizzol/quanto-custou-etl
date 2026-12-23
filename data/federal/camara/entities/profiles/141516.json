@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 141516,
-    "generatedAt": "2026-12-22T10:23:53.674772Z",
+    "generatedAt": "2026-12-23T10:17:05.265236Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "paulo-abi-ackel"
   },
   "mandateTotals": {
-    "amountNet": 1750323.77,
+    "amountNet": 1749867.72,
     "amountGross": 1930029.44,
-    "amountAdjustments": -179705.67,
-    "recordsCount": 2548,
+    "amountAdjustments": -180161.72,
+    "recordsCount": 2550,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 280995.17,
+      "COMBUSTIVEL": 280539.12,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 38982.45,
       "DESLOCAMENTO": 889766.17,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -3048.16,
+      "COMBUSTIVEL": -3504.21,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -175657.51,
@@ -57,7 +57,7 @@
     "2023": 343264.22,
     "2024": 500393.64,
     "2025": 470455.94,
-    "2026": 436209.97
+    "2026": 435753.92
   },
   "monthTotals": {
     "2023-01": 6205.08,
@@ -107,11 +107,11 @@
     "2026-09": 16767.39,
     "2026-10": 35461.75,
     "2026-11": 99224.84,
-    "2026-12": -4048.16
+    "2026-12": -4504.21
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 889766.17,
-    "percent": 50.83
+    "percent": 50.85
   }
 }

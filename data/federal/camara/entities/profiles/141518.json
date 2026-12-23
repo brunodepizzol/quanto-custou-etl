@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 141518,
-    "generatedAt": "2026-12-22T10:23:53.675191Z",
+    "generatedAt": "2026-12-23T10:17:05.265501Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,17 +15,17 @@
     "slug": "paulinho-da-força"
   },
   "mandateTotals": {
-    "amountNet": 903682.78,
+    "amountNet": 650682.78,
     "amountGross": 975755.97,
-    "amountAdjustments": -72073.19,
-    "recordsCount": 645,
+    "amountAdjustments": -325073.19,
+    "recordsCount": 647,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
       "COMBUSTIVEL": 40453.17,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 11013.37,
       "DESLOCAMENTO": 425389.74,
-      "DIVULGACAO": 425907.4,
+      "DIVULGACAO": 172907.4,
       "ESCRITORIO": 919.1,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -47,7 +47,7 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -71323.19,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -253000.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 13015.85,
     "2024": 216308.93,
     "2025": 488734.32,
-    "2026": 185623.68
+    "2026": -67376.32
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 7190.0,
     "2026-10": 7941.98,
     "2026-11": 7714.0,
-    "2026-12": -750.0
+    "2026-12": -253750.0
   },
   "topCategory": {
-    "category": "DIVULGACAO",
-    "amountNet": 425907.4,
-    "percent": 47.13
+    "category": "DESLOCAMENTO",
+    "amountNet": 425389.74,
+    "percent": 65.38
   }
 }

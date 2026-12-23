@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220598,
-    "generatedAt": "2026-12-22T10:23:53.806315Z",
+    "generatedAt": "2026-12-23T10:17:05.352334Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "tarcísio-motta"
   },
   "mandateTotals": {
-    "amountNet": 1715651.83,
+    "amountNet": 1715001.83,
     "amountGross": 1836754.96,
-    "amountAdjustments": -121103.13,
-    "recordsCount": 2401,
+    "amountAdjustments": -121753.13,
+    "recordsCount": 2406,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 98914.37,
+      "COMBUSTIVEL": 98264.37,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4124.88,
       "DESLOCAMENTO": 809736.72,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -317.64,
+      "COMBUSTIVEL": -967.64,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -120785.49,
@@ -57,7 +57,7 @@
     "2023": 382559.41,
     "2024": 481045.43,
     "2025": 507887.78,
-    "2026": 344159.21
+    "2026": 343509.21
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 15454.86,
     "2026-10": 13099.01,
     "2026-11": 2107.06,
-    "2026-12": -317.64
+    "2026-12": -967.64
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 809736.72,
-    "percent": 47.2
+    "percent": 47.21
   }
 }

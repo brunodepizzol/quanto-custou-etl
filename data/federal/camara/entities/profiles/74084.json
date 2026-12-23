@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74084,
-    "generatedAt": "2026-12-22T10:23:53.641844Z",
+    "generatedAt": "2026-12-23T10:17:05.237232Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,10 +15,10 @@
     "slug": "raimundo-santos"
   },
   "mandateTotals": {
-    "amountNet": 1823970.09,
+    "amountNet": 1822204.09,
     "amountGross": 1845499.17,
-    "amountAdjustments": -21529.08,
-    "recordsCount": 1056,
+    "amountAdjustments": -23295.08,
+    "recordsCount": 1059,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
       "COMBUSTIVEL": 8135.2,
@@ -26,7 +26,7 @@
       "CORREIOS_TELEFONIA": 15963.17,
       "DESLOCAMENTO": 624879.13,
       "DIVULGACAO": 667757.0,
-      "ESCRITORIO": 497081.72,
+      "ESCRITORIO": 495315.72,
       "HOSPEDAGEM": 10153.87,
       "OUTROS": 0.0
     },
@@ -48,7 +48,7 @@
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -21529.08,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -1766.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 464826.55,
     "2024": 548827.03,
     "2025": 531036.86,
-    "2026": 279279.65
+    "2026": 277513.65
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 12687.84,
     "2026-10": 52213.51,
     "2026-11": 9490.87,
-    "2026-12": 0.0
+    "2026-12": -1766.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 667757.0,
-    "percent": 36.61
+    "percent": 36.65
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204426,
-    "generatedAt": "2026-12-22T10:23:53.739667Z",
+    "generatedAt": "2026-12-23T10:17:05.312907Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,19 +15,19 @@
     "slug": "carlos-veras"
   },
   "mandateTotals": {
-    "amountNet": 2227457.52,
+    "amountNet": 2224714.54,
     "amountGross": 2312377.21,
-    "amountAdjustments": -84919.69,
-    "recordsCount": 3281,
+    "amountAdjustments": -87662.67,
+    "recordsCount": 3291,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 379931.9,
+      "COMBUSTIVEL": 377488.92,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 53358.81,
       "DESLOCAMENTO": 641470.04,
       "DIVULGACAO": 607936.15,
       "ESCRITORIO": 442363.57,
-      "HOSPEDAGEM": 102397.05,
+      "HOSPEDAGEM": 102097.05,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
@@ -43,13 +43,13 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -4769.58,
+      "COMBUSTIVEL": -7212.56,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -77402.84,
       "DIVULGACAO": 0.0,
       "ESCRITORIO": -2747.27,
-      "HOSPEDAGEM": 0.0,
+      "HOSPEDAGEM": -300.0,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 559315.61,
     "2024": 578353.88,
     "2025": 572151.36,
-    "2026": 517636.67
+    "2026": 514893.69
   },
   "monthTotals": {
     "2023-01": 4107.3,
@@ -107,11 +107,11 @@
     "2026-09": 11645.96,
     "2026-10": 23655.33,
     "2026-11": 29423.48,
-    "2026-12": -7516.85
+    "2026-12": -10259.83
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 641470.04,
-    "percent": 28.8
+    "percent": 28.83
   }
 }
