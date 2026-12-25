@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "ranking-total",
     "period": "month-2026-12",
-    "generatedAt": "2026-12-23T10:17:04.724291Z",
+    "generatedAt": "2026-12-25T10:42:59.596508Z",
     "schemaVersion": "1.0.0"
   },
   "top": [
@@ -15,16 +15,6 @@
       "amountNet": 2232.18,
       "amountGross": 2232.18,
       "amountAdjustments": 0.0,
-      "recordsCount": 1
-    },
-    {
-      "id": 204412,
-      "name": "Dr. Zacharias Calil",
-      "stateCode": "GO",
-      "party": "MDB",
-      "amountNet": -69.92,
-      "amountGross": 0.0,
-      "amountAdjustments": -69.92,
       "recordsCount": 1
     },
     {
@@ -68,16 +58,6 @@
       "recordsCount": 1
     },
     {
-      "id": 178943,
-      "name": "Marcos Soares",
-      "stateCode": "RJ",
-      "party": "PSDB",
-      "amountNet": -172.72,
-      "amountGross": 0.0,
-      "amountAdjustments": -172.72,
-      "recordsCount": 1
-    },
-    {
       "id": 204485,
       "name": "Luiz Carlos Motta",
       "stateCode": "SP",
@@ -106,6 +86,26 @@
       "amountGross": 0.0,
       "amountAdjustments": -200.0,
       "recordsCount": 2
+    },
+    {
+      "id": 74262,
+      "name": "Carlos Sampaio",
+      "stateCode": "SP",
+      "party": "PSD",
+      "amountNet": -214.52,
+      "amountGross": 0.0,
+      "amountAdjustments": -214.52,
+      "recordsCount": 1
+    },
+    {
+      "id": 73604,
+      "name": "Rui Falcão",
+      "stateCode": "SP",
+      "party": "PT",
+      "amountNet": -240.0,
+      "amountGross": 0.0,
+      "amountAdjustments": -240.0,
+      "recordsCount": 3
     }
   ],
   "bottom": [
@@ -128,6 +128,16 @@
       "amountGross": 0.0,
       "amountAdjustments": -249730.0,
       "recordsCount": 2
+    },
+    {
+      "id": 141408,
+      "name": "Cleber Verde",
+      "stateCode": "MA",
+      "party": "MDB",
+      "amountNet": -226335.6,
+      "amountGross": 0.0,
+      "amountAdjustments": -226335.6,
+      "recordsCount": 4
     },
     {
       "id": 220707,
@@ -154,10 +164,20 @@
       "name": "Lafayette de Andrada",
       "stateCode": "MG",
       "party": "PL",
-      "amountNet": -114500.0,
+      "amountNet": -119153.6,
       "amountGross": 0.0,
-      "amountAdjustments": -114500.0,
-      "recordsCount": 1
+      "amountAdjustments": -119153.6,
+      "recordsCount": 2
+    },
+    {
+      "id": 141456,
+      "name": "Jilmar Tatto",
+      "stateCode": "SP",
+      "party": "PT",
+      "amountNet": -106391.38,
+      "amountGross": 0.0,
+      "amountAdjustments": -106391.38,
+      "recordsCount": 11
     },
     {
       "id": 204441,
@@ -174,40 +194,20 @@
       "name": "Roberto Monteiro Pai",
       "stateCode": "RJ",
       "party": "PL",
-      "amountNet": -101876.56,
+      "amountNet": -102150.5,
       "amountGross": 0.0,
-      "amountAdjustments": -101876.56,
-      "recordsCount": 16
+      "amountAdjustments": -102150.5,
+      "recordsCount": 17
     },
     {
       "id": 74043,
       "name": "Wellington Roberto",
       "stateCode": "PB",
       "party": "PSD",
-      "amountNet": -100597.35,
+      "amountNet": -100963.06,
       "amountGross": 0.0,
-      "amountAdjustments": -100597.35,
-      "recordsCount": 5
-    },
-    {
-      "id": 220592,
-      "name": "Zezinho Barbary",
-      "stateCode": "AC",
-      "party": "PP",
-      "amountNet": -99210.3,
-      "amountGross": 0.0,
-      "amountAdjustments": -99210.3,
-      "recordsCount": 10
-    },
-    {
-      "id": 74574,
-      "name": "Paulo Magalhães",
-      "stateCode": "BA",
-      "party": "PSD",
-      "amountNet": -97194.0,
-      "amountGross": 0.0,
-      "amountAdjustments": -97194.0,
-      "recordsCount": 6
+      "amountAdjustments": -100963.06,
+      "recordsCount": 7
     }
   ]
 }

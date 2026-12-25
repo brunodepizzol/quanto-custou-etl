@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204449,
-    "generatedAt": "2026-12-23T10:17:05.314909Z",
+    "generatedAt": "2026-12-25T10:43:01.769950Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,18 +15,18 @@
     "slug": "nelson-barbudo"
   },
   "mandateTotals": {
-    "amountNet": 1403842.88,
+    "amountNet": 1403214.4,
     "amountGross": 1422109.7,
-    "amountAdjustments": -18266.82,
-    "recordsCount": 732,
+    "amountAdjustments": -18895.3,
+    "recordsCount": 735,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 111472.14,
+      "COMBUSTIVEL": 110953.22,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 973.65,
       "DESLOCAMENTO": 472002.73,
       "DIVULGACAO": 793885.39,
-      "ESCRITORIO": 23382.97,
+      "ESCRITORIO": 23273.41,
       "HOSPEDAGEM": 2126.0,
       "OUTROS": 0.0
     },
@@ -43,12 +43,12 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -437.54,
+      "COMBUSTIVEL": -956.46,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -17829.28,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -109.56,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 23500.0,
     "2024": 332049.98,
     "2025": 534294.05,
-    "2026": 513998.85
+    "2026": 513370.37
   },
   "monthTotals": {
     "2023-01": 23500.0,
@@ -107,11 +107,11 @@
     "2026-09": 17451.13,
     "2026-10": 100391.31,
     "2026-11": 86126.99,
-    "2026-12": -13157.54
+    "2026-12": -13786.02
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 793885.39,
-    "percent": 56.55
+    "percent": 56.58
   }
 }

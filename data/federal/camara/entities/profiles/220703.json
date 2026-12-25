@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220703,
-    "generatedAt": "2026-12-23T10:17:05.377932Z",
+    "generatedAt": "2026-12-25T10:43:01.879339Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "neto-carletto"
   },
   "mandateTotals": {
-    "amountNet": 1939084.87,
+    "amountNet": 1938234.87,
     "amountGross": 1945814.77,
-    "amountAdjustments": -6729.9,
-    "recordsCount": 742,
+    "amountAdjustments": -7579.9,
+    "recordsCount": 747,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 244172.43,
+      "COMBUSTIVEL": 243322.43,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 11525.71,
       "DESLOCAMENTO": 543755.19,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -850.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -6729.9,
@@ -57,7 +57,7 @@
     "2023": 502107.4,
     "2024": 538269.36,
     "2025": 526831.55,
-    "2026": 371876.56
+    "2026": 371026.56
   },
   "monthTotals": {
     "2023-01": 529.3,
@@ -107,11 +107,11 @@
     "2026-09": 12049.5,
     "2026-10": 59602.81,
     "2026-11": 15395.24,
-    "2026-12": 0.0
+    "2026-12": -850.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 1139631.54,
-    "percent": 58.77
+    "percent": 58.8
   }
 }

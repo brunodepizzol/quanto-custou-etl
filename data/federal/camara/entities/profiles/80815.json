@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 80815,
-    "generatedAt": "2026-12-23T10:17:05.247776Z",
+    "generatedAt": "2026-12-25T10:43:01.674360Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "leo-prates"
   },
   "mandateTotals": {
-    "amountNet": 1819117.43,
+    "amountNet": 1814929.44,
     "amountGross": 1919118.1,
-    "amountAdjustments": -100000.67,
-    "recordsCount": 1156,
+    "amountAdjustments": -104188.66,
+    "recordsCount": 1165,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 118880.12,
+      "COMBUSTIVEL": 114692.13,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 652436.56,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -4187.99,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -99206.77,
@@ -57,7 +57,7 @@
     "2023": 498592.69,
     "2024": 518119.11,
     "2025": 523426.2,
-    "2026": 278979.43
+    "2026": 274791.44
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 0.0,
     "2026-10": 0.0,
     "2026-11": 46724.3,
-    "2026-12": -793.9
+    "2026-12": -4981.89
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 664822.0,
-    "percent": 36.55
+    "percent": 36.63
   }
 }

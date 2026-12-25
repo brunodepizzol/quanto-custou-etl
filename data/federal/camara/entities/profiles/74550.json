@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74550,
-    "generatedAt": "2026-12-23T10:17:05.244810Z",
+    "generatedAt": "2026-12-25T10:43:01.594655Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "joão-leão"
   },
   "mandateTotals": {
-    "amountNet": 1673308.27,
+    "amountNet": 1671684.31,
     "amountGross": 1753237.29,
-    "amountAdjustments": -79929.02,
-    "recordsCount": 1521,
+    "amountAdjustments": -81552.98,
+    "recordsCount": 1524,
     "byCategoryNet": {
       "ALIMENTACAO": 2542.65,
-      "COMBUSTIVEL": 122418.51,
+      "COMBUSTIVEL": 120794.55,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 39510.69,
       "DESLOCAMENTO": 599438.76,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -1248.91,
+      "COMBUSTIVEL": -2872.87,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -78680.11,
@@ -57,7 +57,7 @@
     "2023": 507351.35,
     "2024": 497300.22,
     "2025": 519103.56,
-    "2026": 149553.14
+    "2026": 147929.18
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 0.0,
     "2026-10": 25703.12,
     "2026-11": 13046.82,
-    "2026-12": -1248.91
+    "2026-12": -2872.87
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 599438.76,
-    "percent": 35.82
+    "percent": 35.86
   }
 }

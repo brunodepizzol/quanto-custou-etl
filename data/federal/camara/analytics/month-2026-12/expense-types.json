@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "analytics-expense-types",
     "period": "month-2026-12",
-    "generatedAt": "2026-12-23T10:17:04.724314Z",
+    "generatedAt": "2026-12-25T10:42:59.596534Z",
     "schemaVersion": "1.0.0"
   },
   "items": [
@@ -22,6 +22,13 @@
       "recordsCount": 2
     },
     {
+      "expenseType": "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.",
+      "amountNet": -494.0,
+      "amountGross": 0.0,
+      "amountAdjustments": -494.0,
+      "recordsCount": 2
+    },
+    {
       "expenseType": "SERVIÇOS POSTAIS",
       "amountNet": -1048.4,
       "amountGross": 0.0,
@@ -34,13 +41,6 @@
       "amountGross": 0.0,
       "amountAdjustments": -3000.0,
       "recordsCount": 1
-    },
-    {
-      "expenseType": "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.",
-      "amountNet": -4444.0,
-      "amountGross": 0.0,
-      "amountAdjustments": -4444.0,
-      "recordsCount": 3
     },
     {
       "expenseType": "AQUISIÇÃO DE TOKENS E CERTIFICADOS DIGITAIS",
@@ -65,17 +65,17 @@
     },
     {
       "expenseType": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
-      "amountNet": -7752.81,
+      "amountNet": -8856.87,
       "amountGross": 0.0,
-      "amountAdjustments": -7752.81,
-      "recordsCount": 152
+      "amountAdjustments": -8856.87,
+      "recordsCount": 166
     },
     {
       "expenseType": "HOSPEDAGEM ,EXCETO DO PARLAMENTAR NO DISTRITO FEDERAL.",
-      "amountNet": -14611.0,
+      "amountNet": -17047.48,
       "amountGross": 0.0,
-      "amountAdjustments": -14611.0,
-      "recordsCount": 23
+      "amountAdjustments": -17047.48,
+      "recordsCount": 25
     },
     {
       "expenseType": "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR",
@@ -86,31 +86,31 @@
     },
     {
       "expenseType": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
-      "amountNet": -180641.67,
+      "amountNet": -219095.27,
       "amountGross": 0.0,
-      "amountAdjustments": -180641.67,
-      "recordsCount": 24
+      "amountAdjustments": -219095.27,
+      "recordsCount": 30
     },
     {
       "expenseType": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
-      "amountNet": -338078.62,
+      "amountNet": -345482.59,
       "amountGross": 0.0,
-      "amountAdjustments": -338078.62,
-      "recordsCount": 180
+      "amountAdjustments": -345482.59,
+      "recordsCount": 183
     },
     {
       "expenseType": "COMBUSTÍVEIS E LUBRIFICANTES.",
-      "amountNet": -664915.81,
+      "amountNet": -703813.13,
       "amountGross": 0.0,
-      "amountAdjustments": -664915.81,
-      "recordsCount": 2131
+      "amountAdjustments": -703813.13,
+      "recordsCount": 2277
     },
     {
       "expenseType": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
-      "amountNet": -3457432.6,
+      "amountNet": -3756427.1,
       "amountGross": 0.0,
-      "amountAdjustments": -3457432.6,
-      "recordsCount": 126
+      "amountAdjustments": -3756427.1,
+      "recordsCount": 135
     }
   ]
 }

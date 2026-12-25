@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 72442,
-    "generatedAt": "2026-12-23T10:17:05.231265Z",
+    "generatedAt": "2026-12-25T10:43:00.494432Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,10 +15,10 @@
     "slug": "felipe-carreras"
   },
   "mandateTotals": {
-    "amountNet": 1655797.25,
+    "amountNet": 1654019.65,
     "amountGross": 1832694.38,
-    "amountAdjustments": -176897.13,
-    "recordsCount": 1987,
+    "amountAdjustments": -178674.73,
+    "recordsCount": 1988,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
       "COMBUSTIVEL": 200213.83,
@@ -27,7 +27,7 @@
       "DESLOCAMENTO": 977454.27,
       "DIVULGACAO": 343779.06,
       "ESCRITORIO": 735.05,
-      "HOSPEDAGEM": 124517.12,
+      "HOSPEDAGEM": 122739.52,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
@@ -49,7 +49,7 @@
       "DESLOCAMENTO": -173644.8,
       "DIVULGACAO": 0.0,
       "ESCRITORIO": -1487.5,
-      "HOSPEDAGEM": 0.0,
+      "HOSPEDAGEM": -1777.6,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 306633.28,
     "2024": 476688.41,
     "2025": 541770.41,
-    "2026": 330705.15
+    "2026": 328927.55
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 1576.86,
     "2026-10": 14420.61,
     "2026-11": 10836.38,
-    "2026-12": -3252.33
+    "2026-12": -5029.93
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 977454.27,
-    "percent": 59.03
+    "percent": 59.1
   }
 }

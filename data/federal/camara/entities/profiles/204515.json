@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204515,
-    "generatedAt": "2026-12-23T10:17:05.324340Z",
+    "generatedAt": "2026-12-25T10:43:01.783859Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "andré-janones"
   },
   "mandateTotals": {
-    "amountNet": 1616555.46,
+    "amountNet": 1616013.22,
     "amountGross": 1619865.32,
-    "amountAdjustments": -3309.86,
-    "recordsCount": 1123,
+    "amountAdjustments": -3852.1,
+    "recordsCount": 1125,
     "byCategoryNet": {
       "ALIMENTACAO": 11204.47,
-      "COMBUSTIVEL": 129499.06,
+      "COMBUSTIVEL": 128956.82,
       "CONSULTORIA_SERVICOS": 15000.0,
       "CORREIOS_TELEFONIA": 10861.52,
       "DESLOCAMENTO": 440225.29,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -542.24,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -3309.86,
@@ -57,7 +57,7 @@
     "2023": 459661.76,
     "2024": 494872.76,
     "2025": 369869.37,
-    "2026": 292151.57
+    "2026": 291609.33
   },
   "monthTotals": {
     "2023-01": 20704.3,
@@ -107,11 +107,11 @@
     "2026-09": 17928.8,
     "2026-10": 9142.34,
     "2026-11": 1515.89,
-    "2026-12": 0.0
+    "2026-12": -542.24
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 879979.07,
-    "percent": 54.44
+    "percent": 54.45
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220549,
-    "generatedAt": "2026-12-23T10:17:05.341078Z",
+    "generatedAt": "2026-12-25T10:43:01.818163Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "any-ortiz"
   },
   "mandateTotals": {
-    "amountNet": 1107877.38,
+    "amountNet": 1107523.64,
     "amountGross": 1162801.73,
-    "amountAdjustments": -54924.35,
-    "recordsCount": 1718,
+    "amountAdjustments": -55278.09,
+    "recordsCount": 1720,
     "byCategoryNet": {
       "ALIMENTACAO": 301.95,
-      "COMBUSTIVEL": 78464.11,
+      "COMBUSTIVEL": 78110.37,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 12385.65,
       "DESLOCAMENTO": 672735.59,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -1433.91,
+      "COMBUSTIVEL": -1787.65,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -53490.44,
@@ -57,7 +57,7 @@
     "2023": 284030.32,
     "2024": 296342.89,
     "2025": 332328.37,
-    "2026": 195175.8
+    "2026": 194822.06
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 10858.68,
     "2026-10": 17308.77,
     "2026-11": 13526.93,
-    "2026-12": -1433.91
+    "2026-12": -1787.65
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 672735.59,
-    "percent": 60.72
+    "percent": 60.74
   }
 }

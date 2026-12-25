@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220682,
-    "generatedAt": "2026-12-23T10:17:05.372225Z",
+    "generatedAt": "2026-12-25T10:43:01.870819Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "tadeu-veneri"
   },
   "mandateTotals": {
-    "amountNet": 1794248.61,
+    "amountNet": 1793592.15,
     "amountGross": 1856808.39,
-    "amountAdjustments": -62559.78,
-    "recordsCount": 3856,
+    "amountAdjustments": -63216.24,
+    "recordsCount": 3859,
     "byCategoryNet": {
       "ALIMENTACAO": 20740.43,
-      "COMBUSTIVEL": 356214.07,
+      "COMBUSTIVEL": 355557.61,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 13629.53,
       "DESLOCAMENTO": 677385.77,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -85.81,
-      "COMBUSTIVEL": -2239.52,
+      "COMBUSTIVEL": -2895.98,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -30227.55,
@@ -57,7 +57,7 @@
     "2023": 409705.52,
     "2024": 531391.33,
     "2025": 536815.41,
-    "2026": 316336.35
+    "2026": 315679.89
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 16192.65,
     "2026-10": 37178.58,
     "2026-11": 32583.94,
-    "2026-12": -41032.23
+    "2026-12": -41688.69
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 677385.77,
-    "percent": 37.75
+    "percent": 37.77
   }
 }

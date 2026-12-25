@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 178970,
-    "generatedAt": "2026-12-23T10:17:05.297732Z",
+    "generatedAt": "2026-12-25T10:43:01.741322Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "joão-daniel"
   },
   "mandateTotals": {
-    "amountNet": 1797884.81,
+    "amountNet": 1796511.3,
     "amountGross": 1877712.29,
-    "amountAdjustments": -79827.48,
-    "recordsCount": 828,
+    "amountAdjustments": -81200.99,
+    "recordsCount": 832,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 227058.6,
+      "COMBUSTIVEL": 225685.09,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4813.27,
       "DESLOCAMENTO": 764243.62,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -399.99,
+      "COMBUSTIVEL": -1773.5,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -79427.49,
@@ -57,7 +57,7 @@
     "2023": 501356.92,
     "2024": 477698.33,
     "2025": 461876.75,
-    "2026": 356952.81
+    "2026": 355579.3
   },
   "monthTotals": {
     "2023-01": 302.71,
@@ -107,11 +107,11 @@
     "2026-09": 19133.12,
     "2026-10": 36734.62,
     "2026-11": 17577.95,
-    "2026-12": -399.99
+    "2026-12": -1773.5
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 764243.62,
-    "percent": 42.51
+    "percent": 42.54
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220563,
-    "generatedAt": "2026-12-23T10:17:05.344554Z",
+    "generatedAt": "2026-12-25T10:43:01.823663Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,17 +15,17 @@
     "slug": "icaro-de-valmir"
   },
   "mandateTotals": {
-    "amountNet": 1598844.15,
+    "amountNet": 1588844.15,
     "amountGross": 1746584.04,
-    "amountAdjustments": -147739.89,
-    "recordsCount": 1266,
+    "amountAdjustments": -157739.89,
+    "recordsCount": 1267,
     "byCategoryNet": {
       "ALIMENTACAO": 484.59,
       "COMBUSTIVEL": 116399.71,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 17949.24,
       "DESLOCAMENTO": 736669.66,
-      "DIVULGACAO": 693200.0,
+      "DIVULGACAO": 683200.0,
       "ESCRITORIO": 45375.95,
       "HOSPEDAGEM": 0.0,
       "OUTROS": -11235.0
@@ -47,7 +47,7 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -133052.49,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -10000.0,
       "ESCRITORIO": -820.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": -11235.0
@@ -57,7 +57,7 @@
     "2023": 508800.72,
     "2024": 351572.21,
     "2025": 510003.17,
-    "2026": 228468.05
+    "2026": 218468.05
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 15822.41,
     "2026-10": 18884.45,
     "2026-11": 5122.72,
-    "2026-12": -3452.4
+    "2026-12": -13452.4
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 736669.66,
-    "percent": 46.08
+    "percent": 46.37
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220701,
-    "generatedAt": "2026-12-23T10:17:05.377393Z",
+    "generatedAt": "2026-12-25T10:43:01.878527Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,17 +15,17 @@
     "slug": "delegado-matheus-laiola"
   },
   "mandateTotals": {
-    "amountNet": 1980781.0,
+    "amountNet": 1955829.21,
     "amountGross": 2048352.73,
-    "amountAdjustments": -67571.73,
-    "recordsCount": 1223,
+    "amountAdjustments": -92523.52,
+    "recordsCount": 1227,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 148435.33,
+      "COMBUSTIVEL": 147983.54,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 444848.39,
-      "DIVULGACAO": 780125.93,
+      "DESLOCAMENTO": 435348.39,
+      "DIVULGACAO": 765125.93,
       "ESCRITORIO": 610576.46,
       "HOSPEDAGEM": 3738.89,
       "OUTROS": -6944.0
@@ -43,11 +43,11 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -1276.24,
+      "COMBUSTIVEL": -1728.03,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -52221.47,
-      "DIVULGACAO": 0.0,
+      "DESLOCAMENTO": -61721.47,
+      "DIVULGACAO": -15000.0,
       "ESCRITORIO": -7130.02,
       "HOSPEDAGEM": 0.0,
       "OUTROS": -6944.0
@@ -57,7 +57,7 @@
     "2023": 517892.41,
     "2024": 542639.44,
     "2025": 483204.69,
-    "2026": 437044.46
+    "2026": 412092.67
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 23629.46,
     "2026-10": 76322.98,
     "2026-11": 34526.77,
-    "2026-12": -8406.26
+    "2026-12": -33358.05
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 780125.93,
-    "percent": 39.38
+    "amountNet": 765125.93,
+    "percent": 39.12
   }
 }

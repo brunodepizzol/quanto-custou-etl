@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 225846,
-    "generatedAt": "2026-12-23T10:17:05.383131Z",
+    "generatedAt": "2026-12-25T10:43:01.887118Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,18 +15,18 @@
     "slug": "itamar-paim"
   },
   "mandateTotals": {
-    "amountNet": 238624.69,
+    "amountNet": 309860.19,
     "amountGross": 309860.19,
-    "amountAdjustments": -71235.5,
-    "recordsCount": 106,
+    "amountAdjustments": 0.0,
+    "recordsCount": 102,
     "byCategoryNet": {
       "ALIMENTACAO": 1112.9,
       "COMBUSTIVEL": 15742.84,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2476.0,
       "DESLOCAMENTO": 96243.17,
-      "DIVULGACAO": 80889.17,
-      "ESCRITORIO": 41606.67,
+      "DIVULGACAO": 148174.67,
+      "ESCRITORIO": 45556.67,
       "HOSPEDAGEM": 553.94,
       "OUTROS": 0.0
     },
@@ -47,14 +47,14 @@
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": -67285.5,
-      "ESCRITORIO": -3950.0,
+      "DIVULGACAO": 0.0,
+      "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 238624.69
+    "2026": 309860.19
   },
   "monthTotals": {
     "2026-01": 0.0,
@@ -67,12 +67,11 @@
     "2026-08": 28509.83,
     "2026-09": 40394.95,
     "2026-10": 100141.37,
-    "2026-11": 48729.67,
-    "2026-12": -71235.5
+    "2026-11": 48729.67
   },
   "topCategory": {
-    "category": "DESLOCAMENTO",
-    "amountNet": 96243.17,
-    "percent": 40.33
+    "category": "DIVULGACAO",
+    "amountNet": 148174.67,
+    "percent": 47.82
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220527,
-    "generatedAt": "2026-12-23T10:17:05.335732Z",
+    "generatedAt": "2026-12-25T10:43:01.802340Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,17 +15,17 @@
     "slug": "jack-rocha"
   },
   "mandateTotals": {
-    "amountNet": 1756394.96,
+    "amountNet": 1710244.96,
     "amountGross": 1826810.52,
-    "amountAdjustments": -70415.56,
-    "recordsCount": 1559,
+    "amountAdjustments": -116565.56,
+    "recordsCount": 1561,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 106247.92,
+      "COMBUSTIVEL": 106097.92,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 3639.19,
       "DESLOCAMENTO": 692938.86,
-      "DIVULGACAO": 674542.65,
+      "DIVULGACAO": 628542.65,
       "ESCRITORIO": 267193.61,
       "HOSPEDAGEM": 37902.73,
       "OUTROS": -26070.0
@@ -43,11 +43,11 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -880.0,
+      "COMBUSTIVEL": -1030.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -9160.56,
-      "DIVULGACAO": -30000.0,
+      "DIVULGACAO": -76000.0,
       "ESCRITORIO": -4305.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": -26070.0
@@ -57,7 +57,7 @@
     "2023": 490132.24,
     "2024": 487268.37,
     "2025": 494314.89,
-    "2026": 284679.46
+    "2026": 238529.46
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 26249.31,
     "2026-10": 23575.36,
     "2026-11": 21795.49,
-    "2026-12": -35185.0
+    "2026-12": -81335.0
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 692938.86,
-    "percent": 39.45
+    "percent": 40.52
   }
 }

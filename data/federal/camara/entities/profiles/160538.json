@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160538,
-    "generatedAt": "2026-12-23T10:17:05.270980Z",
+    "generatedAt": "2026-12-25T10:43:01.707952Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "bohn-gass"
   },
   "mandateTotals": {
-    "amountNet": 2034764.51,
+    "amountNet": 2034365.64,
     "amountGross": 2061986.48,
-    "amountAdjustments": -27221.97,
-    "recordsCount": 3880,
+    "amountAdjustments": -27620.84,
+    "recordsCount": 3882,
     "byCategoryNet": {
       "ALIMENTACAO": 19569.71,
-      "COMBUSTIVEL": 172419.85,
+      "COMBUSTIVEL": 172020.98,
       "CONSULTORIA_SERVICOS": 1200.0,
       "CORREIOS_TELEFONIA": 48922.11,
       "DESLOCAMENTO": 496136.54,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -451.22,
+      "COMBUSTIVEL": -850.09,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -26770.75,
@@ -57,7 +57,7 @@
     "2023": 520519.11,
     "2024": 557274.27,
     "2025": 558953.35,
-    "2026": 398017.78
+    "2026": 397618.91
   },
   "monthTotals": {
     "2023-01": 11337.8,
@@ -107,11 +107,11 @@
     "2026-09": 12540.11,
     "2026-10": 26537.67,
     "2026-11": 16878.09,
-    "2026-12": -451.22
+    "2026-12": -850.09
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 684147.47,
-    "percent": 33.62
+    "percent": 33.63
   }
 }

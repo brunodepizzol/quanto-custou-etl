@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204411,
-    "generatedAt": "2026-12-23T10:17:05.311036Z",
+    "generatedAt": "2026-12-25T10:43:01.761378Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "filipe-barros"
   },
   "mandateTotals": {
-    "amountNet": 1762134.43,
+    "amountNet": 1761292.82,
     "amountGross": 1782673.62,
-    "amountAdjustments": -20539.19,
-    "recordsCount": 1913,
+    "amountAdjustments": -21380.8,
+    "recordsCount": 1916,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 85757.72,
+      "COMBUSTIVEL": 84916.11,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 21297.02,
       "DESLOCAMENTO": 660372.73,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -220.32,
+      "COMBUSTIVEL": -1061.93,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -20129.87,
@@ -57,7 +57,7 @@
     "2023": 538816.03,
     "2024": 482454.54,
     "2025": 511059.18,
-    "2026": 229804.68
+    "2026": 228963.07
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 1318.29,
     "2026-10": 16423.38,
     "2026-11": 11758.29,
-    "2026-12": -409.32
+    "2026-12": -1250.93
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 660372.73,
-    "percent": 37.48
+    "percent": 37.49
   }
 }

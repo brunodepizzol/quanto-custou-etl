@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 178929,
-    "generatedAt": "2026-12-23T10:17:05.293974Z",
+    "generatedAt": "2026-12-25T10:43:01.735721Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "diego-garcia"
   },
   "mandateTotals": {
-    "amountNet": 2127203.95,
+    "amountNet": 2126722.04,
     "amountGross": 2175905.14,
-    "amountAdjustments": -48701.19,
-    "recordsCount": 5085,
+    "amountAdjustments": -49183.1,
+    "recordsCount": 5087,
     "byCategoryNet": {
       "ALIMENTACAO": 19344.82,
-      "COMBUSTIVEL": 276812.75,
+      "COMBUSTIVEL": 276330.84,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 71831.67,
       "DESLOCAMENTO": 898238.69,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -76.77,
-      "COMBUSTIVEL": -1405.28,
+      "COMBUSTIVEL": -1887.19,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -47053.52,
@@ -57,7 +57,7 @@
     "2023": 523928.77,
     "2024": 515577.24,
     "2025": 525749.38,
-    "2026": 561948.56
+    "2026": 561466.65
   },
   "monthTotals": {
     "2023-01": 1396.94,
@@ -107,11 +107,11 @@
     "2026-09": 18234.44,
     "2026-10": 91989.89,
     "2026-11": 33177.63,
-    "2026-12": -4337.0
+    "2026-12": -4818.91
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 898238.69,
-    "percent": 42.23
+    "percent": 42.24
   }
 }

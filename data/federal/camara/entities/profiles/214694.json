@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 214694,
-    "generatedAt": "2026-12-23T10:17:05.334644Z",
+    "generatedAt": "2026-12-25T10:43:01.800749Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "jorge-goetten"
   },
   "mandateTotals": {
-    "amountNet": 1643988.38,
+    "amountNet": 1643531.2,
     "amountGross": 1717740.74,
-    "amountAdjustments": -73752.36,
-    "recordsCount": 1687,
+    "amountAdjustments": -74209.54,
+    "recordsCount": 1689,
     "byCategoryNet": {
       "ALIMENTACAO": 642.32,
-      "COMBUSTIVEL": 265395.68,
+      "COMBUSTIVEL": 264938.5,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2255.28,
       "DESLOCAMENTO": 558176.63,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -539.78,
+      "COMBUSTIVEL": -996.96,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -73212.58,
@@ -57,7 +57,7 @@
     "2023": 464944.61,
     "2024": 491194.11,
     "2025": 335458.63,
-    "2026": 352391.03
+    "2026": 351933.85
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 14813.45,
     "2026-10": 30104.86,
     "2026-11": 19138.0,
-    "2026-12": -539.78
+    "2026-12": -996.96
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 558176.63,
-    "percent": 33.95
+    "percent": 33.96
   }
 }

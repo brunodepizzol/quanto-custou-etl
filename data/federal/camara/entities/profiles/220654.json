@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220654,
-    "generatedAt": "2026-12-23T10:17:05.365662Z",
+    "generatedAt": "2026-12-25T10:43:01.861003Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "delegado-paulo-bilynskyj"
   },
   "mandateTotals": {
-    "amountNet": 1726540.79,
+    "amountNet": 1726050.13,
     "amountGross": 1818647.69,
-    "amountAdjustments": -92106.9,
-    "recordsCount": 2150,
+    "amountAdjustments": -92597.56,
+    "recordsCount": 2152,
     "byCategoryNet": {
       "ALIMENTACAO": 10412.9,
-      "COMBUSTIVEL": 199787.11,
+      "COMBUSTIVEL": 199296.45,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 5473.11,
       "DESLOCAMENTO": 608286.95,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -389.57,
+      "COMBUSTIVEL": -880.23,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -83138.71,
@@ -57,7 +57,7 @@
     "2023": 364773.31,
     "2024": 495245.44,
     "2025": 499235.42,
-    "2026": 367286.62
+    "2026": 366795.96
   },
   "monthTotals": {
     "2023-01": 50.0,
@@ -107,11 +107,11 @@
     "2026-09": 14666.42,
     "2026-10": 40195.59,
     "2026-11": 12932.45,
-    "2026-12": -389.57
+    "2026-12": -880.23
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 608286.95,
-    "percent": 35.23
+    "percent": 35.24
   }
 }

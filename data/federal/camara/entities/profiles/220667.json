@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220667,
-    "generatedAt": "2026-12-23T10:17:05.368907Z",
+    "generatedAt": "2026-12-25T10:43:01.865814Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "pedro-campos"
   },
   "mandateTotals": {
-    "amountNet": 1824003.14,
+    "amountNet": 1823870.4,
     "amountGross": 1947520.4,
-    "amountAdjustments": -123517.26,
-    "recordsCount": 2175,
+    "amountAdjustments": -123650.0,
+    "recordsCount": 2176,
     "byCategoryNet": {
       "ALIMENTACAO": 1651.03,
-      "COMBUSTIVEL": 157491.12,
+      "COMBUSTIVEL": 157358.38,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2079.95,
       "DESLOCAMENTO": 897300.57,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -2966.18,
+      "COMBUSTIVEL": -3098.92,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -101243.32,
@@ -57,7 +57,7 @@
     "2023": 416436.63,
     "2024": 550990.81,
     "2025": 577534.03,
-    "2026": 279041.67
+    "2026": 278908.93
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 1793.87,
     "2026-10": 9091.67,
     "2026-11": 1127.28,
-    "2026-12": -5803.94
+    "2026-12": -5936.68
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 897300.57,
-    "percent": 49.19
+    "percent": 49.2
   }
 }

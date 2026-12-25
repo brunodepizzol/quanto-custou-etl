@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204559,
-    "generatedAt": "2026-12-23T10:17:05.330056Z",
+    "generatedAt": "2026-12-25T10:43:01.792743Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "zé-neto"
   },
   "mandateTotals": {
-    "amountNet": 1662874.88,
+    "amountNet": 1662524.88,
     "amountGross": 1702268.55,
-    "amountAdjustments": -39393.67,
-    "recordsCount": 1388,
+    "amountAdjustments": -39743.67,
+    "recordsCount": 1391,
     "byCategoryNet": {
       "ALIMENTACAO": 5633.89,
-      "COMBUSTIVEL": 318674.34,
+      "COMBUSTIVEL": 318324.34,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 51228.7,
       "DESLOCAMENTO": 326885.37,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -165.0,
-      "COMBUSTIVEL": -200.0,
+      "COMBUSTIVEL": -550.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -39028.67,
@@ -57,7 +57,7 @@
     "2023": 535766.88,
     "2024": 314769.58,
     "2025": 511314.2,
-    "2026": 301024.22
+    "2026": 300674.22
   },
   "monthTotals": {
     "2023-01": 26423.99,
@@ -107,11 +107,11 @@
     "2026-09": 21363.39,
     "2026-10": 30203.31,
     "2026-11": 23389.0,
-    "2026-12": -365.0
+    "2026-12": -715.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 632369.53,
-    "percent": 38.03
+    "percent": 38.04
   }
 }

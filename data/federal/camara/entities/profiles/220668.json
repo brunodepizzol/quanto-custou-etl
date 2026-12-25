@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220668,
-    "generatedAt": "2026-12-23T10:17:05.369204Z",
+    "generatedAt": "2026-12-25T10:43:01.866167Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,17 +15,17 @@
     "slug": "maria-arraes"
   },
   "mandateTotals": {
-    "amountNet": 1986094.09,
+    "amountNet": 1937828.43,
     "amountGross": 2051007.37,
-    "amountAdjustments": -64913.28,
-    "recordsCount": 1782,
+    "amountAdjustments": -113178.94,
+    "recordsCount": 1785,
     "byCategoryNet": {
       "ALIMENTACAO": 669.57,
-      "COMBUSTIVEL": 289486.94,
+      "COMBUSTIVEL": 289221.28,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 11403.85,
       "DESLOCAMENTO": 524612.4,
-      "DIVULGACAO": 954022.0,
+      "DIVULGACAO": 906022.0,
       "ESCRITORIO": 166483.56,
       "HOSPEDAGEM": 39415.77,
       "OUTROS": 0.0
@@ -43,11 +43,11 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -5308.34,
+      "COMBUSTIVEL": -5574.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -59305.54,
-      "DIVULGACAO": 0.0,
+      "DIVULGACAO": -48000.0,
       "ESCRITORIO": -299.4,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 508273.44,
     "2024": 529539.62,
     "2025": 519490.26,
-    "2026": 428790.77
+    "2026": 380525.11
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 4213.7,
     "2026-10": 45501.86,
     "2026-11": 47596.37,
-    "2026-12": -5607.74
+    "2026-12": -53873.4
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 954022.0,
-    "percent": 48.04
+    "amountNet": 906022.0,
+    "percent": 46.75
   }
 }

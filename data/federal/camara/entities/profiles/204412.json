@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204412,
-    "generatedAt": "2026-12-23T10:17:05.311290Z",
+    "generatedAt": "2026-12-25T10:43:01.761715Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "dr-zacharias-calil"
   },
   "mandateTotals": {
-    "amountNet": 1669810.6,
+    "amountNet": 1669277.56,
     "amountGross": 1669955.29,
-    "amountAdjustments": -144.69,
-    "recordsCount": 1870,
+    "amountAdjustments": -677.73,
+    "recordsCount": 1872,
     "byCategoryNet": {
       "ALIMENTACAO": 35090.4,
-      "COMBUSTIVEL": 108111.02,
+      "COMBUSTIVEL": 107577.98,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 11417.39,
       "DESLOCAMENTO": 436659.4,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -69.92,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -533.04,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -74.77,
@@ -57,7 +57,7 @@
     "2023": 374406.48,
     "2024": 498064.11,
     "2025": 473877.02,
-    "2026": 323462.99
+    "2026": 322929.95
   },
   "monthTotals": {
     "2023-01": 6040.4,
@@ -107,11 +107,11 @@
     "2026-09": 10596.03,
     "2026-10": 43465.4,
     "2026-11": 4086.86,
-    "2026-12": -69.92
+    "2026-12": -602.96
   },
   "topCategory": {
     "category": "DIVULGACAO",
     "amountNet": 634164.69,
-    "percent": 37.98
+    "percent": 37.99
   }
 }
