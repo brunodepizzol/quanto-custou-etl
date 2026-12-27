@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204541,
-    "generatedAt": "2026-12-27T10:26:24.789311Z",
+    "generatedAt": "2026-12-27T10:45:14.046736Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,64 +15,64 @@
     "slug": "eduardo-bismarck"
   },
   "mandateTotals": {
-    "amountNet": 273973.64,
-    "amountGross": 276438.22,
-    "amountAdjustments": -2464.58,
-    "recordsCount": 246,
+    "amountNet": -253699.19,
+    "amountGross": 107222.58,
+    "amountAdjustments": -360921.77,
+    "recordsCount": 341,
     "byCategoryNet": {
-      "ALIMENTACAO": 1029.05,
-      "COMBUSTIVEL": 45642.37,
+      "ALIMENTACAO": -1381.4,
+      "COMBUSTIVEL": -50630.93,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 283.86,
-      "DESLOCAMENTO": 102346.67,
-      "DIVULGACAO": 110000.0,
-      "ESCRITORIO": 5059.32,
-      "HOSPEDAGEM": 9612.37,
+      "CORREIOS_TELEFONIA": -283.86,
+      "DESLOCAMENTO": -35431.31,
+      "DIVULGACAO": -150000.0,
+      "ESCRITORIO": -6359.32,
+      "HOSPEDAGEM": -9612.37,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 1184.39,
-      "COMBUSTIVEL": 47301.61,
+      "ALIMENTACAO": 0.0,
+      "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 283.86,
-      "DESLOCAMENTO": 102346.67,
-      "DIVULGACAO": 110000.0,
-      "ESCRITORIO": 5709.32,
-      "HOSPEDAGEM": 9612.37,
+      "CORREIOS_TELEFONIA": 0.0,
+      "DESLOCAMENTO": 107222.58,
+      "DIVULGACAO": 0.0,
+      "ESCRITORIO": 0.0,
+      "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": -155.34,
-      "COMBUSTIVEL": -1659.24,
+      "ALIMENTACAO": -1381.4,
+      "COMBUSTIVEL": -50630.93,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": -650.0,
-      "HOSPEDAGEM": 0.0,
+      "CORREIOS_TELEFONIA": -283.86,
+      "DESLOCAMENTO": -142653.89,
+      "DIVULGACAO": -150000.0,
+      "ESCRITORIO": -6359.32,
+      "HOSPEDAGEM": -9612.37,
       "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 273973.64
+    "2026": -253699.19
   },
   "monthTotals": {
     "2026-01": 0.0,
     "2026-02": 0.0,
     "2026-03": 0.0,
-    "2026-04": 52814.79,
-    "2026-05": 61122.78,
-    "2026-06": 22425.02,
-    "2026-07": 23399.04,
-    "2026-08": 14268.77,
-    "2026-09": 7333.86,
-    "2026-10": 65498.11,
-    "2026-11": 29575.85,
+    "2026-04": -50023.92,
+    "2026-05": -37507.17,
+    "2026-06": -9232.79,
+    "2026-07": -15431.29,
+    "2026-08": -11294.73,
+    "2026-09": 1192.43,
+    "2026-10": -60334.27,
+    "2026-11": -68602.87,
     "2026-12": -2464.58
   },
   "topCategory": {
-    "category": "DIVULGACAO",
-    "amountNet": 110000.0,
-    "percent": 40.15
+    "category": "CONSULTORIA_SERVICOS",
+    "amountNet": 0.0,
+    "percent": -0.0
   }
 }

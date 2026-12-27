@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160569,
-    "generatedAt": "2026-12-27T10:26:24.711228Z",
+    "generatedAt": "2026-12-27T10:45:13.976431Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,41 +15,41 @@
     "slug": "waldenor-pereira"
   },
   "mandateTotals": {
-    "amountNet": 1946971.18,
-    "amountGross": 1974408.42,
-    "amountAdjustments": -27437.24,
-    "recordsCount": 1206,
+    "amountNet": 1081317.59,
+    "amountGross": 1610060.0,
+    "amountAdjustments": -528742.41,
+    "recordsCount": 1258,
     "byCategoryNet": {
       "ALIMENTACAO": 278.45,
-      "COMBUSTIVEL": 236893.52,
+      "COMBUSTIVEL": 92136.1,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 45632.6,
-      "DESLOCAMENTO": 707287.19,
-      "DIVULGACAO": 861923.45,
-      "ESCRITORIO": 71476.37,
-      "HOSPEDAGEM": 23479.6,
+      "CORREIOS_TELEFONIA": 34659.52,
+      "DESLOCAMENTO": 482640.84,
+      "DIVULGACAO": 423226.09,
+      "ESCRITORIO": 42636.99,
+      "HOSPEDAGEM": 5739.6,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 278.45,
-      "COMBUSTIVEL": 246204.75,
+      "COMBUSTIVEL": 173826.04,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 45632.6,
-      "DESLOCAMENTO": 724573.2,
-      "DIVULGACAO": 861923.45,
-      "ESCRITORIO": 72316.37,
-      "HOSPEDAGEM": 23479.6,
+      "CORREIOS_TELEFONIA": 40146.06,
+      "DESLOCAMENTO": 654448.4,
+      "DIVULGACAO": 668854.77,
+      "ESCRITORIO": 57896.68,
+      "HOSPEDAGEM": 14609.6,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -9311.23,
+      "COMBUSTIVEL": -81689.94,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -17286.01,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": -840.0,
-      "HOSPEDAGEM": 0.0,
+      "CORREIOS_TELEFONIA": -5486.54,
+      "DESLOCAMENTO": -171807.56,
+      "DIVULGACAO": -245628.68,
+      "ESCRITORIO": -15259.69,
+      "HOSPEDAGEM": -8870.0,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 502121.7,
     "2024": 521532.87,
     "2025": 514891.22,
-    "2026": 408425.39
+    "2026": -457228.2
   },
   "monthTotals": {
     "2023-01": 4800.0,
@@ -96,22 +96,22 @@
     "2025-10": 39187.86,
     "2025-11": 40699.4,
     "2025-12": 32477.85,
-    "2026-01": 54580.64,
-    "2026-02": 38959.89,
-    "2026-03": 45862.19,
-    "2026-04": 48864.71,
-    "2026-05": 54222.0,
-    "2026-06": 49124.14,
-    "2026-07": 10301.77,
-    "2026-08": 17649.69,
-    "2026-09": 12502.28,
-    "2026-10": 69295.99,
-    "2026-11": 17213.32,
+    "2026-01": -46788.72,
+    "2026-02": -29545.86,
+    "2026-03": -39439.58,
+    "2026-04": -43658.89,
+    "2026-05": -50948.9,
+    "2026-06": -49124.14,
+    "2026-07": -4597.01,
+    "2026-08": -10977.54,
+    "2026-09": -10566.55,
+    "2026-10": -91062.96,
+    "2026-11": -70366.82,
     "2026-12": -10151.23
   },
   "topCategory": {
-    "category": "DIVULGACAO",
-    "amountNet": 861923.45,
-    "percent": 44.27
+    "category": "DESLOCAMENTO",
+    "amountNet": 482640.84,
+    "percent": 44.63
   }
 }

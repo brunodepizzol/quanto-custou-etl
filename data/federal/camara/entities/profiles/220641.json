@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220641,
-    "generatedAt": "2026-12-27T10:26:24.856135Z",
+    "generatedAt": "2026-12-27T10:45:14.093737Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,41 +15,41 @@
     "slug": "rodrigo-gambale"
   },
   "mandateTotals": {
-    "amountNet": 1782593.28,
-    "amountGross": 1840562.67,
-    "amountAdjustments": -57969.39,
-    "recordsCount": 1391,
+    "amountNet": 1024011.7,
+    "amountGross": 1509491.5,
+    "amountAdjustments": -485479.8,
+    "recordsCount": 1457,
     "byCategoryNet": {
       "ALIMENTACAO": 100.0,
-      "COMBUSTIVEL": 140866.18,
+      "COMBUSTIVEL": 53385.96,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 1071.49,
-      "DESLOCAMENTO": 719836.18,
-      "DIVULGACAO": 186790.46,
-      "ESCRITORIO": 731834.32,
-      "HOSPEDAGEM": 2094.65,
+      "CORREIOS_TELEFONIA": 435.49,
+      "DESLOCAMENTO": 474629.43,
+      "DIVULGACAO": 26628.95,
+      "ESCRITORIO": 468004.12,
+      "HOSPEDAGEM": 827.75,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 100.0,
-      "COMBUSTIVEL": 140866.18,
+      "COMBUSTIVEL": 97126.07,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 1071.49,
-      "DESLOCAMENTO": 777805.57,
-      "DIVULGACAO": 186790.46,
-      "ESCRITORIO": 731834.32,
-      "HOSPEDAGEM": 2094.65,
+      "CORREIOS_TELEFONIA": 753.49,
+      "DESLOCAMENTO": 703421.82,
+      "DIVULGACAO": 106709.7,
+      "ESCRITORIO": 599919.22,
+      "HOSPEDAGEM": 1461.2,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -43740.11,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -57969.39,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
-      "HOSPEDAGEM": 0.0,
+      "CORREIOS_TELEFONIA": -318.0,
+      "DESLOCAMENTO": -228792.39,
+      "DIVULGACAO": -80080.75,
+      "ESCRITORIO": -131915.1,
+      "HOSPEDAGEM": -633.45,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 442273.98,
     "2024": 426978.6,
     "2025": 521553.28,
-    "2026": 391787.42
+    "2026": -366794.16
   },
   "monthTotals": {
     "2023-01": 1333.33,
@@ -96,22 +96,22 @@
     "2025-10": 46826.9,
     "2025-11": 26849.77,
     "2025-12": 15183.22,
-    "2026-01": 31285.45,
-    "2026-02": 42307.43,
-    "2026-03": 41788.24,
-    "2026-04": 42654.68,
-    "2026-05": 50860.46,
-    "2026-06": 26799.78,
-    "2026-07": 24764.13,
-    "2026-08": 28814.96,
-    "2026-09": 29081.9,
-    "2026-10": 38355.27,
-    "2026-11": 35075.12,
+    "2026-01": -28000.11,
+    "2026-02": -35605.17,
+    "2026-03": -41788.24,
+    "2026-04": -42654.68,
+    "2026-05": -49589.13,
+    "2026-06": -22659.41,
+    "2026-07": -21493.06,
+    "2026-08": -26691.41,
+    "2026-09": -29081.9,
+    "2026-10": -34155.93,
+    "2026-11": -35075.12,
     "2026-12": 0.0
   },
   "topCategory": {
-    "category": "ESCRITORIO",
-    "amountNet": 731834.32,
-    "percent": 41.05
+    "category": "DESLOCAMENTO",
+    "amountNet": 474629.43,
+    "percent": 46.35
   }
 }

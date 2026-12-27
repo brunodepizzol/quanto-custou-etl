@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220637,
-    "generatedAt": "2026-12-27T10:26:24.852939Z",
+    "generatedAt": "2026-12-27T10:45:14.092622Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,64 +15,64 @@
     "slug": "marina-silva"
   },
   "mandateTotals": {
-    "amountNet": 58249.6,
-    "amountGross": 77806.16,
-    "amountAdjustments": -19556.56,
-    "recordsCount": 149,
+    "amountNet": 94603.17,
+    "amountGross": 179929.29,
+    "amountAdjustments": -85326.12,
+    "recordsCount": 253,
     "byCategoryNet": {
-      "ALIMENTACAO": 2110.52,
-      "COMBUSTIVEL": 9364.41,
+      "ALIMENTACAO": -2110.52,
+      "COMBUSTIVEL": -11990.21,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 708.61,
-      "DESLOCAMENTO": 47040.0,
+      "CORREIOS_TELEFONIA": -825.17,
+      "DESLOCAMENTO": 106382.93,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 10994.65,
-      "HOSPEDAGEM": 6124.47,
-      "OUTROS": -18093.06
+      "ESCRITORIO": -11615.65,
+      "HOSPEDAGEM": -6124.47,
+      "OUTROS": 20886.26
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 2110.52,
-      "COMBUSTIVEL": 10677.31,
-      "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 708.61,
-      "DESLOCAMENTO": 47040.0,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 11145.25,
-      "HOSPEDAGEM": 6124.47,
-      "OUTROS": 0.0
-    },
-    "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -1312.9,
+      "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
+      "DESLOCAMENTO": 159043.03,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": -150.6,
+      "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
-      "OUTROS": -18093.06
+      "OUTROS": 20886.26
+    },
+    "byCategoryAdjustments": {
+      "ALIMENTACAO": -2110.52,
+      "COMBUSTIVEL": -11990.21,
+      "CONSULTORIA_SERVICOS": 0.0,
+      "CORREIOS_TELEFONIA": -825.17,
+      "DESLOCAMENTO": -52660.1,
+      "DIVULGACAO": 0.0,
+      "ESCRITORIO": -11615.65,
+      "HOSPEDAGEM": -6124.47,
+      "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 58249.6
+    "2026": 94603.17
   },
   "monthTotals": {
     "2026-01": 0.0,
     "2026-02": 0.0,
     "2026-03": 0.0,
-    "2026-04": 8374.79,
-    "2026-05": 9685.95,
-    "2026-06": 8607.5,
-    "2026-07": 11373.61,
-    "2026-08": 7826.34,
-    "2026-09": 11856.18,
-    "2026-10": 1988.73,
-    "2026-11": 0.0,
+    "2026-04": 652.48,
+    "2026-05": 30411.31,
+    "2026-06": 46367.05,
+    "2026-07": 20505.09,
+    "2026-08": 644.95,
+    "2026-09": -11856.18,
+    "2026-10": 6868.57,
+    "2026-11": 2473.4,
     "2026-12": -1463.5
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
-    "amountNet": 47040.0,
-    "percent": 80.76
+    "amountNet": 106382.93,
+    "percent": 112.45
   }
 }

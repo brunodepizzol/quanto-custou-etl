@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220544,
-    "generatedAt": "2026-12-27T10:26:24.813461Z",
+    "generatedAt": "2026-12-27T10:45:14.062174Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "antonio-andrade"
   },
   "mandateTotals": {
-    "amountNet": 2229574.18,
-    "amountGross": 2257512.08,
-    "amountAdjustments": -27937.9,
-    "recordsCount": 1014,
+    "amountNet": 955198.79,
+    "amountGross": 1643081.13,
+    "amountAdjustments": -687882.34,
+    "recordsCount": 1049,
     "byCategoryNet": {
-      "ALIMENTACAO": 1062.83,
-      "COMBUSTIVEL": 305047.55,
+      "ALIMENTACAO": 858.79,
+      "COMBUSTIVEL": 164311.15,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 706.8,
-      "DESLOCAMENTO": 404950.31,
-      "DIVULGACAO": 1036780.0,
-      "ESCRITORIO": 476128.15,
+      "CORREIOS_TELEFONIA": -706.8,
+      "DESLOCAMENTO": 200959.24,
+      "DIVULGACAO": 474380.0,
+      "ESCRITORIO": 110497.87,
       "HOSPEDAGEM": 4898.54,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 1062.83,
-      "COMBUSTIVEL": 311857.84,
+      "ALIMENTACAO": 960.81,
+      "COMBUSTIVEL": 241489.64,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 706.8,
-      "DESLOCAMENTO": 426077.92,
-      "DIVULGACAO": 1036780.0,
-      "ESCRITORIO": 476128.15,
+      "CORREIOS_TELEFONIA": 0.0,
+      "DESLOCAMENTO": 345805.71,
+      "DIVULGACAO": 755580.0,
+      "ESCRITORIO": 294346.43,
       "HOSPEDAGEM": 4898.54,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -6810.29,
+      "ALIMENTACAO": -102.02,
+      "COMBUSTIVEL": -77178.49,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -21127.61,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "CORREIOS_TELEFONIA": -706.8,
+      "DESLOCAMENTO": -144846.47,
+      "DIVULGACAO": -281200.0,
+      "ESCRITORIO": -183848.56,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 513484.82,
     "2024": 543528.55,
     "2025": 541212.36,
-    "2026": 631348.45
+    "2026": -643026.94
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 53350.92,
     "2025-11": 32635.76,
     "2025-12": 58260.49,
-    "2026-01": 34045.52,
-    "2026-02": 46786.99,
-    "2026-03": 62808.03,
-    "2026-04": 69188.79,
-    "2026-05": 53270.61,
-    "2026-06": 42755.38,
-    "2026-07": 43206.78,
-    "2026-08": 40839.2,
-    "2026-09": 37905.13,
-    "2026-10": 162808.53,
-    "2026-11": 44543.78,
+    "2026-01": -34045.52,
+    "2026-02": -46786.99,
+    "2026-03": -62808.03,
+    "2026-04": -69188.79,
+    "2026-05": -52340.34,
+    "2026-06": -42755.38,
+    "2026-07": -39403.53,
+    "2026-08": -39019.72,
+    "2026-09": -37905.13,
+    "2026-10": -165776.2,
+    "2026-11": -46187.02,
     "2026-12": -6810.29
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 1036780.0,
-    "percent": 46.5
+    "amountNet": 474380.0,
+    "percent": 49.66
   }
 }

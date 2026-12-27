@@ -3,86 +3,23 @@
     "scope": "federal/camara",
     "type": "analytics-expense-types",
     "period": "month-2026-03",
-    "generatedAt": "2026-12-13T18:20:57.110861Z",
+    "generatedAt": "2026-12-27T10:41:19.321019Z",
     "schemaVersion": "1.0.0"
   },
   "items": [
     {
-      "expenseType": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
-      "amountNet": 9417666.08,
-      "amountGross": 9417666.08,
-      "amountAdjustments": 0.0,
-      "recordsCount": 1702
+      "expenseType": "PASSAGEM AÉREA - SIGEPA",
+      "amountNet": 4971995.93,
+      "amountGross": 6777995.29,
+      "amountAdjustments": -1805999.36,
+      "recordsCount": 5595
     },
     {
-      "expenseType": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
-      "amountNet": 3558787.6,
-      "amountGross": 3558787.6,
+      "expenseType": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
+      "amountNet": 138936.23,
+      "amountGross": 138936.23,
       "amountAdjustments": 0.0,
-      "recordsCount": 549
-    },
-    {
-      "expenseType": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
-      "amountNet": 2903813.37,
-      "amountGross": 2903813.37,
-      "amountAdjustments": 0.0,
-      "recordsCount": 1696
-    },
-    {
-      "expenseType": "COMBUSTÍVEIS E LUBRIFICANTES.",
-      "amountNet": 2218912.17,
-      "amountGross": 2218912.17,
-      "amountAdjustments": 0.0,
-      "recordsCount": 6828
-    },
-    {
-      "expenseType": "HOSPEDAGEM ,EXCETO DO PARLAMENTAR NO DISTRITO FEDERAL.",
-      "amountNet": 442125.05,
-      "amountGross": 442125.05,
-      "amountAdjustments": 0.0,
-      "recordsCount": 979
-    },
-    {
-      "expenseType": "LOCAÇÃO OU FRETAMENTO DE AERONAVES",
-      "amountNet": 371650.0,
-      "amountGross": 371650.0,
-      "amountAdjustments": 0.0,
-      "recordsCount": 11
-    },
-    {
-      "expenseType": "TELEFONIA",
-      "amountNet": 256996.69,
-      "amountGross": 256996.69,
-      "amountAdjustments": 0.0,
-      "recordsCount": 832
-    },
-    {
-      "expenseType": "PASSAGEM AÉREA - REEMBOLSO",
-      "amountNet": 119779.52,
-      "amountGross": 119779.52,
-      "amountAdjustments": 0.0,
-      "recordsCount": 35
-    },
-    {
-      "expenseType": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
-      "amountNet": 114408.83,
-      "amountGross": 114408.83,
-      "amountAdjustments": 0.0,
-      "recordsCount": 1933
-    },
-    {
-      "expenseType": "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.",
-      "amountNet": 108924.5,
-      "amountGross": 108924.5,
-      "amountAdjustments": 0.0,
-      "recordsCount": 41
-    },
-    {
-      "expenseType": "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR",
-      "amountNet": 64396.48,
-      "amountGross": 64396.48,
-      "amountAdjustments": 0.0,
-      "recordsCount": 827
+      "recordsCount": 59
     },
     {
       "expenseType": "PASSAGEM AÉREA - RPA",
@@ -92,39 +29,109 @@
       "recordsCount": 37
     },
     {
-      "expenseType": "PASSAGENS TERRESTRES, MARÍTIMAS OU FLUVIAIS",
-      "amountNet": 17632.03,
-      "amountGross": 17632.03,
-      "amountAdjustments": 0.0,
-      "recordsCount": 76
-    },
-    {
-      "expenseType": "SERVIÇOS POSTAIS",
-      "amountNet": 16452.42,
-      "amountGross": 16452.42,
-      "amountAdjustments": 0.0,
-      "recordsCount": 38
-    },
-    {
-      "expenseType": "ASSINATURA DE PUBLICAÇÕES",
-      "amountNet": 14579.49,
-      "amountGross": 14579.49,
-      "amountAdjustments": 0.0,
-      "recordsCount": 31
-    },
-    {
       "expenseType": "LOCAÇÃO OU FRETAMENTO DE EMBARCAÇÕES",
-      "amountNet": 9900.0,
-      "amountGross": 9900.0,
-      "amountAdjustments": 0.0,
+      "amountNet": -9900.0,
+      "amountGross": 0.0,
+      "amountAdjustments": -9900.0,
       "recordsCount": 2
     },
     {
-      "expenseType": "COMPLEMENTAÇÃO DO AUXÍLIO-MORADIA",
-      "amountNet": -138936.23,
+      "expenseType": "ASSINATURA DE PUBLICAÇÕES",
+      "amountNet": -14579.49,
       "amountGross": 0.0,
-      "amountAdjustments": -138936.23,
-      "recordsCount": 59
+      "amountAdjustments": -14579.49,
+      "recordsCount": 31
+    },
+    {
+      "expenseType": "SERVIÇOS POSTAIS",
+      "amountNet": -16452.42,
+      "amountGross": 0.0,
+      "amountAdjustments": -16452.42,
+      "recordsCount": 38
+    },
+    {
+      "expenseType": "PASSAGENS TERRESTRES, MARÍTIMAS OU FLUVIAIS",
+      "amountNet": -17632.03,
+      "amountGross": 0.0,
+      "amountAdjustments": -17632.03,
+      "recordsCount": 76
+    },
+    {
+      "expenseType": "FORNECIMENTO DE ALIMENTAÇÃO DO PARLAMENTAR",
+      "amountNet": -64396.48,
+      "amountGross": 0.0,
+      "amountAdjustments": -64396.48,
+      "recordsCount": 827
+    },
+    {
+      "expenseType": "SERVIÇO DE SEGURANÇA PRESTADO POR EMPRESA ESPECIALIZADA.",
+      "amountNet": -108924.5,
+      "amountGross": 0.0,
+      "amountAdjustments": -108924.5,
+      "recordsCount": 41
+    },
+    {
+      "expenseType": "SERVIÇO DE TÁXI, PEDÁGIO E ESTACIONAMENTO",
+      "amountNet": -114408.83,
+      "amountGross": 0.0,
+      "amountAdjustments": -114408.83,
+      "recordsCount": 1933
+    },
+    {
+      "expenseType": "PASSAGEM AÉREA - REEMBOLSO",
+      "amountNet": -119779.49,
+      "amountGross": 0.0,
+      "amountAdjustments": -119779.49,
+      "recordsCount": 35
+    },
+    {
+      "expenseType": "TELEFONIA",
+      "amountNet": -256996.69,
+      "amountGross": 0.0,
+      "amountAdjustments": -256996.69,
+      "recordsCount": 832
+    },
+    {
+      "expenseType": "LOCAÇÃO OU FRETAMENTO DE AERONAVES",
+      "amountNet": -371650.0,
+      "amountGross": 0.0,
+      "amountAdjustments": -371650.0,
+      "recordsCount": 11
+    },
+    {
+      "expenseType": "HOSPEDAGEM ,EXCETO DO PARLAMENTAR NO DISTRITO FEDERAL.",
+      "amountNet": -443159.83,
+      "amountGross": 0.0,
+      "amountAdjustments": -443159.83,
+      "recordsCount": 980
+    },
+    {
+      "expenseType": "COMBUSTÍVEIS E LUBRIFICANTES.",
+      "amountNet": -2219283.35,
+      "amountGross": 0.0,
+      "amountAdjustments": -2219283.35,
+      "recordsCount": 6830
+    },
+    {
+      "expenseType": "MANUTENÇÃO DE ESCRITÓRIO DE APOIO À ATIVIDADE PARLAMENTAR",
+      "amountNet": -2903813.52,
+      "amountGross": 0.0,
+      "amountAdjustments": -2903813.52,
+      "recordsCount": 1696
+    },
+    {
+      "expenseType": "LOCAÇÃO OU FRETAMENTO DE VEÍCULOS AUTOMOTORES",
+      "amountNet": -3558787.64,
+      "amountGross": 0.0,
+      "amountAdjustments": -3558787.64,
+      "recordsCount": 549
+    },
+    {
+      "expenseType": "DIVULGAÇÃO DA ATIVIDADE PARLAMENTAR.",
+      "amountNet": -9451138.8,
+      "amountGross": 0.0,
+      "amountAdjustments": -9451138.8,
+      "recordsCount": 1703
     }
   ]
 }

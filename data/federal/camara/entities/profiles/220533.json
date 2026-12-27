@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220533,
-    "generatedAt": "2026-12-27T10:26:24.809455Z",
+    "generatedAt": "2026-12-27T10:45:14.058645Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "prof-reginaldo-veras"
   },
   "mandateTotals": {
-    "amountNet": 1391425.82,
-    "amountGross": 1410294.79,
-    "amountAdjustments": -18868.97,
-    "recordsCount": 988,
+    "amountNet": 572733.24,
+    "amountGross": 1001181.58,
+    "amountAdjustments": -428448.34,
+    "recordsCount": 990,
     "byCategoryNet": {
-      "ALIMENTACAO": 25259.05,
-      "COMBUSTIVEL": 95906.92,
+      "ALIMENTACAO": 18102.49,
+      "COMBUSTIVEL": 40546.8,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 9086.44,
-      "DESLOCAMENTO": 309616.1,
-      "DIVULGACAO": 509420.56,
-      "ESCRITORIO": 442136.75,
+      "CORREIOS_TELEFONIA": -273.9,
+      "DESLOCAMENTO": 142016.1,
+      "DIVULGACAO": 198660.56,
+      "ESCRITORIO": 173681.19,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 25259.05,
-      "COMBUSTIVEL": 96171.48,
+      "ALIMENTACAO": 21680.77,
+      "COMBUSTIVEL": 68491.42,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 9086.44,
-      "DESLOCAMENTO": 309616.1,
-      "DIVULGACAO": 509420.56,
-      "ESCRITORIO": 460741.16,
+      "CORREIOS_TELEFONIA": 4639.39,
+      "DESLOCAMENTO": 225816.1,
+      "DIVULGACAO": 354040.56,
+      "ESCRITORIO": 326513.34,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -264.56,
+      "ALIMENTACAO": -3578.28,
+      "COMBUSTIVEL": -27944.62,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": -18604.41,
+      "CORREIOS_TELEFONIA": -4913.29,
+      "DESLOCAMENTO": -83800.0,
+      "DIVULGACAO": -155380.0,
+      "ESCRITORIO": -152832.15,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 147137.82,
     "2024": 434408.1,
     "2025": 419635.66,
-    "2026": 390244.24
+    "2026": -428448.34
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 48073.38,
     "2025-11": 43741.58,
     "2025-12": 60509.84,
-    "2026-01": 32787.28,
-    "2026-02": 61524.57,
-    "2026-03": 64118.1,
-    "2026-04": 41149.29,
-    "2026-05": 17290.59,
-    "2026-06": 33450.82,
-    "2026-07": 18891.7,
-    "2026-08": 33902.76,
-    "2026-09": 18439.83,
-    "2026-10": 53575.65,
-    "2026-11": 33982.62,
+    "2026-01": -32787.28,
+    "2026-02": -61524.57,
+    "2026-03": -64118.1,
+    "2026-04": -41149.29,
+    "2026-05": -17290.59,
+    "2026-06": -33450.78,
+    "2026-07": -18891.7,
+    "2026-08": -33902.73,
+    "2026-09": -18439.83,
+    "2026-10": -54041.92,
+    "2026-11": -33982.58,
     "2026-12": -18868.97
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 509420.56,
-    "percent": 36.61
+    "amountNet": 198660.56,
+    "percent": 34.69
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220703,
-    "generatedAt": "2026-12-27T10:26:24.886232Z",
+    "generatedAt": "2026-12-27T10:45:14.116033Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,39 +15,39 @@
     "slug": "neto-carletto"
   },
   "mandateTotals": {
-    "amountNet": 1938234.87,
-    "amountGross": 1945814.77,
-    "amountAdjustments": -7579.9,
-    "recordsCount": 747,
+    "amountNet": 1213627.13,
+    "amountGross": 1619425.57,
+    "amountAdjustments": -405798.44,
+    "recordsCount": 790,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 243322.43,
+      "COMBUSTIVEL": 121247.75,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 11525.71,
-      "DESLOCAMENTO": 543755.19,
-      "DIVULGACAO": 1139631.54,
+      "CORREIOS_TELEFONIA": -621.79,
+      "DESLOCAMENTO": 432036.23,
+      "DIVULGACAO": 660964.94,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 244172.43,
+      "COMBUSTIVEL": 183135.09,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 11525.71,
-      "DESLOCAMENTO": 550485.09,
-      "DIVULGACAO": 1139631.54,
+      "CORREIOS_TELEFONIA": 5846.59,
+      "DESLOCAMENTO": 521145.65,
+      "DIVULGACAO": 909298.24,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -850.0,
+      "COMBUSTIVEL": -61887.34,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -6729.9,
-      "DIVULGACAO": 0.0,
+      "CORREIOS_TELEFONIA": -6468.38,
+      "DESLOCAMENTO": -89109.42,
+      "DIVULGACAO": -248333.3,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 502107.4,
     "2024": 538269.36,
     "2025": 526831.55,
-    "2026": 371026.56
+    "2026": -353581.18
   },
   "monthTotals": {
     "2023-01": 529.3,
@@ -96,22 +96,22 @@
     "2025-10": 52752.39,
     "2025-11": 39634.19,
     "2025-12": 27302.85,
-    "2026-01": 27612.42,
-    "2026-02": 49571.93,
-    "2026-03": 40448.83,
-    "2026-04": 56437.09,
-    "2026-05": 63448.14,
-    "2026-06": 18781.44,
-    "2026-07": 12110.41,
-    "2026-08": 16418.75,
-    "2026-09": 12049.5,
-    "2026-10": 59602.81,
-    "2026-11": 15395.24,
+    "2026-01": -25679.13,
+    "2026-02": -38735.2,
+    "2026-03": -31855.93,
+    "2026-04": -51071.22,
+    "2026-05": -53181.3,
+    "2026-06": -15492.64,
+    "2026-07": -9347.18,
+    "2026-08": -15743.39,
+    "2026-09": -12049.5,
+    "2026-10": -60375.73,
+    "2026-11": -39199.96,
     "2026-12": -850.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 1139631.54,
-    "percent": 58.8
+    "amountNet": 660964.94,
+    "percent": 54.46
   }
 }

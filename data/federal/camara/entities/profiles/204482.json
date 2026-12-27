@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204482,
-    "generatedAt": "2026-12-27T10:26:24.775232Z",
+    "generatedAt": "2026-12-27T10:45:14.033847Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,39 +15,39 @@
     "slug": "euclydes-pettersen"
   },
   "mandateTotals": {
-    "amountNet": 1091664.54,
-    "amountGross": 1217120.87,
-    "amountAdjustments": -125456.33,
-    "recordsCount": 403,
+    "amountNet": 894994.62,
+    "amountGross": 1145983.46,
+    "amountAdjustments": -250988.84,
+    "recordsCount": 443,
     "byCategoryNet": {
-      "ALIMENTACAO": 62500.0,
-      "COMBUSTIVEL": 210504.77,
+      "ALIMENTACAO": -62500.0,
+      "COMBUSTIVEL": 127988.57,
       "CONSULTORIA_SERVICOS": 12000.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 234213.94,
-      "DIVULGACAO": 568944.07,
+      "DESLOCAMENTO": 284360.22,
+      "DIVULGACAO": 529644.07,
       "ESCRITORIO": 2123.3,
       "HOSPEDAGEM": 1378.46,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 62500.0,
-      "COMBUSTIVEL": 210504.77,
+      "ALIMENTACAO": 0.0,
+      "COMBUSTIVEL": 169246.67,
       "CONSULTORIA_SERVICOS": 12000.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 277920.27,
-      "DIVULGACAO": 650694.07,
+      "DESLOCAMENTO": 330190.96,
+      "DIVULGACAO": 631044.07,
       "ESCRITORIO": 2123.3,
       "HOSPEDAGEM": 1378.46,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": -62500.0,
+      "COMBUSTIVEL": -41258.1,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -43706.33,
-      "DIVULGACAO": -81750.0,
+      "DESLOCAMENTO": -45830.74,
+      "DIVULGACAO": -101400.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 440093.6,
     "2024": 302311.04,
     "2025": 307601.8,
-    "2026": 41658.1
+    "2026": -155011.82
   },
   "monthTotals": {
     "2023-01": 13500.0,
@@ -96,22 +96,22 @@
     "2025-10": 14658.74,
     "2025-11": 18921.6,
     "2025-12": 154524.36,
-    "2026-01": 14392.0,
-    "2026-02": 17260.7,
-    "2026-03": 9008.4,
+    "2026-01": -12900.63,
+    "2026-02": -9259.2,
+    "2026-03": -117.24,
     "2026-04": 0.0,
     "2026-05": 0.0,
     "2026-06": 0.0,
-    "2026-07": 0.0,
-    "2026-08": 7855.0,
-    "2026-09": 0.0,
-    "2026-10": 10892.0,
-    "2026-11": 64000.0,
+    "2026-07": 4655.75,
+    "2026-08": 1016.71,
+    "2026-09": 3510.65,
+    "2026-10": -1197.64,
+    "2026-11": -58970.22,
     "2026-12": -81750.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 568944.07,
-    "percent": 52.12
+    "amountNet": 529644.07,
+    "percent": 59.18
   }
 }

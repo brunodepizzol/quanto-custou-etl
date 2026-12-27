@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 178945,
-    "generatedAt": "2026-12-27T10:26:24.735102Z",
+    "generatedAt": "2026-12-27T10:45:14.000779Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,64 +15,64 @@
     "slug": "rosangela-gomes"
   },
   "mandateTotals": {
-    "amountNet": 201118.81,
-    "amountGross": 202848.95,
-    "amountAdjustments": -1730.14,
-    "recordsCount": 170,
+    "amountNet": -250294.37,
+    "amountGross": 117912.29,
+    "amountAdjustments": -368206.66,
+    "recordsCount": 275,
     "byCategoryNet": {
-      "ALIMENTACAO": 4474.27,
-      "COMBUSTIVEL": 18457.77,
+      "ALIMENTACAO": -6008.37,
+      "COMBUSTIVEL": -20383.95,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 2424.12,
-      "DESLOCAMENTO": 92700.0,
-      "DIVULGACAO": 51000.0,
-      "ESCRITORIO": 27698.33,
-      "HOSPEDAGEM": 4364.32,
+      "CORREIOS_TELEFONIA": -2657.24,
+      "DESLOCAMENTO": -61725.6,
+      "DIVULGACAO": -123000.0,
+      "ESCRITORIO": -32154.89,
+      "HOSPEDAGEM": -4364.32,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 5241.32,
-      "COMBUSTIVEL": 19420.86,
-      "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 2424.12,
-      "DESLOCAMENTO": 92700.0,
-      "DIVULGACAO": 51000.0,
-      "ESCRITORIO": 27698.33,
-      "HOSPEDAGEM": 4364.32,
-      "OUTROS": 0.0
-    },
-    "byCategoryAdjustments": {
-      "ALIMENTACAO": -767.05,
-      "COMBUSTIVEL": -963.09,
+      "ALIMENTACAO": 0.0,
+      "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
+      "DESLOCAMENTO": 117912.29,
       "DIVULGACAO": 0.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
+    },
+    "byCategoryAdjustments": {
+      "ALIMENTACAO": -6008.37,
+      "COMBUSTIVEL": -20383.95,
+      "CONSULTORIA_SERVICOS": 0.0,
+      "CORREIOS_TELEFONIA": -2657.24,
+      "DESLOCAMENTO": -179637.89,
+      "DIVULGACAO": -123000.0,
+      "ESCRITORIO": -32154.89,
+      "HOSPEDAGEM": -4364.32,
+      "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 201118.81
+    "2026": -250294.37
   },
   "monthTotals": {
     "2026-01": 0.0,
     "2026-02": 0.0,
-    "2026-03": 0.0,
-    "2026-04": 22050.45,
-    "2026-05": 35384.39,
-    "2026-06": 23685.2,
-    "2026-07": 20569.48,
-    "2026-08": 28896.97,
-    "2026-09": 26749.03,
-    "2026-10": 42626.52,
-    "2026-11": 2886.91,
+    "2026-03": 3154.55,
+    "2026-04": -18501.51,
+    "2026-05": -28963.02,
+    "2026-06": -10719.76,
+    "2026-07": -11853.35,
+    "2026-08": -26276.23,
+    "2026-09": -26749.03,
+    "2026-10": -69206.22,
+    "2026-11": -59449.66,
     "2026-12": -1730.14
   },
   "topCategory": {
-    "category": "DESLOCAMENTO",
-    "amountNet": 92700.0,
-    "percent": 46.09
+    "category": "CONSULTORIA_SERVICOS",
+    "amountNet": 0.0,
+    "percent": -0.0
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 178905,
-    "generatedAt": "2026-12-27T10:26:24.731344Z",
+    "generatedAt": "2026-12-27T10:45:13.997137Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,64 +15,64 @@
     "slug": "fabio-garcia"
   },
   "mandateTotals": {
-    "amountNet": 192526.29,
-    "amountGross": 193240.26,
-    "amountAdjustments": -713.97,
-    "recordsCount": 279,
+    "amountNet": -160514.68,
+    "amountGross": 50281.07,
+    "amountAdjustments": -210795.75,
+    "recordsCount": 328,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 61608.19,
+      "COMBUSTIVEL": -63957.03,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 106000.0,
+      "DESLOCAMENTO": -71639.55,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 842.2,
-      "HOSPEDAGEM": 24075.9,
+      "ESCRITORIO": -842.2,
+      "HOSPEDAGEM": -24075.9,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 62322.16,
+      "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 106000.0,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 842.2,
-      "HOSPEDAGEM": 24075.9,
-      "OUTROS": 0.0
-    },
-    "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -713.97,
-      "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
+      "DESLOCAMENTO": 50281.07,
       "DIVULGACAO": 0.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
+    },
+    "byCategoryAdjustments": {
+      "ALIMENTACAO": 0.0,
+      "COMBUSTIVEL": -63957.03,
+      "CONSULTORIA_SERVICOS": 0.0,
+      "CORREIOS_TELEFONIA": 0.0,
+      "DESLOCAMENTO": -121920.62,
+      "DIVULGACAO": 0.0,
+      "ESCRITORIO": -842.2,
+      "HOSPEDAGEM": -24075.9,
+      "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 192526.29
+    "2026": -160514.68
   },
   "monthTotals": {
     "2026-01": 0.0,
     "2026-02": 0.0,
     "2026-03": 0.0,
-    "2026-04": 7229.24,
-    "2026-05": 30155.84,
-    "2026-06": 30805.0,
-    "2026-07": 35857.56,
-    "2026-08": 29816.29,
-    "2026-09": 36017.85,
-    "2026-10": 12794.2,
-    "2026-11": 10564.28,
+    "2026-04": 4406.32,
+    "2026-05": -24897.28,
+    "2026-06": -28507.98,
+    "2026-07": -31218.18,
+    "2026-08": -24668.87,
+    "2026-09": -32927.42,
+    "2026-10": -11719.33,
+    "2026-11": -10267.97,
     "2026-12": -713.97
   },
   "topCategory": {
-    "category": "DESLOCAMENTO",
-    "amountNet": 106000.0,
-    "percent": 55.06
+    "category": "ALIMENTACAO",
+    "amountNet": 0.0,
+    "percent": -0.0
   }
 }

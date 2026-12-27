@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204351,
-    "generatedAt": "2026-12-27T10:26:24.745242Z",
+    "generatedAt": "2026-12-27T10:45:14.010664Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,49 +15,49 @@
     "slug": "dr-luiz-ovando"
   },
   "mandateTotals": {
-    "amountNet": 1858904.35,
-    "amountGross": 1897334.74,
-    "amountAdjustments": -38430.39,
-    "recordsCount": 2305,
+    "amountNet": 1317855.45,
+    "amountGross": 1660029.42,
+    "amountAdjustments": -342173.97,
+    "recordsCount": 2351,
     "byCategoryNet": {
-      "ALIMENTACAO": 3072.48,
-      "COMBUSTIVEL": 215097.12,
+      "ALIMENTACAO": 1178.88,
+      "COMBUSTIVEL": 133081.48,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 11727.49,
-      "DESLOCAMENTO": 594083.47,
-      "DIVULGACAO": 690102.55,
-      "ESCRITORIO": 343710.04,
-      "HOSPEDAGEM": 27781.2,
-      "OUTROS": -26670.0
+      "CORREIOS_TELEFONIA": 755.81,
+      "DESLOCAMENTO": 512384.42,
+      "DIVULGACAO": 451791.57,
+      "ESCRITORIO": 174080.09,
+      "HOSPEDAGEM": 15166.2,
+      "OUTROS": 29417.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 3072.48,
-      "COMBUSTIVEL": 216562.65,
+      "ALIMENTACAO": 2125.68,
+      "COMBUSTIVEL": 175554.83,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 11727.49,
-      "DESLOCAMENTO": 603995.95,
-      "DIVULGACAO": 690102.55,
-      "ESCRITORIO": 344092.42,
-      "HOSPEDAGEM": 27781.2,
-      "OUTROS": 0.0
+      "CORREIOS_TELEFONIA": 6533.05,
+      "DESLOCAMENTO": 593566.34,
+      "DIVULGACAO": 570947.06,
+      "ESCRITORIO": 260411.76,
+      "HOSPEDAGEM": 21473.7,
+      "OUTROS": 29417.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -1465.53,
+      "ALIMENTACAO": -946.8,
+      "COMBUSTIVEL": -42473.35,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -9912.48,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": -382.38,
-      "HOSPEDAGEM": 0.0,
-      "OUTROS": -26670.0
+      "CORREIOS_TELEFONIA": -5777.24,
+      "DESLOCAMENTO": -81181.92,
+      "DIVULGACAO": -119155.49,
+      "ESCRITORIO": -86331.67,
+      "HOSPEDAGEM": -6307.5,
+      "OUTROS": 0.0
     }
   },
   "yearTotals": {
     "2023": 528035.59,
     "2024": 523597.42,
     "2025": 529496.54,
-    "2026": 277774.8
+    "2026": -263274.1
   },
   "monthTotals": {
     "2023-01": 11849.06,
@@ -96,22 +96,22 @@
     "2025-10": 49160.76,
     "2025-11": 68405.96,
     "2025-12": 32047.58,
-    "2026-01": 29950.33,
-    "2026-02": 28890.8,
-    "2026-03": 26014.58,
-    "2026-04": 36553.71,
-    "2026-05": 35154.67,
-    "2026-06": 17683.79,
-    "2026-07": 8995.8,
-    "2026-08": 20539.54,
-    "2026-09": 7792.72,
-    "2026-10": 40440.59,
-    "2026-11": 27606.18,
+    "2026-01": -27563.67,
+    "2026-02": -23738.48,
+    "2026-03": -19507.46,
+    "2026-04": -28966.36,
+    "2026-05": -28354.11,
+    "2026-06": -14816.85,
+    "2026-07": -8995.8,
+    "2026-08": -21339.54,
+    "2026-09": -15581.35,
+    "2026-10": -47523.39,
+    "2026-11": -25039.18,
     "2026-12": -1847.91
   },
   "topCategory": {
-    "category": "DIVULGACAO",
-    "amountNet": 690102.55,
-    "percent": 37.12
+    "category": "DESLOCAMENTO",
+    "amountNet": 512384.42,
+    "percent": 38.88
   }
 }

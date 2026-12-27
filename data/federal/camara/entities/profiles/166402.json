@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 166402,
-    "generatedAt": "2026-12-27T10:26:24.722084Z",
+    "generatedAt": "2026-12-27T10:45:13.987656Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,41 +15,41 @@
     "slug": "magda-mofatto"
   },
   "mandateTotals": {
-    "amountNet": 1783707.71,
-    "amountGross": 1783707.71,
-    "amountAdjustments": 0.0,
-    "recordsCount": 803,
+    "amountNet": 942862.31,
+    "amountGross": 1369535.2,
+    "amountAdjustments": -426672.89,
+    "recordsCount": 804,
     "byCategoryNet": {
       "ALIMENTACAO": 213.78,
-      "COMBUSTIVEL": 346686.51,
+      "COMBUSTIVEL": 186203.49,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 49648.95,
-      "DESLOCAMENTO": 145883.33,
-      "DIVULGACAO": 352593.6,
-      "ESCRITORIO": 877946.12,
-      "HOSPEDAGEM": 10735.42,
+      "CORREIOS_TELEFONIA": 26155.65,
+      "DESLOCAMENTO": 72016.67,
+      "DIVULGACAO": 262593.6,
+      "ESCRITORIO": 386903.7,
+      "HOSPEDAGEM": 8775.42,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 213.78,
-      "COMBUSTIVEL": 346686.51,
+      "COMBUSTIVEL": 266445.0,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 49648.95,
-      "DESLOCAMENTO": 145883.33,
-      "DIVULGACAO": 352593.6,
-      "ESCRITORIO": 877946.12,
-      "HOSPEDAGEM": 10735.42,
+      "CORREIOS_TELEFONIA": 37902.3,
+      "DESLOCAMENTO": 115200.0,
+      "DIVULGACAO": 307593.6,
+      "ESCRITORIO": 632425.1,
+      "HOSPEDAGEM": 9755.42,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -80241.51,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
-      "HOSPEDAGEM": 0.0,
+      "CORREIOS_TELEFONIA": -11746.65,
+      "DESLOCAMENTO": -43183.33,
+      "DIVULGACAO": -45000.0,
+      "ESCRITORIO": -245521.4,
+      "HOSPEDAGEM": -980.0,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 379045.88,
     "2024": 494889.71,
     "2025": 495599.61,
-    "2026": 414172.51
+    "2026": -426672.89
   },
   "monthTotals": {
     "2023-01": 9504.4,
@@ -96,22 +96,22 @@
     "2025-10": 30434.79,
     "2025-11": 11780.98,
     "2025-12": 21642.5,
-    "2026-01": 52896.96,
-    "2026-02": 47719.05,
-    "2026-03": 46290.97,
-    "2026-04": 50018.75,
-    "2026-05": 57669.34,
-    "2026-06": 46750.42,
-    "2026-07": 35531.42,
-    "2026-08": 36727.15,
-    "2026-09": 39949.5,
-    "2026-10": 536.15,
-    "2026-11": 82.8,
+    "2026-01": -52897.0,
+    "2026-02": -47719.09,
+    "2026-03": -46291.02,
+    "2026-04": -50018.8,
+    "2026-05": -57669.38,
+    "2026-06": -46750.46,
+    "2026-07": -35531.46,
+    "2026-08": -36727.19,
+    "2026-09": -39949.54,
+    "2026-10": -536.15,
+    "2026-11": -12582.8,
     "2026-12": 0.0
   },
   "topCategory": {
     "category": "ESCRITORIO",
-    "amountNet": 877946.12,
-    "percent": 49.22
+    "amountNet": 386903.7,
+    "percent": 41.04
   }
 }

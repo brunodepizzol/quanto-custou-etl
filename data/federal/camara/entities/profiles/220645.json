@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220645,
-    "generatedAt": "2026-12-27T10:26:24.857694Z",
+    "generatedAt": "2026-12-27T10:45:14.095225Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,49 +15,49 @@
     "slug": "erika-hilton"
   },
   "mandateTotals": {
-    "amountNet": 1419352.04,
-    "amountGross": 1527310.65,
-    "amountAdjustments": -107958.61,
-    "recordsCount": 2022,
+    "amountNet": 1475360.94,
+    "amountGross": 1694163.27,
+    "amountAdjustments": -218802.33,
+    "recordsCount": 2220,
     "byCategoryNet": {
       "ALIMENTACAO": 2506.38,
-      "COMBUSTIVEL": 47604.23,
+      "COMBUSTIVEL": 16580.17,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 782538.62,
-      "DIVULGACAO": 271476.05,
-      "ESCRITORIO": 328427.13,
-      "HOSPEDAGEM": 21528.74,
-      "OUTROS": -34729.11
+      "DESLOCAMENTO": 1005499.45,
+      "DIVULGACAO": 226324.05,
+      "ESCRITORIO": 172143.31,
+      "HOSPEDAGEM": 14008.74,
+      "OUTROS": 38298.84
     },
     "byCategoryGross": {
       "ALIMENTACAO": 2506.38,
-      "COMBUSTIVEL": 48114.23,
+      "COMBUSTIVEL": 32677.2,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 855258.12,
-      "DIVULGACAO": 271476.05,
-      "ESCRITORIO": 328427.13,
-      "HOSPEDAGEM": 21528.74,
-      "OUTROS": 0.0
+      "DESLOCAMENTO": 1103726.84,
+      "DIVULGACAO": 248900.05,
+      "ESCRITORIO": 250285.22,
+      "HOSPEDAGEM": 17768.74,
+      "OUTROS": 38298.84
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -510.0,
+      "COMBUSTIVEL": -16097.03,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -72719.5,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
-      "HOSPEDAGEM": 0.0,
-      "OUTROS": -34729.11
+      "DESLOCAMENTO": -98227.39,
+      "DIVULGACAO": -22576.0,
+      "ESCRITORIO": -78141.91,
+      "HOSPEDAGEM": -3760.0,
+      "OUTROS": 0.0
     }
   },
   "yearTotals": {
     "2023": 414937.09,
     "2024": 459657.55,
     "2025": 447467.2,
-    "2026": 97290.2
+    "2026": 153299.1
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 44400.02,
     "2025-11": 15066.11,
     "2025-12": 23592.42,
-    "2026-01": 18401.91,
-    "2026-02": 11425.32,
-    "2026-03": 8503.53,
-    "2026-04": 16973.16,
-    "2026-05": 9565.11,
-    "2026-06": 6693.44,
-    "2026-07": 7134.93,
-    "2026-08": -2224.19,
-    "2026-09": -2959.77,
-    "2026-10": 13103.85,
-    "2026-11": 11182.91,
+    "2026-01": -6850.42,
+    "2026-02": 7727.89,
+    "2026-03": 21092.02,
+    "2026-04": 27966.94,
+    "2026-05": 26555.25,
+    "2026-06": 34179.45,
+    "2026-07": 17877.99,
+    "2026-08": 20415.04,
+    "2026-09": 2959.77,
+    "2026-10": -1023.85,
+    "2026-11": 2909.02,
     "2026-12": -510.0
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
-    "amountNet": 782538.62,
-    "percent": 55.13
+    "amountNet": 1005499.45,
+    "percent": 68.15
   }
 }

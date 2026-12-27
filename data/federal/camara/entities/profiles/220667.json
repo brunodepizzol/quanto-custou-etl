@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220667,
-    "generatedAt": "2026-12-27T10:26:24.868176Z",
+    "generatedAt": "2026-12-27T10:45:14.103226Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,49 +15,49 @@
     "slug": "pedro-campos"
   },
   "mandateTotals": {
-    "amountNet": 1823870.4,
-    "amountGross": 1947520.4,
-    "amountAdjustments": -123650.0,
-    "recordsCount": 2176,
+    "amountNet": 1267643.78,
+    "amountGross": 1732466.68,
+    "amountAdjustments": -464822.9,
+    "recordsCount": 2269,
     "byCategoryNet": {
       "ALIMENTACAO": 1651.03,
-      "COMBUSTIVEL": 157358.38,
+      "COMBUSTIVEL": 85526.95,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2079.95,
-      "DESLOCAMENTO": 897300.57,
-      "DIVULGACAO": 369887.2,
-      "ESCRITORIO": 344264.22,
-      "HOSPEDAGEM": 67799.05,
-      "OUTROS": -16470.0
+      "DESLOCAMENTO": 731356.64,
+      "DIVULGACAO": 216879.2,
+      "ESCRITORIO": 189937.64,
+      "HOSPEDAGEM": 21995.37,
+      "OUTROS": 18217.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 1651.03,
-      "COMBUSTIVEL": 160457.3,
+      "COMBUSTIVEL": 124701.82,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2079.95,
-      "DESLOCAMENTO": 998543.89,
-      "DIVULGACAO": 369887.2,
-      "ESCRITORIO": 344264.22,
-      "HOSPEDAGEM": 70636.81,
-      "OUTROS": 0.0
+      "DESLOCAMENTO": 977597.78,
+      "DIVULGACAO": 293383.2,
+      "ESCRITORIO": 267100.93,
+      "HOSPEDAGEM": 47734.97,
+      "OUTROS": 18217.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -3098.92,
+      "COMBUSTIVEL": -39174.87,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -101243.32,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
-      "HOSPEDAGEM": -2837.76,
-      "OUTROS": -16470.0
+      "DESLOCAMENTO": -246241.14,
+      "DIVULGACAO": -76504.0,
+      "ESCRITORIO": -77163.29,
+      "HOSPEDAGEM": -25739.6,
+      "OUTROS": 0.0
     }
   },
   "yearTotals": {
     "2023": 416436.63,
     "2024": 550990.81,
     "2025": 577534.03,
-    "2026": 278908.93
+    "2026": -277317.69
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 53810.77,
     "2025-11": 39963.91,
     "2025-12": 29316.11,
-    "2026-01": 32037.33,
-    "2026-02": 37142.61,
-    "2026-03": 37574.08,
-    "2026-04": 36774.36,
-    "2026-05": 66881.99,
-    "2026-06": 28464.58,
-    "2026-07": 26082.18,
-    "2026-08": 7875.66,
-    "2026-09": 1793.87,
-    "2026-10": 9091.67,
-    "2026-11": 1127.28,
+    "2026-01": -24023.72,
+    "2026-02": -30483.11,
+    "2026-03": -28521.62,
+    "2026-04": -33289.12,
+    "2026-05": -72310.19,
+    "2026-06": -26950.01,
+    "2026-07": -27524.05,
+    "2026-08": -7875.66,
+    "2026-09": 388.89,
+    "2026-10": -9091.67,
+    "2026-11": -11700.75,
     "2026-12": -5936.68
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
-    "amountNet": 897300.57,
-    "percent": 49.2
+    "amountNet": 731356.64,
+    "percent": 57.69
   }
 }

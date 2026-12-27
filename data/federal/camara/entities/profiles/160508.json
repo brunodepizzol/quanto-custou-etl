@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160508,
-    "generatedAt": "2026-12-27T10:26:24.705022Z",
+    "generatedAt": "2026-12-27T10:45:13.970074Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,64 +15,64 @@
     "slug": "afonso-florence"
   },
   "mandateTotals": {
-    "amountNet": 274646.34,
-    "amountGross": 309303.8,
-    "amountAdjustments": -34657.46,
-    "recordsCount": 317,
+    "amountNet": -379172.86,
+    "amountGross": 69263.79,
+    "amountAdjustments": -448436.65,
+    "recordsCount": 391,
     "byCategoryNet": {
-      "ALIMENTACAO": 3364.86,
-      "COMBUSTIVEL": 38727.67,
+      "ALIMENTACAO": -3481.96,
+      "COMBUSTIVEL": -38727.67,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 1805.04,
-      "DESLOCAMENTO": 106577.88,
-      "DIVULGACAO": 65000.0,
-      "ESCRITORIO": 47188.43,
-      "HOSPEDAGEM": 15165.87,
-      "OUTROS": -3183.41
+      "CORREIOS_TELEFONIA": -2145.04,
+      "DESLOCAMENTO": -73298.7,
+      "DIVULGACAO": -190000.0,
+      "ESCRITORIO": -60261.04,
+      "HOSPEDAGEM": -15165.87,
+      "OUTROS": 3907.42
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 3364.86,
-      "COMBUSTIVEL": 38727.67,
-      "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 1805.04,
-      "DESLOCAMENTO": 106577.88,
-      "DIVULGACAO": 90000.0,
-      "ESCRITORIO": 53662.48,
-      "HOSPEDAGEM": 15165.87,
-      "OUTROS": 0.0
-    },
-    "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
       "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": -25000.0,
-      "ESCRITORIO": -6474.05,
+      "DESLOCAMENTO": 65356.37,
+      "DIVULGACAO": 0.0,
+      "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
-      "OUTROS": -3183.41
+      "OUTROS": 3907.42
+    },
+    "byCategoryAdjustments": {
+      "ALIMENTACAO": -3481.96,
+      "COMBUSTIVEL": -38727.67,
+      "CONSULTORIA_SERVICOS": 0.0,
+      "CORREIOS_TELEFONIA": -2145.04,
+      "DESLOCAMENTO": -138655.07,
+      "DIVULGACAO": -190000.0,
+      "ESCRITORIO": -60261.04,
+      "HOSPEDAGEM": -15165.87,
+      "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 274646.34
+    "2026": -379172.86
   },
   "monthTotals": {
     "2026-01": 0.0,
     "2026-02": 0.0,
     "2026-03": 0.0,
-    "2026-04": 24450.16,
-    "2026-05": 39405.59,
-    "2026-06": 71731.11,
-    "2026-07": 33285.9,
-    "2026-08": 29764.42,
-    "2026-09": 33774.34,
-    "2026-10": 46140.61,
-    "2026-11": 27568.26,
+    "2026-04": -12502.86,
+    "2026-05": -28874.11,
+    "2026-06": -59127.34,
+    "2026-07": -27908.0,
+    "2026-08": -29764.42,
+    "2026-09": -33774.34,
+    "2026-10": -44484.0,
+    "2026-11": -111263.74,
     "2026-12": -31474.05
   },
   "topCategory": {
-    "category": "DESLOCAMENTO",
-    "amountNet": 106577.88,
-    "percent": 38.81
+    "category": "OUTROS",
+    "amountNet": 3907.42,
+    "percent": -1.03
   }
 }

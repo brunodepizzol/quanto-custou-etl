@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160545,
-    "generatedAt": "2026-12-27T10:26:24.708307Z",
+    "generatedAt": "2026-12-27T10:45:13.973414Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "alexandre-leite"
   },
   "mandateTotals": {
-    "amountNet": 704743.67,
-    "amountGross": 709156.48,
-    "amountAdjustments": -4412.81,
-    "recordsCount": 731,
+    "amountNet": 542923.33,
+    "amountGross": 664588.51,
+    "amountAdjustments": -121665.18,
+    "recordsCount": 784,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 55910.46,
+      "COMBUSTIVEL": 43134.4,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 26020.01,
-      "DESLOCAMENTO": 226962.97,
+      "CORREIOS_TELEFONIA": 12248.07,
+      "DESLOCAMENTO": 172927.63,
       "DIVULGACAO": 340.0,
-      "ESCRITORIO": 395510.23,
+      "ESCRITORIO": 314273.23,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 55910.46,
+      "COMBUSTIVEL": 49522.43,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 26020.01,
-      "DESLOCAMENTO": 231375.78,
+      "CORREIOS_TELEFONIA": 19373.83,
+      "DESLOCAMENTO": 240460.52,
       "DIVULGACAO": 340.0,
-      "ESCRITORIO": 395510.23,
+      "ESCRITORIO": 354891.73,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -6388.03,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -4412.81,
+      "CORREIOS_TELEFONIA": -7125.76,
+      "DESLOCAMENTO": -67532.89,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "ESCRITORIO": -40618.5,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 333112.43,
     "2024": 240083.55,
     "2025": 38754.98,
-    "2026": 92792.71
+    "2026": -69027.63
   },
   "monthTotals": {
     "2023-01": 826.7,
@@ -98,20 +98,20 @@
     "2025-12": 0.0,
     "2026-01": 0.0,
     "2026-02": 0.0,
-    "2026-03": 2043.21,
-    "2026-04": 8977.42,
-    "2026-05": 7643.58,
-    "2026-06": 7078.97,
-    "2026-07": 6414.58,
-    "2026-08": 16757.42,
-    "2026-09": 17193.94,
-    "2026-10": 15948.69,
-    "2026-11": 10734.9,
+    "2026-03": 13728.27,
+    "2026-04": 4420.93,
+    "2026-05": -398.1,
+    "2026-06": -6780.82,
+    "2026-07": -6187.99,
+    "2026-08": -16757.42,
+    "2026-09": -17189.33,
+    "2026-10": -23628.27,
+    "2026-11": -16234.9,
     "2026-12": 0.0
   },
   "topCategory": {
     "category": "ESCRITORIO",
-    "amountNet": 395510.23,
-    "percent": 56.12
+    "amountNet": 314273.23,
+    "percent": 57.89
   }
 }

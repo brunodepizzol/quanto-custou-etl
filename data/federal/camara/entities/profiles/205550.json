@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 205550,
-    "generatedAt": "2026-12-27T10:26:24.800667Z",
+    "generatedAt": "2026-12-27T10:45:14.052603Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "jorge-braz"
   },
   "mandateTotals": {
-    "amountNet": 1781243.88,
-    "amountGross": 1864436.24,
-    "amountAdjustments": -83192.36,
-    "recordsCount": 1140,
+    "amountNet": 1083239.33,
+    "amountGross": 1543266.68,
+    "amountAdjustments": -460027.35,
+    "recordsCount": 1196,
     "byCategoryNet": {
-      "ALIMENTACAO": 15669.68,
-      "COMBUSTIVEL": 57089.63,
+      "ALIMENTACAO": 8893.66,
+      "COMBUSTIVEL": 31840.13,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 6090.9,
-      "DESLOCAMENTO": 604234.33,
-      "DIVULGACAO": 810551.06,
-      "ESCRITORIO": 284994.68,
+      "CORREIOS_TELEFONIA": 3200.72,
+      "DESLOCAMENTO": 438220.3,
+      "DIVULGACAO": 450551.06,
+      "ESCRITORIO": 147919.86,
       "HOSPEDAGEM": 2613.6,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 15669.68,
-      "COMBUSTIVEL": 57779.26,
+      "ALIMENTACAO": 12281.67,
+      "COMBUSTIVEL": 45154.51,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 6090.9,
-      "DESLOCAMENTO": 686737.06,
-      "DIVULGACAO": 810551.06,
-      "ESCRITORIO": 284994.68,
+      "CORREIOS_TELEFONIA": 4704.09,
+      "DESLOCAMENTO": 631433.67,
+      "DIVULGACAO": 630551.06,
+      "ESCRITORIO": 216528.08,
       "HOSPEDAGEM": 2613.6,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -689.63,
+      "ALIMENTACAO": -3388.01,
+      "COMBUSTIVEL": -13314.38,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -82502.73,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "CORREIOS_TELEFONIA": -1503.37,
+      "DESLOCAMENTO": -193213.37,
+      "DIVULGACAO": -180000.0,
+      "ESCRITORIO": -68608.22,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 461378.69,
     "2024": 443011.04,
     "2025": 510077.61,
-    "2026": 366776.54
+    "2026": -331228.01
   },
   "monthTotals": {
     "2023-01": 18000.0,
@@ -96,22 +96,22 @@
     "2025-10": 40438.83,
     "2025-11": 41037.52,
     "2025-12": 52801.58,
-    "2026-01": 25346.12,
-    "2026-02": 38132.26,
-    "2026-03": 39550.82,
-    "2026-04": 39896.13,
-    "2026-05": 39480.0,
-    "2026-06": 39361.11,
-    "2026-07": 39633.98,
-    "2026-08": 38526.13,
-    "2026-09": 26194.91,
-    "2026-10": 39091.63,
-    "2026-11": 2253.08,
+    "2026-01": -24311.53,
+    "2026-02": -34656.01,
+    "2026-03": -39550.82,
+    "2026-04": -22065.37,
+    "2026-05": -31290.53,
+    "2026-06": -35559.15,
+    "2026-07": -38733.85,
+    "2026-08": -36573.32,
+    "2026-09": -26194.91,
+    "2026-10": -39208.19,
+    "2026-11": -2394.7,
     "2026-12": -689.63
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 810551.06,
-    "percent": 45.5
+    "amountNet": 450551.06,
+    "percent": 41.59
   }
 }

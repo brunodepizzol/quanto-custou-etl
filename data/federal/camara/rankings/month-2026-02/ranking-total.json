@@ -3,68 +3,170 @@
     "scope": "federal/camara",
     "type": "ranking-total",
     "period": "month-2026-02",
-    "generatedAt": "2026-12-13T18:20:31.077358Z",
+    "generatedAt": "2026-12-27T10:40:53.260891Z",
     "schemaVersion": "1.0.0"
   },
   "top": [
+    {
+      "id": 73441,
+      "name": "Celso Russomanno",
+      "stateCode": "SP",
+      "party": "REPUBLICANOS",
+      "amountNet": 26974.47,
+      "amountGross": 57522.81,
+      "amountAdjustments": -30548.34,
+      "recordsCount": 87
+    },
+    {
+      "id": 178854,
+      "name": "Elmar Nascimento",
+      "stateCode": "BA",
+      "party": "UNIÃO",
+      "amountNet": 15926.71,
+      "amountGross": 35868.45,
+      "amountAdjustments": -19941.74,
+      "recordsCount": 25
+    },
+    {
+      "id": 220650,
+      "name": "Paulo Alexandre Barbosa",
+      "stateCode": "SP",
+      "party": "PSD",
+      "amountNet": 12868.38,
+      "amountGross": 18082.88,
+      "amountAdjustments": -5214.5,
+      "recordsCount": 20
+    },
+    {
+      "id": 160510,
+      "name": "Luis Tibé",
+      "stateCode": "MG",
+      "party": "AVANTE",
+      "amountNet": 10929.34,
+      "amountGross": 29999.92,
+      "amountAdjustments": -19070.58,
+      "recordsCount": 40
+    },
+    {
+      "id": 74858,
+      "name": "Lindbergh Farias",
+      "stateCode": "RJ",
+      "party": "PT",
+      "amountNet": 10462.06,
+      "amountGross": 25095.68,
+      "amountAdjustments": -14633.62,
+      "recordsCount": 32
+    },
+    {
+      "id": 74161,
+      "name": "Reginaldo Lopes",
+      "stateCode": "MG",
+      "party": "PT",
+      "amountNet": 10336.71,
+      "amountGross": 28907.98,
+      "amountAdjustments": -18571.27,
+      "recordsCount": 35
+    },
+    {
+      "id": 220689,
+      "name": "Detinha",
+      "stateCode": "MA",
+      "party": "PL",
+      "amountNet": 8796.08,
+      "amountGross": 11423.02,
+      "amountAdjustments": -2626.94,
+      "recordsCount": 19
+    },
+    {
+      "id": 220616,
+      "name": "Luciano Vieira",
+      "stateCode": "RJ",
+      "party": "PSDB",
+      "amountNet": 8572.15,
+      "amountGross": 24785.74,
+      "amountAdjustments": -16213.59,
+      "recordsCount": 31
+    },
+    {
+      "id": 204395,
+      "name": "Pedro Lupion",
+      "stateCode": "PR",
+      "party": "REPUBLICANOS",
+      "amountNet": 8170.77,
+      "amountGross": 21326.64,
+      "amountAdjustments": -13155.87,
+      "recordsCount": 21
+    },
+    {
+      "id": 215043,
+      "name": "Josivaldo JP",
+      "stateCode": "MA",
+      "party": "UNIÃO",
+      "amountNet": 7932.78,
+      "amountGross": 30889.27,
+      "amountAdjustments": -22956.49,
+      "recordsCount": 21
+    }
+  ],
+  "bottom": [
     {
       "id": 74356,
       "name": "Silas Câmara",
       "stateCode": "AM",
       "party": "REPUBLICANOS",
-      "amountNet": 149500.0,
-      "amountGross": 149500.0,
-      "amountAdjustments": 0.0,
-      "recordsCount": 1
+      "amountNet": -135426.92,
+      "amountGross": 14917.06,
+      "amountAdjustments": -150343.98,
+      "recordsCount": 9
     },
     {
       "id": 204496,
       "name": "Celso Sabino",
       "stateCode": "PA",
       "party": "PDT",
-      "amountNet": 82957.81,
-      "amountGross": 82957.81,
-      "amountAdjustments": 0.0,
-      "recordsCount": 5
-    },
-    {
-      "id": 220624,
-      "name": "Robinson Faria",
-      "stateCode": "RN",
-      "party": "PP",
-      "amountNet": 82811.89,
-      "amountGross": 82811.89,
-      "amountAdjustments": 0.0,
-      "recordsCount": 20
+      "amountNet": -80051.34,
+      "amountGross": 2939.34,
+      "amountAdjustments": -82990.68,
+      "recordsCount": 9
     },
     {
       "id": 220538,
       "name": "Albuquerque",
       "stateCode": "RR",
       "party": "REPUBLICANOS",
-      "amountNet": 77668.84,
-      "amountGross": 77668.84,
-      "amountAdjustments": 0.0,
-      "recordsCount": 20
+      "amountNet": -73372.1,
+      "amountGross": 4296.74,
+      "amountAdjustments": -77668.84,
+      "recordsCount": 22
+    },
+    {
+      "id": 220624,
+      "name": "Robinson Faria",
+      "stateCode": "RN",
+      "party": "PP",
+      "amountNet": -72616.97,
+      "amountGross": 11559.85,
+      "amountAdjustments": -84176.82,
+      "recordsCount": 30
     },
     {
       "id": 220528,
       "name": "Dr. Victor Linhalis",
       "stateCode": "ES",
       "party": "PSB",
-      "amountNet": 72066.22,
-      "amountGross": 75813.22,
-      "amountAdjustments": -3747.0,
-      "recordsCount": 14
+      "amountNet": -68919.37,
+      "amountGross": 8689.55,
+      "amountAdjustments": -77608.92,
+      "recordsCount": 20
     },
     {
       "id": 178896,
       "name": "Newton Cardoso Jr",
       "stateCode": "MG",
       "party": "MDB",
-      "amountNet": 67725.41,
-      "amountGross": 67725.41,
-      "amountAdjustments": 0.0,
+      "amountNet": -67725.41,
+      "amountGross": 0.0,
+      "amountAdjustments": -67725.41,
       "recordsCount": 37
     },
     {
@@ -72,142 +174,40 @@
       "name": "Franciane Bayer",
       "stateCode": "RS",
       "party": "REPUBLICANOS",
-      "amountNet": 67303.28,
-      "amountGross": 67303.28,
-      "amountAdjustments": 0.0,
-      "recordsCount": 80
-    },
-    {
-      "id": 141458,
-      "name": "João Carlos Bacelar",
-      "stateCode": "BA",
-      "party": "PL",
-      "amountNet": 64466.83,
-      "amountGross": 64466.83,
-      "amountAdjustments": 0.0,
-      "recordsCount": 18
-    },
-    {
-      "id": 66828,
-      "name": "Fausto Pinato",
-      "stateCode": "SP",
-      "party": "UNIÃO",
-      "amountNet": 63608.07,
-      "amountGross": 63608.07,
-      "amountAdjustments": 0.0,
-      "recordsCount": 30
+      "amountNet": -66411.23,
+      "amountGross": 1987.87,
+      "amountAdjustments": -68399.1,
+      "recordsCount": 84
     },
     {
       "id": 220533,
       "name": "Prof. Reginaldo Veras",
       "stateCode": "DF",
       "party": "PV",
-      "amountNet": 61524.57,
-      "amountGross": 61524.57,
-      "amountAdjustments": 0.0,
+      "amountNet": -61524.57,
+      "amountGross": 0.0,
+      "amountAdjustments": -61524.57,
       "recordsCount": 27
-    }
-  ],
-  "bottom": [
-    {
-      "id": 160161,
-      "name": "Marcelo Queiroz",
-      "stateCode": "RJ",
-      "party": "PSDB",
-      "amountNet": 257.69,
-      "amountGross": 257.69,
-      "amountAdjustments": 0.0,
-      "recordsCount": 1
     },
     {
-      "id": 220630,
-      "name": "Pedro Aihara",
-      "stateCode": "MG",
-      "party": "PP",
-      "amountNet": 350.0,
-      "amountGross": 350.0,
-      "amountAdjustments": 0.0,
-      "recordsCount": 2
-    },
-    {
-      "id": 204563,
-      "name": "Josimar Maranhãozinho",
-      "stateCode": "MA",
-      "party": "PL",
-      "amountNet": 396.97,
-      "amountGross": 396.97,
-      "amountAdjustments": 0.0,
-      "recordsCount": 1
-    },
-    {
-      "id": 204553,
-      "name": "Pastor Sargento Isidório",
-      "stateCode": "BA",
-      "party": "AVANTE",
-      "amountNet": 500.0,
-      "amountGross": 500.0,
-      "amountAdjustments": 0.0,
-      "recordsCount": 4
-    },
-    {
-      "id": 178983,
-      "name": "Marcio Alvino",
-      "stateCode": "SP",
-      "party": "PL",
-      "amountNet": 1378.26,
-      "amountGross": 1378.26,
-      "amountAdjustments": 0.0,
-      "recordsCount": 4
-    },
-    {
-      "id": 74075,
-      "name": "Elcione Barbalho",
-      "stateCode": "PA",
-      "party": "MDB",
-      "amountNet": 2340.86,
-      "amountGross": 2340.86,
-      "amountAdjustments": 0.0,
-      "recordsCount": 10
-    },
-    {
-      "id": 204536,
-      "name": "Kim Kataguiri",
-      "stateCode": "SP",
-      "party": "MISSÃO",
-      "amountNet": 2597.87,
-      "amountGross": 2597.87,
-      "amountAdjustments": 0.0,
-      "recordsCount": 2
-    },
-    {
-      "id": 204391,
-      "name": "José Nelto",
-      "stateCode": "GO",
-      "party": "UNIÃO",
-      "amountNet": 3460.4,
-      "amountGross": 3460.4,
-      "amountAdjustments": 0.0,
-      "recordsCount": 8
-    },
-    {
-      "id": 204495,
-      "name": "Airton Faleiro",
-      "stateCode": "PA",
+      "id": 204445,
+      "name": "Fernando Mineiro",
+      "stateCode": "RN",
       "party": "PT",
-      "amountNet": 4436.07,
-      "amountGross": 4436.07,
-      "amountAdjustments": 0.0,
-      "recordsCount": 12
+      "amountNet": -59348.73,
+      "amountGross": 3493.15,
+      "amountAdjustments": -62841.88,
+      "recordsCount": 28
     },
     {
-      "id": 204528,
-      "name": "Adriana Ventura",
-      "stateCode": "SP",
-      "party": "NOVO",
-      "amountNet": 4474.81,
-      "amountGross": 4474.81,
-      "amountAdjustments": 0.0,
-      "recordsCount": 14
+      "id": 220676,
+      "name": "Andreia Siqueira",
+      "stateCode": "PA",
+      "party": "PSB",
+      "amountNet": -58749.75,
+      "amountGross": 0.0,
+      "amountAdjustments": -58749.75,
+      "recordsCount": 5
     }
   ]
 }

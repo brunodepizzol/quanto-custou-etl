@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204563,
-    "generatedAt": "2026-12-27T10:26:24.792868Z",
+    "generatedAt": "2026-12-27T10:45:14.049594Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,64 +15,64 @@
     "slug": "josimar-maranhãozinho"
   },
   "mandateTotals": {
-    "amountNet": 156517.94,
-    "amountGross": 157854.94,
-    "amountAdjustments": -1337.0,
-    "recordsCount": 18,
+    "amountNet": -142422.49,
+    "amountGross": 82599.84,
+    "amountAdjustments": -225022.33,
+    "recordsCount": 110,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 16022.24,
+      "COMBUSTIVEL": -16022.24,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 65166.0,
-      "DIVULGACAO": 76666.7,
+      "DESLOCAMENTO": 1603.41,
+      "DIVULGACAO": -126666.66,
       "ESCRITORIO": -1337.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 16022.24,
+      "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 65166.0,
-      "DIVULGACAO": 76666.7,
+      "DESLOCAMENTO": 82599.84,
+      "DIVULGACAO": 0.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -16022.24,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
+      "DESLOCAMENTO": -80996.43,
+      "DIVULGACAO": -126666.66,
       "ESCRITORIO": -1337.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 156517.94
+    "2026": -142422.49
   },
   "monthTotals": {
-    "2026-01": 46500.0,
-    "2026-02": 396.97,
+    "2026-01": -46500.0,
+    "2026-02": 6314.99,
     "2026-03": 0.0,
     "2026-04": 0.0,
     "2026-05": 0.0,
-    "2026-06": 27832.7,
-    "2026-07": 42002.19,
-    "2026-08": 16999.99,
-    "2026-09": 11500.0,
-    "2026-10": 12193.86,
-    "2026-11": 429.23,
+    "2026-06": -7634.08,
+    "2026-07": -35615.26,
+    "2026-08": -33264.92,
+    "2026-09": -17113.83,
+    "2026-10": -6843.16,
+    "2026-11": -429.23,
     "2026-12": -1337.0
   },
   "topCategory": {
-    "category": "DIVULGACAO",
-    "amountNet": 76666.7,
-    "percent": 48.98
+    "category": "DESLOCAMENTO",
+    "amountNet": 1603.41,
+    "percent": -1.13
   }
 }

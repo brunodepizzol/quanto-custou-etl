@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 107283,
-    "generatedAt": "2026-12-27T10:26:24.687945Z",
+    "generatedAt": "2026-12-27T10:45:13.951878Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,64 +15,64 @@
     "slug": "gleisi-hoffmann"
   },
   "mandateTotals": {
-    "amountNet": 140102.48,
-    "amountGross": 204582.29,
-    "amountAdjustments": -64479.81,
-    "recordsCount": 185,
+    "amountNet": -144941.24,
+    "amountGross": 153728.57,
+    "amountAdjustments": -298669.81,
+    "recordsCount": 290,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 15441.09,
+      "COMBUSTIVEL": -21416.31,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 4789.81,
-      "DESLOCAMENTO": 2515.9,
-      "DIVULGACAO": -14142.24,
-      "ESCRITORIO": 113506.24,
-      "HOSPEDAGEM": 17991.68,
+      "CORREIOS_TELEFONIA": -4789.81,
+      "DESLOCAMENTO": 121604.84,
+      "DIVULGACAO": -105852.76,
+      "ESCRITORIO": -116495.52,
+      "HOSPEDAGEM": -17991.68,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 18428.7,
+      "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 4789.81,
-      "DESLOCAMENTO": 2515.9,
-      "DIVULGACAO": 45855.26,
-      "ESCRITORIO": 115000.94,
-      "HOSPEDAGEM": 17991.68,
+      "CORREIOS_TELEFONIA": 0.0,
+      "DESLOCAMENTO": 153728.57,
+      "DIVULGACAO": 0.0,
+      "ESCRITORIO": 0.0,
+      "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -2987.61,
+      "COMBUSTIVEL": -21416.31,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": -59997.5,
-      "ESCRITORIO": -1494.7,
-      "HOSPEDAGEM": 0.0,
+      "CORREIOS_TELEFONIA": -4789.81,
+      "DESLOCAMENTO": -32123.73,
+      "DIVULGACAO": -105852.76,
+      "ESCRITORIO": -116495.52,
+      "HOSPEDAGEM": -17991.68,
       "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 140102.48
+    "2026": -144941.24
   },
   "monthTotals": {
     "2026-01": 0.0,
     "2026-02": 0.0,
     "2026-03": 0.0,
-    "2026-04": 30536.87,
-    "2026-05": 22400.39,
-    "2026-06": 24354.54,
-    "2026-07": 18160.34,
-    "2026-08": 17757.39,
-    "2026-09": 16941.26,
-    "2026-10": 20728.58,
-    "2026-11": 53702.92,
+    "2026-04": -3756.76,
+    "2026-05": -576.64,
+    "2026-06": 3765.58,
+    "2026-07": 13348.38,
+    "2026-08": -3801.66,
+    "2026-09": -15008.81,
+    "2026-10": -20728.62,
+    "2026-11": -53702.9,
     "2026-12": -64479.81
   },
   "topCategory": {
-    "category": "ESCRITORIO",
-    "amountNet": 113506.24,
-    "percent": 81.02
+    "category": "DESLOCAMENTO",
+    "amountNet": 121604.84,
+    "percent": -83.9
   }
 }

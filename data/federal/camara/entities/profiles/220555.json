@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220555,
-    "generatedAt": "2026-12-27T10:26:24.817938Z",
+    "generatedAt": "2026-12-27T10:45:14.066258Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,41 +15,41 @@
     "slug": "daiana-santos"
   },
   "mandateTotals": {
-    "amountNet": 1926987.45,
-    "amountGross": 1958610.74,
-    "amountAdjustments": -31623.29,
-    "recordsCount": 1437,
+    "amountNet": 1452406.05,
+    "amountGross": 1803531.46,
+    "amountAdjustments": -351125.41,
+    "recordsCount": 1519,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 74295.15,
+      "COMBUSTIVEL": 35802.61,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 16769.21,
-      "DESLOCAMENTO": 448533.53,
-      "DIVULGACAO": 652498.17,
-      "ESCRITORIO": 668958.46,
-      "HOSPEDAGEM": 65932.93,
+      "CORREIOS_TELEFONIA": 2535.69,
+      "DESLOCAMENTO": 484841.28,
+      "DIVULGACAO": 571860.95,
+      "ESCRITORIO": 312900.03,
+      "HOSPEDAGEM": 44465.49,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 75442.75,
+      "COMBUSTIVEL": 56196.48,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 16769.21,
-      "DESLOCAMENTO": 478929.22,
-      "DIVULGACAO": 652498.17,
-      "ESCRITORIO": 669038.46,
-      "HOSPEDAGEM": 65932.93,
+      "CORREIOS_TELEFONIA": 9769.01,
+      "DESLOCAMENTO": 569054.04,
+      "DIVULGACAO": 612179.56,
+      "ESCRITORIO": 501133.16,
+      "HOSPEDAGEM": 55199.21,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -1147.6,
+      "COMBUSTIVEL": -20393.87,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -30395.69,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": -80.0,
-      "HOSPEDAGEM": 0.0,
+      "CORREIOS_TELEFONIA": -7233.32,
+      "DESLOCAMENTO": -84212.76,
+      "DIVULGACAO": -40318.61,
+      "ESCRITORIO": -188233.13,
+      "HOSPEDAGEM": -10733.72,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 524437.27,
     "2024": 580049.88,
     "2025": 549661.53,
-    "2026": 272838.77
+    "2026": -201742.63
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 34276.05,
     "2025-11": 42772.52,
     "2025-12": 78445.68,
-    "2026-01": 23121.82,
-    "2026-02": 25626.27,
-    "2026-03": 38226.32,
-    "2026-04": 37355.29,
-    "2026-05": 29741.77,
-    "2026-06": 30118.84,
-    "2026-07": 26557.21,
-    "2026-08": 22754.78,
-    "2026-09": 19851.01,
-    "2026-10": 13803.15,
-    "2026-11": 6909.91,
+    "2026-01": -23121.82,
+    "2026-02": -20760.24,
+    "2026-03": -33658.9,
+    "2026-04": -27947.14,
+    "2026-05": -26237.49,
+    "2026-06": 192.88,
+    "2026-07": -16543.35,
+    "2026-08": -2555.07,
+    "2026-09": -19851.01,
+    "2026-10": -23032.27,
+    "2026-11": -7000.62,
     "2026-12": -1227.6
   },
   "topCategory": {
-    "category": "ESCRITORIO",
-    "amountNet": 668958.46,
-    "percent": 34.72
+    "category": "DIVULGACAO",
+    "amountNet": 571860.95,
+    "percent": 39.37
   }
 }

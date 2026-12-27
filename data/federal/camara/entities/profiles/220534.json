@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220534,
-    "generatedAt": "2026-12-27T10:26:24.810024Z",
+    "generatedAt": "2026-12-27T10:45:14.059035Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,39 +15,39 @@
     "slug": "fred-linhares"
   },
   "mandateTotals": {
-    "amountNet": 1397967.48,
-    "amountGross": 1397967.48,
-    "amountAdjustments": 0.0,
+    "amountNet": 1190855.22,
+    "amountGross": 1294411.35,
+    "amountAdjustments": -103556.13,
     "recordsCount": 972,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 214764.55,
+      "COMBUSTIVEL": 188252.29,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 148400.0,
-      "DIVULGACAO": 948771.48,
+      "DESLOCAMENTO": 78800.0,
+      "DIVULGACAO": 837771.48,
       "ESCRITORIO": 86031.45,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 214764.55,
+      "COMBUSTIVEL": 201508.42,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 148400.0,
-      "DIVULGACAO": 948771.48,
+      "DESLOCAMENTO": 113600.0,
+      "DIVULGACAO": 893271.48,
       "ESCRITORIO": 86031.45,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -13256.13,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
+      "DESLOCAMENTO": -34800.0,
+      "DIVULGACAO": -55500.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
@@ -57,7 +57,7 @@
     "2023": 402542.64,
     "2024": 449439.35,
     "2025": 442429.36,
-    "2026": 103556.13
+    "2026": -103556.13
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 37122.5,
     "2025-11": 35365.98,
     "2025-12": 14857.83,
-    "2026-01": 13500.0,
-    "2026-02": 17916.66,
-    "2026-03": 16300.0,
-    "2026-04": 16995.8,
-    "2026-05": 19715.22,
-    "2026-06": 8996.46,
-    "2026-07": 8251.27,
+    "2026-01": -13500.0,
+    "2026-02": -17916.66,
+    "2026-03": -16300.0,
+    "2026-04": -16995.8,
+    "2026-05": -19715.22,
+    "2026-06": -8996.46,
+    "2026-07": -8251.27,
     "2026-08": 0.0,
-    "2026-09": 728.37,
-    "2026-10": 1152.35,
+    "2026-09": -728.37,
+    "2026-10": -1152.35,
     "2026-11": 0.0,
     "2026-12": 0.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 948771.48,
-    "percent": 67.87
+    "amountNet": 837771.48,
+    "percent": 70.35
   }
 }

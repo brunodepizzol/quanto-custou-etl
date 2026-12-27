@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74295,
-    "generatedAt": "2026-12-27T10:26:24.673846Z",
+    "generatedAt": "2026-12-27T10:45:13.937825Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,64 +15,64 @@
     "slug": "inácio-arruda"
   },
   "mandateTotals": {
-    "amountNet": 26542.68,
-    "amountGross": 26812.68,
-    "amountAdjustments": -270.0,
-    "recordsCount": 163,
+    "amountNet": 80185.74,
+    "amountGross": 118423.97,
+    "amountAdjustments": -38238.23,
+    "recordsCount": 232,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 13161.69,
+      "COMBUSTIVEL": -14078.34,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
+      "DESLOCAMENTO": 108514.27,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 4017.36,
-      "HOSPEDAGEM": 9363.63,
+      "ESCRITORIO": -4557.36,
+      "HOSPEDAGEM": -9692.83,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 13161.69,
+      "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
+      "DESLOCAMENTO": 118423.97,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": 4287.36,
-      "HOSPEDAGEM": 9363.63,
+      "ESCRITORIO": 0.0,
+      "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -14078.34,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
+      "DESLOCAMENTO": -9909.7,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": -270.0,
-      "HOSPEDAGEM": 0.0,
+      "ESCRITORIO": -4557.36,
+      "HOSPEDAGEM": -9692.83,
       "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 26542.68
+    "2026": 80185.74
   },
   "monthTotals": {
     "2026-01": 0.0,
     "2026-02": 0.0,
     "2026-03": 0.0,
-    "2026-04": 518.26,
-    "2026-05": 2246.43,
-    "2026-06": 3205.25,
-    "2026-07": 7862.22,
-    "2026-08": 5567.38,
-    "2026-09": 3649.0,
-    "2026-10": 2878.14,
-    "2026-11": 886.0,
+    "2026-04": -518.26,
+    "2026-05": 6025.33,
+    "2026-06": 25700.71,
+    "2026-07": 30087.24,
+    "2026-08": 4652.74,
+    "2026-09": 18539.68,
+    "2026-10": 1238.29,
+    "2026-11": -5269.99,
     "2026-12": -270.0
   },
   "topCategory": {
-    "category": "COMBUSTIVEL",
-    "amountNet": 13161.69,
-    "percent": 49.59
+    "category": "DESLOCAMENTO",
+    "amountNet": 108514.27,
+    "percent": 135.33
   }
 }

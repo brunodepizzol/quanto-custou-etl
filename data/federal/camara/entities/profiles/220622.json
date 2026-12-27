@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220622,
-    "generatedAt": "2026-12-27T10:26:24.846010Z",
+    "generatedAt": "2026-12-27T10:45:14.088092Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,64 +15,64 @@
     "slug": "nely-aquino"
   },
   "mandateTotals": {
-    "amountNet": 393868.11,
-    "amountGross": 394117.29,
-    "amountAdjustments": -249.18,
-    "recordsCount": 209,
+    "amountNet": -381260.32,
+    "amountGross": 58821.96,
+    "amountAdjustments": -440082.28,
+    "recordsCount": 264,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 34472.96,
+      "COMBUSTIVEL": -34971.32,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 128000.0,
-      "DIVULGACAO": 91700.0,
-      "ESCRITORIO": 137974.45,
-      "HOSPEDAGEM": 1720.7,
+      "DESLOCAMENTO": -85589.85,
+      "DIVULGACAO": -121004.0,
+      "ESCRITORIO": -137974.45,
+      "HOSPEDAGEM": -1720.7,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 34722.14,
+      "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 128000.0,
-      "DIVULGACAO": 91700.0,
-      "ESCRITORIO": 137974.45,
-      "HOSPEDAGEM": 1720.7,
-      "OUTROS": 0.0
-    },
-    "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -249.18,
-      "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
+      "DESLOCAMENTO": 58821.96,
       "DIVULGACAO": 0.0,
       "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
+    },
+    "byCategoryAdjustments": {
+      "ALIMENTACAO": 0.0,
+      "COMBUSTIVEL": -34971.32,
+      "CONSULTORIA_SERVICOS": 0.0,
+      "CORREIOS_TELEFONIA": 0.0,
+      "DESLOCAMENTO": -144411.81,
+      "DIVULGACAO": -121004.0,
+      "ESCRITORIO": -137974.45,
+      "HOSPEDAGEM": -1720.7,
+      "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 393868.11
+    "2026": -381260.32
   },
   "monthTotals": {
     "2026-01": 0.0,
     "2026-02": 0.0,
-    "2026-03": 26739.78,
-    "2026-04": 53247.16,
-    "2026-05": 56406.05,
-    "2026-06": 39135.99,
-    "2026-07": 37607.07,
-    "2026-08": 36588.4,
-    "2026-09": 37797.9,
-    "2026-10": 55212.56,
-    "2026-11": 51382.38,
+    "2026-03": -25194.41,
+    "2026-04": -43366.68,
+    "2026-05": -40759.88,
+    "2026-06": -32786.89,
+    "2026-07": -28492.04,
+    "2026-08": -36714.4,
+    "2026-09": -37797.9,
+    "2026-10": -55212.56,
+    "2026-11": -80686.38,
     "2026-12": -249.18
   },
   "topCategory": {
-    "category": "ESCRITORIO",
-    "amountNet": 137974.45,
-    "percent": 35.03
+    "category": "ALIMENTACAO",
+    "amountNet": 0.0,
+    "percent": -0.0
   }
 }

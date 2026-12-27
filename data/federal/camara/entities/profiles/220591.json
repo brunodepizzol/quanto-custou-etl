@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220591,
-    "generatedAt": "2026-12-27T10:26:24.830462Z",
+    "generatedAt": "2026-12-27T10:45:14.078261Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "meire-serafim"
   },
   "mandateTotals": {
-    "amountNet": 2150246.86,
-    "amountGross": 2351749.11,
-    "amountAdjustments": -201502.25,
-    "recordsCount": 2206,
+    "amountNet": 1419194.17,
+    "amountGross": 2098054.92,
+    "amountAdjustments": -678860.75,
+    "recordsCount": 2353,
     "byCategoryNet": {
-      "ALIMENTACAO": 40960.41,
-      "COMBUSTIVEL": 301527.04,
+      "ALIMENTACAO": 23103.13,
+      "COMBUSTIVEL": 199067.46,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 2374.66,
-      "DESLOCAMENTO": 529576.37,
-      "DIVULGACAO": 1000675.7,
-      "ESCRITORIO": 267048.3,
+      "CORREIOS_TELEFONIA": 310.8,
+      "DESLOCAMENTO": 210904.4,
+      "DIVULGACAO": 866675.7,
+      "ESCRITORIO": 111048.3,
       "HOSPEDAGEM": 8084.38,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 40960.41,
-      "COMBUSTIVEL": 301527.04,
+      "ALIMENTACAO": 32031.77,
+      "COMBUSTIVEL": 250297.25,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 2374.66,
-      "DESLOCAMENTO": 731078.62,
-      "DIVULGACAO": 1000675.7,
-      "ESCRITORIO": 267048.3,
+      "CORREIOS_TELEFONIA": 1401.01,
+      "DESLOCAMENTO": 683516.51,
+      "DIVULGACAO": 933675.7,
+      "ESCRITORIO": 189048.3,
       "HOSPEDAGEM": 8084.38,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "ALIMENTACAO": -8928.64,
+      "COMBUSTIVEL": -51229.79,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -201502.25,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "CORREIOS_TELEFONIA": -1090.21,
+      "DESLOCAMENTO": -472612.11,
+      "DIVULGACAO": -67000.0,
+      "ESCRITORIO": -78000.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 560487.15,
     "2024": 606896.38,
     "2025": 614731.25,
-    "2026": 368132.08
+    "2026": -362920.61
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 51028.9,
     "2025-11": 70416.05,
     "2025-12": 53213.89,
-    "2026-01": 49274.29,
-    "2026-02": 49243.48,
-    "2026-03": 46400.53,
-    "2026-04": 38764.86,
-    "2026-05": 36284.31,
-    "2026-06": 33376.5,
-    "2026-07": 34946.65,
-    "2026-08": 27899.74,
-    "2026-09": 30691.84,
-    "2026-10": 10674.91,
-    "2026-11": 10574.97,
+    "2026-01": -48484.77,
+    "2026-02": -47903.61,
+    "2026-03": -42894.39,
+    "2026-04": -38764.86,
+    "2026-05": -36284.31,
+    "2026-06": -33376.5,
+    "2026-07": -34946.65,
+    "2026-08": -34676.59,
+    "2026-09": -24222.49,
+    "2026-10": -10791.47,
+    "2026-11": -10574.97,
     "2026-12": 0.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 1000675.7,
-    "percent": 46.54
+    "amountNet": 866675.7,
+    "percent": 61.07
   }
 }

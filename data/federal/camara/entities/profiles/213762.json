@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 213762,
-    "generatedAt": "2026-12-27T10:26:24.803801Z",
+    "generatedAt": "2026-12-27T10:45:14.054858Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,49 +15,49 @@
     "slug": "carla-dickson"
   },
   "mandateTotals": {
-    "amountNet": 995575.05,
-    "amountGross": 1026227.6,
-    "amountAdjustments": -30652.55,
-    "recordsCount": 589,
+    "amountNet": 160173.92,
+    "amountGross": 696597.5,
+    "amountAdjustments": -536423.58,
+    "recordsCount": 713,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 61957.91,
+      "COMBUSTIVEL": -10712.66,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 388452.89,
-      "DIVULGACAO": 477388.78,
-      "ESCRITORIO": 83228.67,
-      "HOSPEDAGEM": 6716.8,
-      "OUTROS": -22170.0
+      "DESLOCAMENTO": 124987.09,
+      "DIVULGACAO": -52179.38,
+      "ESCRITORIO": 76470.67,
+      "HOSPEDAGEM": -2808.8,
+      "OUTROS": 24417.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 62157.91,
+      "COMBUSTIVEL": 26708.38,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 396735.44,
-      "DIVULGACAO": 477388.78,
-      "ESCRITORIO": 83228.67,
-      "HOSPEDAGEM": 6716.8,
-      "OUTROS": 0.0
+      "DESLOCAMENTO": 320930.75,
+      "DIVULGACAO": 242737.7,
+      "ESCRITORIO": 79849.67,
+      "HOSPEDAGEM": 1954.0,
+      "OUTROS": 24417.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -200.0,
+      "COMBUSTIVEL": -37421.04,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -8282.55,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
-      "HOSPEDAGEM": 0.0,
-      "OUTROS": -22170.0
+      "DESLOCAMENTO": -195943.66,
+      "DIVULGACAO": -294917.08,
+      "ESCRITORIO": -3379.0,
+      "HOSPEDAGEM": -4762.8,
+      "OUTROS": 0.0
     }
   },
   "yearTotals": {
     "2023": 0.0,
     "2024": 0.0,
     "2025": 570512.64,
-    "2026": 425062.41
+    "2026": -410338.72
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 44926.83,
     "2025-11": 58159.7,
     "2025-12": 64786.75,
-    "2026-01": 36070.69,
-    "2026-02": 56531.24,
-    "2026-03": 67819.96,
-    "2026-04": 57164.37,
-    "2026-05": 58591.68,
-    "2026-06": 23302.25,
-    "2026-07": 21712.01,
-    "2026-08": 23168.3,
-    "2026-09": 18618.91,
-    "2026-10": 57483.0,
-    "2026-11": 4800.0,
+    "2026-01": -32981.57,
+    "2026-02": -45963.79,
+    "2026-03": -57862.58,
+    "2026-04": -53865.93,
+    "2026-05": -50743.31,
+    "2026-06": -5148.23,
+    "2026-07": -17432.16,
+    "2026-08": -17394.4,
+    "2026-09": -16468.57,
+    "2026-10": -52355.72,
+    "2026-11": -59922.46,
     "2026-12": -200.0
   },
   "topCategory": {
-    "category": "DIVULGACAO",
-    "amountNet": 477388.78,
-    "percent": 47.95
+    "category": "DESLOCAMENTO",
+    "amountNet": 124987.09,
+    "percent": 78.03
   }
 }

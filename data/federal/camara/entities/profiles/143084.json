@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 143084,
-    "generatedAt": "2026-12-27T10:26:24.701355Z",
+    "generatedAt": "2026-12-27T10:45:13.966084Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,41 +15,41 @@
     "slug": "tiago-dimas"
   },
   "mandateTotals": {
-    "amountNet": 505904.91,
-    "amountGross": 542442.52,
-    "amountAdjustments": -36537.61,
-    "recordsCount": 544,
+    "amountNet": -84411.02,
+    "amountGross": 313802.89,
+    "amountAdjustments": -398213.91,
+    "recordsCount": 630,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 82969.75,
+      "COMBUSTIVEL": -29624.71,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 12469.35,
-      "DESLOCAMENTO": -470.52,
-      "DIVULGACAO": 356214.92,
-      "ESCRITORIO": 5653.6,
-      "HOSPEDAGEM": 49067.81,
+      "CORREIOS_TELEFONIA": -7770.67,
+      "DESLOCAMENTO": 53613.27,
+      "DIVULGACAO": -86445.08,
+      "ESCRITORIO": -3909.4,
+      "HOSPEDAGEM": -10274.43,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 87200.54,
+      "COMBUSTIVEL": 30903.31,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 12469.35,
-      "DESLOCAMENTO": 31836.3,
-      "DIVULGACAO": 356214.92,
-      "ESCRITORIO": 5653.6,
-      "HOSPEDAGEM": 49067.81,
+      "CORREIOS_TELEFONIA": 2463.24,
+      "DESLOCAMENTO": 120802.92,
+      "DIVULGACAO": 136049.92,
+      "ESCRITORIO": 3922.1,
+      "HOSPEDAGEM": 19661.4,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -4230.79,
+      "COMBUSTIVEL": -60528.02,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -32306.82,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
-      "HOSPEDAGEM": 0.0,
+      "CORREIOS_TELEFONIA": -10233.91,
+      "DESLOCAMENTO": -67189.65,
+      "DIVULGACAO": -222495.0,
+      "ESCRITORIO": -7831.5,
+      "HOSPEDAGEM": -29935.83,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 0.0,
     "2024": 0.0,
     "2025": 187929.45,
-    "2026": 317975.46
+    "2026": -272340.47
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 54322.27,
     "2025-11": 53907.1,
     "2025-12": 45036.24,
-    "2026-01": 14859.53,
-    "2026-02": 39295.57,
-    "2026-03": 44336.29,
-    "2026-04": 36790.06,
-    "2026-05": 34350.41,
-    "2026-06": 13422.06,
-    "2026-07": 10172.24,
-    "2026-08": 2572.76,
-    "2026-09": 3204.4,
-    "2026-10": 51240.93,
-    "2026-11": 71962.0,
+    "2026-01": -13996.21,
+    "2026-02": -29273.04,
+    "2026-03": -27063.5,
+    "2026-04": -24463.72,
+    "2026-05": -18753.83,
+    "2026-06": -11221.78,
+    "2026-07": -8766.91,
+    "2026-08": 3903.67,
+    "2026-09": -1198.91,
+    "2026-10": -50150.16,
+    "2026-11": -87125.29,
     "2026-12": -4230.79
   },
   "topCategory": {
-    "category": "DIVULGACAO",
-    "amountNet": 356214.92,
-    "percent": 70.41
+    "category": "DESLOCAMENTO",
+    "amountNet": 53613.27,
+    "percent": -63.51
   }
 }

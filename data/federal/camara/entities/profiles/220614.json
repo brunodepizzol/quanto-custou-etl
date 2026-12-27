@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220614,
-    "generatedAt": "2026-12-27T10:26:24.840310Z",
+    "generatedAt": "2026-12-27T10:45:14.085428Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,64 +15,64 @@
     "slug": "dr-daniel-soranz"
   },
   "mandateTotals": {
-    "amountNet": 262473.37,
-    "amountGross": 264372.2,
-    "amountAdjustments": -1898.83,
-    "recordsCount": 313,
+    "amountNet": -242194.38,
+    "amountGross": 63811.4,
+    "amountAdjustments": -306005.78,
+    "recordsCount": 369,
     "byCategoryNet": {
-      "ALIMENTACAO": 861.42,
-      "COMBUSTIVEL": 35586.69,
+      "ALIMENTACAO": -861.42,
+      "COMBUSTIVEL": -39371.35,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 112273.59,
-      "DIVULGACAO": 22700.0,
-      "ESCRITORIO": 89779.38,
-      "HOSPEDAGEM": 1272.29,
+      "DESLOCAMENTO": -81344.88,
+      "DIVULGACAO": -22700.0,
+      "ESCRITORIO": -96644.44,
+      "HOSPEDAGEM": -1272.29,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 861.42,
-      "COMBUSTIVEL": 37479.02,
+      "ALIMENTACAO": 0.0,
+      "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 112273.59,
-      "DIVULGACAO": 22700.0,
-      "ESCRITORIO": 89785.88,
-      "HOSPEDAGEM": 1272.29,
+      "DESLOCAMENTO": 63811.4,
+      "DIVULGACAO": 0.0,
+      "ESCRITORIO": 0.0,
+      "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -1892.33,
+      "ALIMENTACAO": -861.42,
+      "COMBUSTIVEL": -39371.35,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": -6.5,
-      "HOSPEDAGEM": 0.0,
+      "DESLOCAMENTO": -145156.28,
+      "DIVULGACAO": -22700.0,
+      "ESCRITORIO": -96644.44,
+      "HOSPEDAGEM": -1272.29,
       "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 262473.37
+    "2026": -242194.38
   },
   "monthTotals": {
     "2026-01": 0.0,
     "2026-02": 0.0,
     "2026-03": 0.0,
-    "2026-04": 16615.16,
-    "2026-05": 46525.03,
-    "2026-06": 35956.03,
-    "2026-07": 38964.62,
-    "2026-08": 44370.27,
-    "2026-09": 37279.75,
-    "2026-10": 39263.02,
-    "2026-11": 5398.32,
+    "2026-04": -7835.0,
+    "2026-05": -41624.2,
+    "2026-06": -35956.03,
+    "2026-07": -38964.62,
+    "2026-08": -44370.27,
+    "2026-09": -37279.75,
+    "2026-10": -22563.7,
+    "2026-11": -11701.98,
     "2026-12": -1898.83
   },
   "topCategory": {
-    "category": "DESLOCAMENTO",
-    "amountNet": 112273.59,
-    "percent": 42.78
+    "category": "CONSULTORIA_SERVICOS",
+    "amountNet": 0.0,
+    "percent": -0.0
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 152605,
-    "generatedAt": "2026-12-27T10:26:24.702897Z",
+    "generatedAt": "2026-12-27T10:45:13.967618Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,46 +15,46 @@
     "slug": "glauber-braga"
   },
   "mandateTotals": {
-    "amountNet": 44782.19,
-    "amountGross": 45552.16,
-    "amountAdjustments": -769.97,
-    "recordsCount": 93,
+    "amountNet": 12109.7,
+    "amountGross": 64978.41,
+    "amountAdjustments": -52868.71,
+    "recordsCount": 134,
     "byCategoryNet": {
-      "ALIMENTACAO": -21.77,
-      "COMBUSTIVEL": 12037.88,
+      "ALIMENTACAO": -41.75,
+      "COMBUSTIVEL": -12411.4,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 4347.2,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 7000.0,
-      "ESCRITORIO": 21005.08,
-      "HOSPEDAGEM": 413.8,
+      "CORREIOS_TELEFONIA": -5783.0,
+      "DESLOCAMENTO": 60599.46,
+      "DIVULGACAO": -7404.4,
+      "ESCRITORIO": -22435.41,
+      "HOSPEDAGEM": -413.8,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 9.99,
-      "COMBUSTIVEL": 12224.64,
+      "ALIMENTACAO": 0.0,
+      "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 4347.2,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 7000.0,
-      "ESCRITORIO": 21556.53,
-      "HOSPEDAGEM": 413.8,
+      "CORREIOS_TELEFONIA": 0.0,
+      "DESLOCAMENTO": 64978.41,
+      "DIVULGACAO": 0.0,
+      "ESCRITORIO": 0.0,
+      "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": -31.76,
-      "COMBUSTIVEL": -186.76,
+      "ALIMENTACAO": -41.75,
+      "COMBUSTIVEL": -12411.4,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": -551.45,
-      "HOSPEDAGEM": 0.0,
+      "CORREIOS_TELEFONIA": -5783.0,
+      "DESLOCAMENTO": -4378.95,
+      "DIVULGACAO": -7404.4,
+      "ESCRITORIO": -22435.41,
+      "HOSPEDAGEM": -413.8,
       "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 44782.19
+    "2026": 12109.7
   },
   "monthTotals": {
     "2026-01": 0.0,
@@ -62,17 +62,17 @@
     "2026-03": 0.0,
     "2026-04": 0.0,
     "2026-05": 0.0,
-    "2026-06": 2508.99,
-    "2026-07": 11366.46,
-    "2026-08": 9124.95,
-    "2026-09": 4014.13,
-    "2026-10": 14810.7,
-    "2026-11": 3726.93,
+    "2026-06": 12478.57,
+    "2026-07": 3144.65,
+    "2026-08": -1084.73,
+    "2026-09": -5449.93,
+    "2026-10": 3354.43,
+    "2026-11": 436.68,
     "2026-12": -769.97
   },
   "topCategory": {
-    "category": "ESCRITORIO",
-    "amountNet": 21005.08,
-    "percent": 46.9
+    "category": "DESLOCAMENTO",
+    "amountNet": 60599.46,
+    "percent": 500.42
   }
 }

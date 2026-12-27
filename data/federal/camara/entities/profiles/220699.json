@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220699,
-    "generatedAt": "2026-12-27T10:26:24.884666Z",
+    "generatedAt": "2026-12-27T10:45:14.114535Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,41 +15,41 @@
     "slug": "castro-neto"
   },
   "mandateTotals": {
-    "amountNet": 2073262.5,
-    "amountGross": 2179526.32,
-    "amountAdjustments": -106263.82,
-    "recordsCount": 1537,
+    "amountNet": 1092623.99,
+    "amountGross": 1754937.97,
+    "amountAdjustments": -662313.98,
+    "recordsCount": 1601,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 145760.93,
+      "COMBUSTIVEL": 110108.55,
       "CONSULTORIA_SERVICOS": 8500.0,
-      "CORREIOS_TELEFONIA": 5575.19,
-      "DESLOCAMENTO": 923926.59,
-      "DIVULGACAO": 635509.75,
-      "ESCRITORIO": 292983.62,
-      "HOSPEDAGEM": 61006.42,
+      "CORREIOS_TELEFONIA": -3490.03,
+      "DESLOCAMENTO": 635766.54,
+      "DIVULGACAO": 300729.75,
+      "ESCRITORIO": 15891.94,
+      "HOSPEDAGEM": 25117.24,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 149108.0,
+      "COMBUSTIVEL": 131281.81,
       "CONSULTORIA_SERVICOS": 8500.0,
-      "CORREIOS_TELEFONIA": 5575.19,
-      "DESLOCAMENTO": 1026843.34,
-      "DIVULGACAO": 635509.75,
-      "ESCRITORIO": 292983.62,
-      "HOSPEDAGEM": 61006.42,
+      "CORREIOS_TELEFONIA": 1275.7,
+      "DESLOCAMENTO": 944261.1,
+      "DIVULGACAO": 468119.75,
+      "ESCRITORIO": 158437.78,
+      "HOSPEDAGEM": 43061.83,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -3347.07,
+      "COMBUSTIVEL": -21173.26,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -102916.75,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
-      "HOSPEDAGEM": 0.0,
+      "CORREIOS_TELEFONIA": -4765.73,
+      "DESLOCAMENTO": -308494.56,
+      "DIVULGACAO": -167390.0,
+      "ESCRITORIO": -142545.84,
+      "HOSPEDAGEM": -17944.59,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 461690.79,
     "2024": 551984.45,
     "2025": 550578.22,
-    "2026": 509009.04
+    "2026": -471629.47
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 35025.17,
     "2025-11": 20747.0,
     "2025-12": 42400.5,
-    "2026-01": 45302.01,
-    "2026-02": 40187.77,
-    "2026-03": 43560.36,
-    "2026-04": 51516.33,
-    "2026-05": 30973.74,
-    "2026-06": 30322.08,
-    "2026-07": 29060.24,
-    "2026-08": 42533.45,
-    "2026-09": 42416.89,
-    "2026-10": 54878.77,
-    "2026-11": 101604.47,
+    "2026-01": -43030.68,
+    "2026-02": -33016.5,
+    "2026-03": -22033.49,
+    "2026-04": -45453.32,
+    "2026-05": -27279.42,
+    "2026-06": -25787.95,
+    "2026-07": -27054.55,
+    "2026-08": -40834.03,
+    "2026-09": -42416.89,
+    "2026-10": -55345.01,
+    "2026-11": -106030.56,
     "2026-12": -3347.07
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
-    "amountNet": 923926.59,
-    "percent": 44.56
+    "amountNet": 635766.54,
+    "percent": 58.19
   }
 }

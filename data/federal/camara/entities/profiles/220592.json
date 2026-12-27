@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220592,
-    "generatedAt": "2026-12-27T10:26:24.830862Z",
+    "generatedAt": "2026-12-27T10:45:14.078638Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,49 +15,49 @@
     "slug": "zezinho-barbary"
   },
   "mandateTotals": {
-    "amountNet": 1940942.3,
-    "amountGross": 2131667.46,
-    "amountAdjustments": -190725.16,
-    "recordsCount": 910,
+    "amountNet": 1283929.58,
+    "amountGross": 1870962.59,
+    "amountAdjustments": -587033.01,
+    "recordsCount": 995,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 212807.48,
+      "COMBUSTIVEL": 88795.46,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 4446.51,
-      "DESLOCAMENTO": 343463.03,
-      "DIVULGACAO": 1400805.5,
+      "CORREIOS_TELEFONIA": -53.53,
+      "DESLOCAMENTO": 350297.93,
+      "DIVULGACAO": 798898.5,
       "ESCRITORIO": 1225.2,
-      "HOSPEDAGEM": 18364.58,
-      "OUTROS": -40170.0
+      "HOSPEDAGEM": 549.02,
+      "OUTROS": 44217.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 217917.78,
+      "COMBUSTIVEL": 155971.77,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 4446.51,
-      "DESLOCAMENTO": 397807.89,
-      "DIVULGACAO": 1491905.5,
+      "CORREIOS_TELEFONIA": 2313.05,
+      "DESLOCAMENTO": 466646.0,
+      "DIVULGACAO": 1190952.0,
       "ESCRITORIO": 1225.2,
-      "HOSPEDAGEM": 18364.58,
-      "OUTROS": 0.0
+      "HOSPEDAGEM": 9637.57,
+      "OUTROS": 44217.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -5110.3,
+      "COMBUSTIVEL": -67176.31,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -54344.86,
-      "DIVULGACAO": -91100.0,
+      "CORREIOS_TELEFONIA": -2366.58,
+      "DESLOCAMENTO": -116348.07,
+      "DIVULGACAO": -392053.5,
       "ESCRITORIO": 0.0,
-      "HOSPEDAGEM": 0.0,
-      "OUTROS": -40170.0
+      "HOSPEDAGEM": -9088.55,
+      "OUTROS": 0.0
     }
   },
   "yearTotals": {
     "2023": 550622.14,
     "2024": 544474.04,
     "2025": 570876.44,
-    "2026": 274969.68
+    "2026": -382043.04
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 47160.98,
     "2025-11": 42100.5,
     "2025-12": 31756.23,
-    "2026-01": 48539.19,
-    "2026-02": 35458.24,
-    "2026-03": 37923.17,
-    "2026-04": 35573.28,
-    "2026-05": 51757.06,
-    "2026-06": 17338.73,
-    "2026-07": 1646.18,
-    "2026-08": 18152.34,
-    "2026-09": 2090.91,
-    "2026-10": 67857.61,
-    "2026-11": 57843.27,
+    "2026-01": -45008.49,
+    "2026-02": -18860.91,
+    "2026-03": -29708.74,
+    "2026-04": -21654.31,
+    "2026-05": -32451.71,
+    "2026-06": -19304.43,
+    "2026-07": 7313.66,
+    "2026-08": -7631.15,
+    "2026-09": 2815.74,
+    "2026-10": -64064.59,
+    "2026-11": -54277.81,
     "2026-12": -99210.3
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 1400805.5,
-    "percent": 72.17
+    "amountNet": 798898.5,
+    "percent": 62.22
   }
 }

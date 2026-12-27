@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74383,
-    "generatedAt": "2026-12-27T10:26:24.676459Z",
+    "generatedAt": "2026-12-27T10:45:13.940350Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,19 +15,19 @@
     "slug": "giacobo"
   },
   "mandateTotals": {
-    "amountNet": 1551320.88,
-    "amountGross": 1574365.29,
-    "amountAdjustments": -23044.41,
-    "recordsCount": 381,
+    "amountNet": 1395538.03,
+    "amountGross": 1609851.59,
+    "amountAdjustments": -214313.56,
+    "recordsCount": 418,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
       "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 310481.55,
-      "DIVULGACAO": 1173290.8,
+      "DESLOCAMENTO": 305126.28,
+      "DIVULGACAO": 1027777.1,
       "ESCRITORIO": 15991.6,
-      "HOSPEDAGEM": 51556.93,
+      "HOSPEDAGEM": 46643.05,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
@@ -35,7 +35,7 @@
       "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 333525.96,
+      "DESLOCAMENTO": 369012.26,
       "DIVULGACAO": 1173290.8,
       "ESCRITORIO": 15991.6,
       "HOSPEDAGEM": 51556.93,
@@ -46,10 +46,10 @@
       "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -23044.41,
-      "DIVULGACAO": 0.0,
+      "DESLOCAMENTO": -63885.98,
+      "DIVULGACAO": -145513.7,
       "ESCRITORIO": 0.0,
-      "HOSPEDAGEM": 0.0,
+      "HOSPEDAGEM": -4913.88,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 516901.71,
     "2024": 520609.0,
     "2025": 513810.17,
-    "2026": 0.0
+    "2026": -155782.85
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,11 +96,22 @@
     "2025-10": 39594.07,
     "2025-11": 57829.41,
     "2025-12": 40465.31,
+    "2026-01": -23545.6,
+    "2026-02": -24314.07,
+    "2026-03": -20258.69,
+    "2026-04": -54499.68,
+    "2026-05": -33164.81,
+    "2026-06": 0.0,
+    "2026-07": 0.0,
+    "2026-08": 0.0,
+    "2026-09": 0.0,
+    "2026-10": 0.0,
+    "2026-11": 0.0,
     "2026-12": 0.0
   },
   "topCategory": {
     "category": "DIVULGACAO",
-    "amountNet": 1173290.8,
-    "percent": 75.63
+    "amountNet": 1027777.1,
+    "percent": 73.65
   }
 }

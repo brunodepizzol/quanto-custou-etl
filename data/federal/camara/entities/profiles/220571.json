@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220571,
-    "generatedAt": "2026-12-27T10:26:24.824131Z",
+    "generatedAt": "2026-12-27T10:45:14.071917Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "daniel-agrobom"
   },
   "mandateTotals": {
-    "amountNet": 633567.58,
-    "amountGross": 633567.58,
-    "amountAdjustments": 0.0,
-    "recordsCount": 648,
+    "amountNet": 348457.62,
+    "amountGross": 491570.88,
+    "amountAdjustments": -143113.26,
+    "recordsCount": 650,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 135263.9,
+      "COMBUSTIVEL": 63018.26,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 2362.99,
+      "CORREIOS_TELEFONIA": -73.19,
       "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 147312.0,
-      "ESCRITORIO": 348628.69,
+      "DIVULGACAO": 97312.0,
+      "ESCRITORIO": 188200.55,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 135263.9,
+      "COMBUSTIVEL": 99141.08,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 2362.99,
+      "CORREIOS_TELEFONIA": 1203.18,
       "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 147312.0,
-      "ESCRITORIO": 348628.69,
+      "DIVULGACAO": 122312.0,
+      "ESCRITORIO": 268914.62,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -36122.82,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
+      "CORREIOS_TELEFONIA": -1276.37,
       "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "DIVULGACAO": -25000.0,
+      "ESCRITORIO": -80714.07,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 110982.79,
     "2024": 180468.25,
     "2025": 200119.84,
-    "2026": 141996.7
+    "2026": -143113.26
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 16885.66,
     "2025-11": 15400.13,
     "2025-12": 14688.17,
-    "2026-01": 15753.11,
-    "2026-02": 16580.46,
-    "2026-03": 17868.53,
-    "2026-04": 16680.33,
-    "2026-05": 17014.13,
-    "2026-06": 11654.42,
-    "2026-07": 12346.33,
-    "2026-08": 9162.94,
-    "2026-09": 9682.79,
-    "2026-10": 11121.78,
-    "2026-11": 4131.88,
+    "2026-01": -15753.11,
+    "2026-02": -16580.46,
+    "2026-03": -17868.53,
+    "2026-04": -16680.33,
+    "2026-05": -17014.13,
+    "2026-06": -11654.42,
+    "2026-07": -12346.33,
+    "2026-08": -9162.94,
+    "2026-09": -9682.79,
+    "2026-10": -11238.34,
+    "2026-11": -5131.88,
     "2026-12": 0.0
   },
   "topCategory": {
     "category": "ESCRITORIO",
-    "amountNet": 348628.69,
-    "percent": 55.03
+    "amountNet": 188200.55,
+    "percent": 54.01
   }
 }

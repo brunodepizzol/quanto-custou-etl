@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 66385,
-    "generatedAt": "2026-12-27T10:26:24.658870Z",
+    "generatedAt": "2026-12-27T10:45:13.923182Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "julio-arcoverde"
   },
   "mandateTotals": {
-    "amountNet": 1934777.02,
-    "amountGross": 2112111.76,
-    "amountAdjustments": -177334.74,
-    "recordsCount": 1158,
+    "amountNet": 1253818.1,
+    "amountGross": 1937815.0,
+    "amountAdjustments": -683996.9,
+    "recordsCount": 1326,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 149228.99,
+      "COMBUSTIVEL": 86294.61,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 845714.61,
-      "DIVULGACAO": 322108.7,
-      "ESCRITORIO": 617724.72,
+      "DESLOCAMENTO": 709060.81,
+      "DIVULGACAO": 103103.1,
+      "ESCRITORIO": 355359.58,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 151782.93,
+      "COMBUSTIVEL": 120315.74,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 1020495.41,
-      "DIVULGACAO": 322108.7,
-      "ESCRITORIO": 617724.72,
+      "DESLOCAMENTO": 1088786.63,
+      "DIVULGACAO": 241855.9,
+      "ESCRITORIO": 486856.73,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -2553.94,
+      "COMBUSTIVEL": -34021.13,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -174780.8,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "DESLOCAMENTO": -379725.82,
+      "DIVULGACAO": -138752.8,
+      "ESCRITORIO": -131497.15,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 553746.57,
     "2024": 553938.62,
     "2025": 478357.79,
-    "2026": 348734.04
+    "2026": -332224.88
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -97,21 +97,21 @@
     "2025-11": -3034.61,
     "2025-12": 0.0,
     "2026-01": 0.0,
-    "2026-02": 34613.69,
-    "2026-03": 39300.0,
-    "2026-04": 42752.91,
-    "2026-05": 40282.14,
-    "2026-06": 38362.3,
-    "2026-07": 33710.77,
-    "2026-08": 27706.25,
-    "2026-09": 14975.09,
-    "2026-10": 75393.26,
-    "2026-11": 4191.57,
+    "2026-02": -29377.77,
+    "2026-03": -22051.84,
+    "2026-04": -17388.63,
+    "2026-05": -19674.2,
+    "2026-06": -30434.15,
+    "2026-07": -24040.22,
+    "2026-08": -25176.74,
+    "2026-09": -16260.68,
+    "2026-10": -75393.26,
+    "2026-11": -69873.45,
     "2026-12": -2553.94
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
-    "amountNet": 845714.61,
-    "percent": 43.71
+    "amountNet": 709060.81,
+    "percent": 56.55
   }
 }

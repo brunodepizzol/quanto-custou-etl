@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 98057,
-    "generatedAt": "2026-12-27T10:26:24.686482Z",
+    "generatedAt": "2026-12-27T10:45:13.950382Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,41 +15,41 @@
     "slug": "lafayette-de-andrada"
   },
   "mandateTotals": {
-    "amountNet": 1701339.57,
-    "amountGross": 1888369.13,
-    "amountAdjustments": -187029.56,
-    "recordsCount": 1748,
+    "amountNet": 869028.54,
+    "amountGross": 1516525.19,
+    "amountAdjustments": -647496.65,
+    "recordsCount": 1813,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 180918.48,
+      "COMBUSTIVEL": 102053.2,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 53717.32,
-      "DESLOCAMENTO": 716752.37,
-      "DIVULGACAO": -1246.82,
-      "ESCRITORIO": 728825.02,
-      "HOSPEDAGEM": 22373.2,
+      "CORREIOS_TELEFONIA": 22395.6,
+      "DESLOCAMENTO": 471461.2,
+      "DIVULGACAO": -74086.82,
+      "ESCRITORIO": 345943.74,
+      "HOSPEDAGEM": 1261.62,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 180918.48,
+      "COMBUSTIVEL": 141485.84,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 53717.32,
-      "DESLOCAMENTO": 789281.93,
-      "DIVULGACAO": 113253.18,
-      "ESCRITORIO": 728825.02,
-      "HOSPEDAGEM": 22373.2,
+      "CORREIOS_TELEFONIA": 38501.58,
+      "DESLOCAMENTO": 710330.25,
+      "DIVULGACAO": 76833.18,
+      "ESCRITORIO": 537556.93,
+      "HOSPEDAGEM": 11817.41,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -39432.64,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -72529.56,
-      "DIVULGACAO": -114500.0,
-      "ESCRITORIO": 0.0,
-      "HOSPEDAGEM": 0.0,
+      "CORREIOS_TELEFONIA": -16105.98,
+      "DESLOCAMENTO": -238869.05,
+      "DIVULGACAO": -150920.0,
+      "ESCRITORIO": -191613.19,
+      "HOSPEDAGEM": -10555.79,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 431660.37,
     "2024": 473873.08,
     "2025": 478216.56,
-    "2026": 317589.56
+    "2026": -514721.47
   },
   "monthTotals": {
     "2023-01": 7184.92,
@@ -96,22 +96,22 @@
     "2025-10": 37860.22,
     "2025-11": 34243.45,
     "2025-12": 28245.57,
-    "2026-01": 32926.34,
-    "2026-02": 39334.11,
-    "2026-03": 38213.19,
-    "2026-04": 45320.99,
-    "2026-05": 35589.08,
-    "2026-06": 69764.65,
-    "2026-07": 45997.08,
-    "2026-08": 36169.52,
-    "2026-09": 33909.38,
-    "2026-10": 35502.46,
-    "2026-11": 24016.36,
+    "2026-01": -29562.39,
+    "2026-02": -39261.41,
+    "2026-03": -24499.13,
+    "2026-04": -42382.49,
+    "2026-05": -29330.71,
+    "2026-06": -65262.32,
+    "2026-07": -44191.75,
+    "2026-08": -34370.41,
+    "2026-09": -33909.38,
+    "2026-10": -32118.45,
+    "2026-11": -20679.43,
     "2026-12": -119153.6
   },
   "topCategory": {
-    "category": "ESCRITORIO",
-    "amountNet": 728825.02,
-    "percent": 42.84
+    "category": "DESLOCAMENTO",
+    "amountNet": 471461.2,
+    "percent": 54.25
   }
 }

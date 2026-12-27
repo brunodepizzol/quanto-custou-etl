@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204353,
-    "generatedAt": "2026-12-27T10:26:24.745692Z",
+    "generatedAt": "2026-12-27T10:45:14.011062Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,18 +15,18 @@
     "slug": "aline-gurgel"
   },
   "mandateTotals": {
-    "amountNet": 169945.0,
-    "amountGross": 169945.0,
-    "amountAdjustments": 0.0,
-    "recordsCount": 32,
+    "amountNet": -134867.79,
+    "amountGross": 52153.09,
+    "amountAdjustments": -187020.88,
+    "recordsCount": 65,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -240.01,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 76200.0,
-      "DIVULGACAO": 92000.0,
-      "ESCRITORIO": 1745.0,
+      "DESLOCAMENTO": -24242.78,
+      "DIVULGACAO": -92000.0,
+      "ESCRITORIO": -18385.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
@@ -35,44 +35,44 @@
       "COMBUSTIVEL": 0.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 76200.0,
-      "DIVULGACAO": 92000.0,
-      "ESCRITORIO": 1745.0,
+      "DESLOCAMENTO": 52153.09,
+      "DIVULGACAO": 0.0,
+      "ESCRITORIO": 0.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -240.01,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 0.0,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "DESLOCAMENTO": -76395.87,
+      "DIVULGACAO": -92000.0,
+      "ESCRITORIO": -18385.0,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
   },
   "yearTotals": {
-    "2026": 169945.0
+    "2026": -134867.79
   },
   "monthTotals": {
     "2026-01": 0.0,
     "2026-02": 0.0,
     "2026-03": 0.0,
-    "2026-04": 38700.0,
-    "2026-05": 38700.0,
-    "2026-06": 12700.0,
-    "2026-07": 380.0,
-    "2026-08": 13480.0,
-    "2026-09": 13285.0,
-    "2026-10": 52700.0,
-    "2026-11": 0.0,
+    "2026-04": -35977.84,
+    "2026-05": -24536.31,
+    "2026-06": 483.6,
+    "2026-07": -380.0,
+    "2026-08": 4414.49,
+    "2026-09": -9291.72,
+    "2026-10": -69340.0,
+    "2026-11": -240.01,
     "2026-12": 0.0
   },
   "topCategory": {
-    "category": "DIVULGACAO",
-    "amountNet": 92000.0,
-    "percent": 54.14
+    "category": "ALIMENTACAO",
+    "amountNet": 0.0,
+    "percent": -0.0
   }
 }

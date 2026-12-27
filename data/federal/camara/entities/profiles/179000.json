@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 179000,
-    "generatedAt": "2026-12-27T10:26:24.742422Z",
+    "generatedAt": "2026-12-27T10:45:14.007933Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,41 +15,41 @@
     "slug": "marcelo-álvaro-antônio"
   },
   "mandateTotals": {
-    "amountNet": 1825696.74,
-    "amountGross": 1919559.87,
-    "amountAdjustments": -93863.13,
-    "recordsCount": 2047,
+    "amountNet": 1089817.29,
+    "amountGross": 1594431.36,
+    "amountAdjustments": -504614.07,
+    "recordsCount": 2132,
     "byCategoryNet": {
-      "ALIMENTACAO": 17584.1,
-      "COMBUSTIVEL": 216561.84,
-      "CONSULTORIA_SERVICOS": 9000.0,
-      "CORREIOS_TELEFONIA": 33589.7,
-      "DESLOCAMENTO": 764982.15,
-      "DIVULGACAO": 393090.0,
-      "ESCRITORIO": 357949.61,
-      "HOSPEDAGEM": 32939.34,
+      "ALIMENTACAO": 10400.0,
+      "COMBUSTIVEL": 79857.02,
+      "CONSULTORIA_SERVICOS": -9000.0,
+      "CORREIOS_TELEFONIA": 19408.44,
+      "DESLOCAMENTO": 540061.16,
+      "DIVULGACAO": 251710.0,
+      "ESCRITORIO": 195351.41,
+      "HOSPEDAGEM": 2029.26,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
-      "ALIMENTACAO": 17584.1,
-      "COMBUSTIVEL": 219494.39,
-      "CONSULTORIA_SERVICOS": 9000.0,
-      "CORREIOS_TELEFONIA": 33589.7,
-      "DESLOCAMENTO": 854207.73,
-      "DIVULGACAO": 393090.0,
-      "ESCRITORIO": 359654.61,
-      "HOSPEDAGEM": 32939.34,
+      "ALIMENTACAO": 13992.05,
+      "COMBUSTIVEL": 151141.98,
+      "CONSULTORIA_SERVICOS": 0.0,
+      "CORREIOS_TELEFONIA": 26557.35,
+      "DESLOCAMENTO": 784310.17,
+      "DIVULGACAO": 322400.0,
+      "ESCRITORIO": 278545.51,
+      "HOSPEDAGEM": 17484.3,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -2932.55,
-      "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -89225.58,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": -1705.0,
-      "HOSPEDAGEM": 0.0,
+      "ALIMENTACAO": -3592.05,
+      "COMBUSTIVEL": -71284.96,
+      "CONSULTORIA_SERVICOS": -9000.0,
+      "CORREIOS_TELEFONIA": -7148.91,
+      "DESLOCAMENTO": -244249.01,
+      "DIVULGACAO": -70690.0,
+      "ESCRITORIO": -83194.1,
+      "HOSPEDAGEM": -15455.04,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 465248.09,
     "2024": 503066.25,
     "2025": 484771.67,
-    "2026": 372610.73
+    "2026": -363268.72
   },
   "monthTotals": {
     "2023-01": 2621.66,
@@ -96,22 +96,22 @@
     "2025-10": 40120.46,
     "2025-11": 32644.44,
     "2025-12": 22597.78,
-    "2026-01": 41936.73,
-    "2026-02": 31613.89,
-    "2026-03": 31658.96,
-    "2026-04": 33670.09,
-    "2026-05": 38004.3,
-    "2026-06": 36452.1,
-    "2026-07": 46894.44,
-    "2026-08": 22634.06,
-    "2026-09": 21416.89,
-    "2026-10": 46523.26,
-    "2026-11": 26443.56,
+    "2026-01": -38025.19,
+    "2026-02": -27361.16,
+    "2026-03": -31658.96,
+    "2026-04": -29971.14,
+    "2026-05": -33914.84,
+    "2026-06": -32917.74,
+    "2026-07": -46787.79,
+    "2026-08": -25282.26,
+    "2026-09": -21606.89,
+    "2026-10": -46639.82,
+    "2026-11": -24465.38,
     "2026-12": -4637.55
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
-    "amountNet": 764982.15,
-    "percent": 41.9
+    "amountNet": 540061.16,
+    "percent": 49.56
   }
 }

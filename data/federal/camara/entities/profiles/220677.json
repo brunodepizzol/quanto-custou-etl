@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220677,
-    "generatedAt": "2026-12-27T10:26:24.874934Z",
+    "generatedAt": "2026-12-27T10:45:14.107369Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,41 +15,41 @@
     "slug": "keniston-braga"
   },
   "mandateTotals": {
-    "amountNet": 2176381.32,
-    "amountGross": 2213777.22,
-    "amountAdjustments": -37395.9,
-    "recordsCount": 878,
+    "amountNet": 1161231.18,
+    "amountGross": 1786752.85,
+    "amountAdjustments": -625521.67,
+    "recordsCount": 948,
     "byCategoryNet": {
       "ALIMENTACAO": 905.79,
-      "COMBUSTIVEL": 116437.73,
+      "COMBUSTIVEL": 16090.71,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 22765.14,
-      "DESLOCAMENTO": 839007.93,
-      "DIVULGACAO": 1085108.93,
-      "ESCRITORIO": 78018.57,
-      "HOSPEDAGEM": 34137.23,
+      "CORREIOS_TELEFONIA": 16201.24,
+      "DESLOCAMENTO": 620147.31,
+      "DIVULGACAO": 466633.59,
+      "ESCRITORIO": 24373.57,
+      "HOSPEDAGEM": 16878.97,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 905.79,
-      "COMBUSTIVEL": 116437.73,
+      "COMBUSTIVEL": 66460.22,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 22765.14,
-      "DESLOCAMENTO": 875513.83,
-      "DIVULGACAO": 1085108.93,
-      "ESCRITORIO": 78908.57,
-      "HOSPEDAGEM": 34137.23,
+      "CORREIOS_TELEFONIA": 19658.03,
+      "DESLOCAMENTO": 826763.38,
+      "DIVULGACAO": 795371.26,
+      "ESCRITORIO": 52086.07,
+      "HOSPEDAGEM": 25508.1,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -50369.51,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -36505.9,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": -890.0,
-      "HOSPEDAGEM": 0.0,
+      "CORREIOS_TELEFONIA": -3456.79,
+      "DESLOCAMENTO": -206616.07,
+      "DIVULGACAO": -328737.67,
+      "ESCRITORIO": -27712.5,
+      "HOSPEDAGEM": -8629.13,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 537352.42,
     "2024": 565200.7,
     "2025": 556444.28,
-    "2026": 517383.92
+    "2026": -497766.22
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -96,22 +96,22 @@
     "2025-10": 49047.87,
     "2025-11": 36356.37,
     "2025-12": 40821.74,
-    "2026-01": 44002.07,
-    "2026-02": 42093.19,
-    "2026-03": 59470.11,
-    "2026-04": 74498.82,
-    "2026-05": 72994.78,
-    "2026-06": 29966.82,
-    "2026-07": 28663.79,
-    "2026-08": 28191.52,
-    "2026-09": 20623.12,
-    "2026-10": 91106.56,
-    "2026-11": 26663.14,
+    "2026-01": -36052.68,
+    "2026-02": -29768.96,
+    "2026-03": -47633.04,
+    "2026-04": -69791.3,
+    "2026-05": -71264.18,
+    "2026-06": -18613.93,
+    "2026-07": -3546.12,
+    "2026-08": -24071.51,
+    "2026-09": -20623.12,
+    "2026-10": -91848.24,
+    "2026-11": -83663.14,
     "2026-12": -890.0
   },
   "topCategory": {
-    "category": "DIVULGACAO",
-    "amountNet": 1085108.93,
-    "percent": 49.86
+    "category": "DESLOCAMENTO",
+    "amountNet": 620147.31,
+    "percent": 53.4
   }
 }

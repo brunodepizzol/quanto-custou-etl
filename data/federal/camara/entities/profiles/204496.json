@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204496,
-    "generatedAt": "2026-12-27T10:26:24.779100Z",
+    "generatedAt": "2026-12-27T10:45:14.037381Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,40 +15,40 @@
     "slug": "celso-sabino"
   },
   "mandateTotals": {
-    "amountNet": 632051.35,
-    "amountGross": 637457.05,
-    "amountAdjustments": -5405.7,
-    "recordsCount": 147,
+    "amountNet": -204356.93,
+    "amountGross": 347549.52,
+    "amountAdjustments": -551906.45,
+    "recordsCount": 208,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 6631.83,
+      "COMBUSTIVEL": 5754.95,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 309695.93,
-      "DIVULGACAO": 314422.0,
-      "ESCRITORIO": 184.99,
+      "DESLOCAMENTO": -158602.69,
+      "DIVULGACAO": -52722.0,
+      "ESCRITORIO": 96.21,
       "HOSPEDAGEM": 1116.6,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 6631.83,
+      "COMBUSTIVEL": 6193.39,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": 315101.63,
-      "DIVULGACAO": 314422.0,
-      "ESCRITORIO": 184.99,
+      "DESLOCAMENTO": 171748.93,
+      "DIVULGACAO": 168350.0,
+      "ESCRITORIO": 140.6,
       "HOSPEDAGEM": 1116.6,
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 0.0,
+      "COMBUSTIVEL": -438.44,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
-      "DESLOCAMENTO": -5405.7,
-      "DIVULGACAO": 0.0,
-      "ESCRITORIO": 0.0,
+      "DESLOCAMENTO": -330351.62,
+      "DIVULGACAO": -221072.0,
+      "ESCRITORIO": -44.39,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 261733.87,
     "2024": -1414.22,
     "2025": 0.0,
-    "2026": 371731.7
+    "2026": -464676.58
   },
   "monthTotals": {
     "2023-01": 20910.0,
@@ -96,22 +96,22 @@
     "2025-10": 0.0,
     "2025-11": 0.0,
     "2025-12": 0.0,
-    "2026-01": 30143.0,
-    "2026-02": 82957.81,
-    "2026-03": 30143.0,
-    "2026-04": 90487.89,
-    "2026-05": 7500.0,
-    "2026-06": 7500.0,
-    "2026-07": 45000.0,
-    "2026-08": 7500.0,
-    "2026-09": 7500.0,
-    "2026-10": 7500.0,
-    "2026-11": 55500.0,
+    "2026-01": -30143.0,
+    "2026-02": -80051.34,
+    "2026-03": -14398.81,
+    "2026-04": -82484.15,
+    "2026-05": 2820.37,
+    "2026-06": -3771.85,
+    "2026-07": -37547.11,
+    "2026-08": -2488.55,
+    "2026-09": -7500.0,
+    "2026-10": -5255.11,
+    "2026-11": -203857.03,
     "2026-12": 0.0
   },
   "topCategory": {
-    "category": "DIVULGACAO",
-    "amountNet": 314422.0,
-    "percent": 49.75
+    "category": "COMBUSTIVEL",
+    "amountNet": 5754.95,
+    "percent": -2.82
   }
 }
