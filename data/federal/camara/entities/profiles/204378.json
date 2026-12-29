@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204378,
-    "generatedAt": "2026-12-28T11:43:47.931089Z",
+    "generatedAt": "2026-12-29T11:12:44.535352Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "coronel-chrisóstomo"
   },
   "mandateTotals": {
-    "amountNet": 1481227.17,
+    "amountNet": 1478315.61,
     "amountGross": 1738115.76,
-    "amountAdjustments": -256888.59,
-    "recordsCount": 1397,
+    "amountAdjustments": -259800.15,
+    "recordsCount": 1405,
     "byCategoryNet": {
       "ALIMENTACAO": 3877.28,
-      "COMBUSTIVEL": 53975.35,
+      "COMBUSTIVEL": 51063.79,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2206.91,
       "DESLOCAMENTO": 624532.45,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -577.32,
-      "COMBUSTIVEL": -22277.74,
+      "COMBUSTIVEL": -25189.3,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -1276.37,
       "DESLOCAMENTO": -61282.96,
@@ -57,7 +57,7 @@
     "2023": 512161.11,
     "2024": 571503.23,
     "2025": 577240.35,
-    "2026": -179677.52
+    "2026": -182589.08
   },
   "monthTotals": {
     "2023-01": 117.9,
@@ -107,11 +107,11 @@
     "2026-09": 6636.0,
     "2026-10": 2396.42,
     "2026-11": 0.0,
-    "2026-12": 0.0
+    "2026-12": -2911.56
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 624532.45,
-    "percent": 42.16
+    "percent": 42.25
   }
 }

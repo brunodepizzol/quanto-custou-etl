@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204351,
-    "generatedAt": "2026-12-28T11:43:47.928556Z",
+    "generatedAt": "2026-12-29T11:12:44.530637Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "dr-luiz-ovando"
   },
   "mandateTotals": {
-    "amountNet": 1317855.45,
+    "amountNet": 1316301.57,
     "amountGross": 1660029.42,
-    "amountAdjustments": -342173.97,
-    "recordsCount": 2351,
+    "amountAdjustments": -343727.85,
+    "recordsCount": 2358,
     "byCategoryNet": {
       "ALIMENTACAO": 1178.88,
-      "COMBUSTIVEL": 133081.48,
+      "COMBUSTIVEL": 131527.6,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 755.81,
       "DESLOCAMENTO": 512384.42,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -946.8,
-      "COMBUSTIVEL": -42473.35,
+      "COMBUSTIVEL": -44027.23,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -5777.24,
       "DESLOCAMENTO": -81181.92,
@@ -57,7 +57,7 @@
     "2023": 528035.59,
     "2024": 523597.42,
     "2025": 529496.54,
-    "2026": -263274.1
+    "2026": -264827.98
   },
   "monthTotals": {
     "2023-01": 11849.06,
@@ -107,11 +107,11 @@
     "2026-09": -15581.35,
     "2026-10": -47523.39,
     "2026-11": -25039.18,
-    "2026-12": -1847.91
+    "2026-12": -3401.79
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 512384.42,
-    "percent": 38.88
+    "percent": 38.93
   }
 }

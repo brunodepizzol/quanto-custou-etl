@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 98615,
-    "generatedAt": "2026-12-28T11:43:47.903071Z",
+    "generatedAt": "2026-12-29T11:12:44.483092Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "ismael"
   },
   "mandateTotals": {
-    "amountNet": 1135714.83,
+    "amountNet": 1135274.22,
     "amountGross": 1499209.79,
-    "amountAdjustments": -363494.96,
-    "recordsCount": 2058,
+    "amountAdjustments": -363935.57,
+    "recordsCount": 2060,
     "byCategoryNet": {
       "ALIMENTACAO": 1369.67,
-      "COMBUSTIVEL": 131748.11,
+      "COMBUSTIVEL": 131307.5,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 2561.08,
       "DESLOCAMENTO": 601285.46,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -71028.24,
+      "COMBUSTIVEL": -71468.85,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -152141.39,
@@ -57,7 +57,7 @@
     "2023": 349801.52,
     "2024": 497468.23,
     "2025": 516847.21,
-    "2026": -228402.13
+    "2026": -228842.74
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -24194.13,
     "2026-10": -17696.38,
     "2026-11": -2608.29,
-    "2026-12": -8633.64
+    "2026-12": -9074.25
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 601285.46,
-    "percent": 52.94
+    "percent": 52.96
   }
 }

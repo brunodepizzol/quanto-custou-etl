@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 92102,
-    "generatedAt": "2026-12-28T11:43:47.902170Z",
+    "generatedAt": "2026-12-29T11:12:44.481412Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "leur-lomanto-júnior"
   },
   "mandateTotals": {
-    "amountNet": 1173909.82,
+    "amountNet": 1173471.98,
     "amountGross": 1656080.15,
-    "amountAdjustments": -482170.33,
-    "recordsCount": 932,
+    "amountAdjustments": -482608.17,
+    "recordsCount": 934,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 50922.18,
+      "COMBUSTIVEL": 50484.34,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 1393.39,
       "DESLOCAMENTO": 686627.27,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -43123.28,
+      "COMBUSTIVEL": -43561.12,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -6009.53,
       "DESLOCAMENTO": -195829.81,
@@ -57,7 +57,7 @@
     "2023": 508014.31,
     "2024": 510210.47,
     "2025": 526547.79,
-    "2026": -370862.75
+    "2026": -371300.59
   },
   "monthTotals": {
     "2023-01": 26713.98,
@@ -107,11 +107,11 @@
     "2026-09": -18730.88,
     "2026-10": -46054.43,
     "2026-11": -52698.58,
-    "2026-12": -21893.57
+    "2026-12": -22331.41
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 686627.27,
-    "percent": 58.49
+    "percent": 58.51
   }
 }

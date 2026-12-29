@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160545,
-    "generatedAt": "2026-12-28T11:43:47.912336Z",
+    "generatedAt": "2026-12-29T11:12:44.500065Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,10 +15,10 @@
     "slug": "alexandre-leite"
   },
   "mandateTotals": {
-    "amountNet": 542923.33,
+    "amountNet": 532923.33,
     "amountGross": 664588.51,
-    "amountAdjustments": -121665.18,
-    "recordsCount": 784,
+    "amountAdjustments": -131665.18,
+    "recordsCount": 785,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
       "COMBUSTIVEL": 43134.4,
@@ -26,7 +26,7 @@
       "CORREIOS_TELEFONIA": 12248.07,
       "DESLOCAMENTO": 172927.63,
       "DIVULGACAO": 340.0,
-      "ESCRITORIO": 314273.23,
+      "ESCRITORIO": 304273.23,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     },
@@ -48,7 +48,7 @@
       "CORREIOS_TELEFONIA": -7125.76,
       "DESLOCAMENTO": -67532.89,
       "DIVULGACAO": 0.0,
-      "ESCRITORIO": -40618.5,
+      "ESCRITORIO": -50618.5,
       "HOSPEDAGEM": 0.0,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 333112.43,
     "2024": 240083.55,
     "2025": 38754.98,
-    "2026": -69027.63
+    "2026": -79027.63
   },
   "monthTotals": {
     "2023-01": 826.7,
@@ -107,11 +107,11 @@
     "2026-09": -17189.33,
     "2026-10": -23628.27,
     "2026-11": -16234.9,
-    "2026-12": 0.0
+    "2026-12": -10000.0
   },
   "topCategory": {
     "category": "ESCRITORIO",
-    "amountNet": 314273.23,
-    "percent": 57.89
+    "amountNet": 304273.23,
+    "percent": 57.1
   }
 }

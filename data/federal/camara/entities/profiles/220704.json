@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220704,
-    "generatedAt": "2026-12-28T11:43:47.974732Z",
+    "generatedAt": "2026-12-29T11:12:44.620591Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,19 +15,19 @@
     "slug": "carol-dartora"
   },
   "mandateTotals": {
-    "amountNet": 1124853.2,
+    "amountNet": 1099318.52,
     "amountGross": 1556704.37,
-    "amountAdjustments": -431851.17,
-    "recordsCount": 3069,
+    "amountAdjustments": -457385.85,
+    "recordsCount": 3110,
     "byCategoryNet": {
       "ALIMENTACAO": -719.03,
-      "COMBUSTIVEL": 21861.44,
+      "COMBUSTIVEL": 21523.44,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -4180.79,
-      "DESLOCAMENTO": 520087.88,
-      "DIVULGACAO": 317202.9,
-      "ESCRITORIO": 268386.94,
-      "HOSPEDAGEM": 2213.86,
+      "DESLOCAMENTO": 509779.88,
+      "DIVULGACAO": 307202.9,
+      "ESCRITORIO": 266074.87,
+      "HOSPEDAGEM": -362.75,
       "OUTROS": 0.0
     },
     "byCategoryGross": {
@@ -43,13 +43,13 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -2313.36,
-      "COMBUSTIVEL": -27738.57,
+      "COMBUSTIVEL": -28076.57,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -5260.38,
-      "DESLOCAMENTO": -118994.7,
-      "DIVULGACAO": -82187.1,
-      "ESCRITORIO": -159368.53,
-      "HOSPEDAGEM": -35988.53,
+      "DESLOCAMENTO": -129302.7,
+      "DIVULGACAO": -92187.1,
+      "ESCRITORIO": -161680.6,
+      "HOSPEDAGEM": -38565.14,
       "OUTROS": 0.0
     }
   },
@@ -57,7 +57,7 @@
     "2023": 470323.29,
     "2024": 455542.21,
     "2025": 516511.67,
-    "2026": -317523.97
+    "2026": -343058.65
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -1485.0,
     "2026-10": -34537.86,
     "2026-11": -23137.25,
-    "2026-12": -9035.44
+    "2026-12": -34570.12
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
-    "amountNet": 520087.88,
-    "percent": 46.24
+    "amountNet": 509779.88,
+    "percent": 46.37
   }
 }

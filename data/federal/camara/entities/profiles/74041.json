@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74041,
-    "generatedAt": "2026-12-28T11:43:47.893496Z",
+    "generatedAt": "2026-12-29T11:12:44.466002Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "luiz-couto"
   },
   "mandateTotals": {
-    "amountNet": 1329198.63,
+    "amountNet": 1328960.38,
     "amountGross": 1877577.51,
-    "amountAdjustments": -548378.88,
-    "recordsCount": 1771,
+    "amountAdjustments": -548617.13,
+    "recordsCount": 1772,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 159905.32,
+      "COMBUSTIVEL": 159667.07,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 14929.73,
       "DESLOCAMENTO": 757912.35,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -97679.22,
+      "COMBUSTIVEL": -97917.47,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -6941.41,
       "DESLOCAMENTO": -224520.71,
@@ -57,7 +57,7 @@
     "2023": 545800.94,
     "2024": 571978.62,
     "2025": 571933.13,
-    "2026": -360514.06
+    "2026": -360752.31
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -29081.4,
     "2026-10": -59181.61,
     "2026-11": -32168.67,
-    "2026-12": -1115.88
+    "2026-12": -1354.13
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 757912.35,
-    "percent": 57.02
+    "percent": 57.03
   }
 }

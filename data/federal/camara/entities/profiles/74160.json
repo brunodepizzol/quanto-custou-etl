@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74160,
-    "generatedAt": "2026-12-28T11:43:47.895795Z",
+    "generatedAt": "2026-12-29T11:12:44.470170Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,18 +15,18 @@
     "slug": "patrus-ananias"
   },
   "mandateTotals": {
-    "amountNet": 1046771.53,
+    "amountNet": 1046131.53,
     "amountGross": 1428315.25,
-    "amountAdjustments": -381543.72,
-    "recordsCount": 4806,
+    "amountAdjustments": -382183.72,
+    "recordsCount": 4808,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 109487.65,
+      "COMBUSTIVEL": 109237.65,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 8308.12,
       "DESLOCAMENTO": 219448.07,
       "DIVULGACAO": 312092.48,
-      "ESCRITORIO": 332838.14,
+      "ESCRITORIO": 332448.14,
       "HOSPEDAGEM": 47820.26,
       "OUTROS": 16776.81
     },
@@ -43,12 +43,12 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -70373.64,
+      "COMBUSTIVEL": -70623.64,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -5940.4,
       "DESLOCAMENTO": -33914.77,
       "DIVULGACAO": -98912.75,
-      "ESCRITORIO": -149629.45,
+      "ESCRITORIO": -150019.45,
       "HOSPEDAGEM": -22772.71,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 409247.87,
     "2024": 459089.19,
     "2025": 501397.52,
-    "2026": -322963.05
+    "2026": -323603.05
   },
   "monthTotals": {
     "2023-01": 8044.28,
@@ -107,11 +107,11 @@
     "2026-09": -12257.99,
     "2026-10": -14744.99,
     "2026-11": -31265.47,
-    "2026-12": -550.0
+    "2026-12": -1190.0
   },
   "topCategory": {
     "category": "ESCRITORIO",
-    "amountNet": 332838.14,
-    "percent": 31.8
+    "amountNet": 332448.14,
+    "percent": 31.78
   }
 }

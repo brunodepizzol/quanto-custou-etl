@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74295,
-    "generatedAt": "2026-12-28T11:43:47.897161Z",
+    "generatedAt": "2026-12-29T11:12:44.472479Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "inácio-arruda"
   },
   "mandateTotals": {
-    "amountNet": 80185.74,
+    "amountNet": 79935.74,
     "amountGross": 118423.97,
-    "amountAdjustments": -38238.23,
-    "recordsCount": 232,
+    "amountAdjustments": -38488.23,
+    "recordsCount": 233,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -14078.34,
+      "COMBUSTIVEL": -14328.34,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 108514.27,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -14078.34,
+      "COMBUSTIVEL": -14328.34,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -9909.7,
@@ -54,7 +54,7 @@
     }
   },
   "yearTotals": {
-    "2026": 80185.74
+    "2026": 79935.74
   },
   "monthTotals": {
     "2026-01": 0.0,
@@ -68,11 +68,11 @@
     "2026-09": 18539.68,
     "2026-10": 1238.29,
     "2026-11": -5269.99,
-    "2026-12": -270.0
+    "2026-12": -520.0
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 108514.27,
-    "percent": 135.33
+    "percent": 135.75
   }
 }

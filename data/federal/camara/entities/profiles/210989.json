@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 210989,
-    "generatedAt": "2026-12-28T11:43:47.948403Z",
+    "generatedAt": "2026-12-29T11:12:44.567996Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "bruno-farias"
   },
   "mandateTotals": {
-    "amountNet": 1101094.61,
+    "amountNet": 1100673.42,
     "amountGross": 1584167.47,
-    "amountAdjustments": -483072.86,
-    "recordsCount": 2405,
+    "amountAdjustments": -483494.05,
+    "recordsCount": 2406,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 141328.48,
+      "COMBUSTIVEL": 140907.29,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4703.73,
       "DESLOCAMENTO": 612102.69,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -74574.6,
+      "COMBUSTIVEL": -74995.79,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -934.4,
       "DESLOCAMENTO": -201280.17,
@@ -57,7 +57,7 @@
     "2023": 477266.77,
     "2024": 525677.96,
     "2025": 507078.18,
-    "2026": -408928.3
+    "2026": -409349.49
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -25381.39,
     "2026-10": -37079.73,
     "2026-11": -9381.24,
-    "2026-12": 0.0
+    "2026-12": -421.19
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 612102.69,
-    "percent": 55.59
+    "percent": 55.61
   }
 }

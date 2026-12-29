@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204388,
-    "generatedAt": "2026-12-28T11:43:47.931600Z",
+    "generatedAt": "2026-12-29T11:12:44.536237Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,18 +15,18 @@
     "slug": "bibo-nunes"
   },
   "mandateTotals": {
-    "amountNet": 1142243.32,
+    "amountNet": 1140284.64,
     "amountGross": 1921337.04,
-    "amountAdjustments": -779093.72,
-    "recordsCount": 3568,
+    "amountAdjustments": -781052.4,
+    "recordsCount": 3572,
     "byCategoryNet": {
       "ALIMENTACAO": 34192.76,
-      "COMBUSTIVEL": 97882.38,
+      "COMBUSTIVEL": 97123.7,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -1218.51,
       "DESLOCAMENTO": 447178.09,
       "DIVULGACAO": 326121.08,
-      "ESCRITORIO": 223940.28,
+      "ESCRITORIO": 222740.28,
       "HOSPEDAGEM": 14147.24,
       "OUTROS": 0.0
     },
@@ -43,12 +43,12 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -14581.0,
-      "COMBUSTIVEL": -59642.76,
+      "COMBUSTIVEL": -60401.44,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -5219.4,
       "DESLOCAMENTO": -378299.1,
       "DIVULGACAO": -168583.21,
-      "ESCRITORIO": -141196.92,
+      "ESCRITORIO": -142396.92,
       "HOSPEDAGEM": -11571.33,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 564358.03,
     "2024": 560587.54,
     "2025": 560476.5,
-    "2026": -543178.75
+    "2026": -545137.43
   },
   "monthTotals": {
     "2023-01": 18617.9,
@@ -107,11 +107,11 @@
     "2026-09": -23652.97,
     "2026-10": -34001.03,
     "2026-11": -24652.53,
-    "2026-12": -86534.47
+    "2026-12": -88493.15
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 447178.09,
-    "percent": 39.15
+    "percent": 39.22
   }
 }
