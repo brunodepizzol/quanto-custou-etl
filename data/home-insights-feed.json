@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T11:13:20.871296Z",
+    "generatedAt": "2026-12-30T10:53:26.720134Z",
     "schemaVersion": "1.0.0"
   },
   "items": [
@@ -16,17 +16,17 @@
       "enabled": true,
       "priority": 100,
       "weight": 1.0,
-      "generatedAt": "2026-12-29T11:12:44.034844Z",
-      "freshUntil": "2026-12-30T11:12:44.034844Z",
+      "generatedAt": "2026-12-30T10:52:39.671749Z",
+      "freshUntil": "2026-12-31T10:52:39.671749Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 538930893.39,
+        "amount": 538055415.02,
         "currency": "BRL"
       },
       "tags": [
         "Dados federais"
       ],
-      "referenceDate": "784711 lançamentos no período",
+      "referenceDate": "785049 lançamentos no período",
       "variationText": "Base: 543 • Com gasto: 539 • Sem gasto: 4",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
@@ -47,8 +47,8 @@
       "enabled": true,
       "priority": 95,
       "weight": 0.95,
-      "generatedAt": "2026-12-29T11:12:44.034844Z",
-      "freshUntil": "2026-12-30T11:12:44.034844Z",
+      "generatedAt": "2026-12-30T10:52:39.671749Z",
+      "freshUntil": "2026-12-31T10:52:39.671749Z",
       "qualityScore": 1.0,
       "entity": {
         "id": 204495,
@@ -83,19 +83,19 @@
       "enabled": true,
       "priority": 92,
       "weight": 0.9,
-      "generatedAt": "2026-12-29T11:12:44.034844Z",
-      "freshUntil": "2026-12-30T11:12:44.034844Z",
+      "generatedAt": "2026-12-30T10:52:39.671749Z",
+      "freshUntil": "2026-12-31T10:52:39.671749Z",
       "qualityScore": 1.0,
       "left": {
-        "amount": 16205419.0,
+        "amount": 16202927.24,
         "currency": "BRL"
       },
       "right": {
-        "amount": 538930893.39,
+        "amount": 538055415.02,
         "currency": "BRL"
       },
       "delta": {
-        "amount": -522725474.39,
+        "amount": -521852487.78,
         "percent": 3.01,
         "direction": "up"
       },
@@ -103,7 +103,7 @@
         "Top 10 deputados"
       ],
       "referenceDate": "539 deputados com gasto no período",
-      "variationText": "Montante Top 10: R$ 16.205.419,00",
+      "variationText": "Montante Top 10: R$ 16.202.927,24",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -123,17 +123,17 @@
       "enabled": true,
       "priority": 90,
       "weight": 0.88,
-      "generatedAt": "2026-12-29T11:12:44.034844Z",
-      "freshUntil": "2026-12-30T11:12:44.034844Z",
+      "generatedAt": "2026-12-30T10:52:39.671749Z",
+      "freshUntil": "2026-12-31T10:52:39.671749Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": -1773.93,
+        "amount": -525.03,
         "currency": "BRL"
       },
       "tags": [
         "Movimento do dia"
       ],
-      "referenceDate": "2026-12-27",
+      "referenceDate": "2026-12-29",
       "variationText": "Base: 543 • Com gasto: 539",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
@@ -149,28 +149,28 @@
       "period": "day",
       "tag": "MAIOR GASTO DO DIA",
       "title": "Maior gasto no dia mais recente",
-      "context": "Maior despesa líquida no dia 27/12/2026.",
+      "context": "Maior despesa líquida no dia 29/12/2026.",
       "source": "Nível federal • Deputados federais",
       "enabled": true,
       "priority": 89,
       "weight": 0.86,
-      "generatedAt": "2026-12-29T11:12:44.034844Z",
-      "freshUntil": "2026-12-30T11:12:44.034844Z",
+      "generatedAt": "2026-12-30T10:52:39.671749Z",
+      "freshUntil": "2026-12-31T10:52:39.671749Z",
       "qualityScore": 1.0,
       "entity": {
-        "id": 204351,
-        "name": "Dr. Luiz Ovando",
+        "id": 178831,
+        "name": "André Abdon",
         "party": "PP",
-        "stateCode": "MS",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/204351.jpg",
-        "subtitle": "Deputado federal • PP/MS"
+        "stateCode": "AP",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/178831.jpg",
+        "subtitle": "Deputado federal • PP/AP"
       },
       "value": {
-        "amount": -189.2,
+        "amount": -240.03,
         "currency": "BRL"
       },
-      "referenceDate": "2026-12-27",
-      "variationText": "Fornecedor: POSTO LIBERDADE LOCATELLI LTDA.",
+      "referenceDate": "2026-12-29",
+      "variationText": "Fornecedor: AUTOMOTO - AUTOMOVEIS DO AMAPA LTDA",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -190,27 +190,27 @@
       "enabled": true,
       "priority": 85,
       "weight": 0.82,
-      "generatedAt": "2026-12-29T11:12:44.034844Z",
-      "freshUntil": "2026-12-30T11:12:44.034844Z",
+      "generatedAt": "2026-12-30T10:52:39.671749Z",
+      "freshUntil": "2026-12-31T10:52:39.671749Z",
       "qualityScore": 1.0,
       "left": {
-        "amount": -1773.93,
+        "amount": -525.03,
         "currency": "BRL"
       },
       "right": {
-        "amount": -2775.95,
+        "amount": -74795.17,
         "currency": "BRL"
       },
       "delta": {
-        "amount": 1002.02,
+        "amount": 74270.14,
         "percent": 0.0,
         "direction": "up"
       },
       "tags": [
         "Variação diária"
       ],
-      "referenceDate": "2026-12-27",
-      "variationText": "Dia anterior: R$ -2.775,95",
+      "referenceDate": "2026-12-29",
+      "variationText": "Dia anterior: R$ -74.795,17",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -230,18 +230,18 @@
       "enabled": true,
       "priority": 82,
       "weight": 0.78,
-      "generatedAt": "2026-12-29T11:12:44.034844Z",
-      "freshUntil": "2026-12-30T11:12:44.034844Z",
+      "generatedAt": "2026-12-30T10:52:39.671749Z",
+      "freshUntil": "2026-12-31T10:52:39.671749Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 236768762.82,
+        "amount": 236662583.86,
         "currency": "BRL"
       },
       "tags": [
         "DESLOCAMENTO"
       ],
       "referenceDate": "Participação no total do mandato",
-      "variationText": "Participação: 43,9%",
+      "variationText": "Participação: 44,0%",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -261,11 +261,11 @@
       "enabled": true,
       "priority": 80,
       "weight": 0.76,
-      "generatedAt": "2026-12-29T11:12:44.034844Z",
-      "freshUntil": "2026-12-30T11:12:44.034844Z",
+      "generatedAt": "2026-12-30T10:52:39.671749Z",
+      "freshUntil": "2026-12-31T10:52:39.671749Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 66415344.62,
+        "amount": 66352806.12,
         "currency": "BRL"
       },
       "tags": [
@@ -292,18 +292,18 @@
       "enabled": true,
       "priority": 78,
       "weight": 0.72,
-      "generatedAt": "2026-12-29T11:12:44.034844Z",
-      "freshUntil": "2026-12-30T11:12:44.034844Z",
+      "generatedAt": "2026-12-30T10:52:39.671749Z",
+      "freshUntil": "2026-12-31T10:52:39.671749Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 999871.79,
+        "amount": 998247.52,
         "currency": "BRL"
       },
       "tags": [
         "Média por agente"
       ],
       "referenceDate": "539 deputados com gasto no período",
-      "variationText": "Montante: R$ 538.930.893,39",
+      "variationText": "Montante: R$ 538.055.415,02",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -323,27 +323,27 @@
       "enabled": true,
       "priority": 74,
       "weight": 0.68,
-      "generatedAt": "2026-12-29T11:12:44.034844Z",
-      "freshUntil": "2026-12-30T11:12:44.034844Z",
+      "generatedAt": "2026-12-30T10:52:39.671749Z",
+      "freshUntil": "2026-12-31T10:52:39.671749Z",
       "qualityScore": 1.0,
       "left": {
-        "amount": -189.2,
+        "amount": -240.03,
         "currency": "BRL"
       },
       "right": {
-        "amount": -1773.93,
+        "amount": -525.03,
         "currency": "BRL"
       },
       "delta": {
-        "amount": 1584.73,
+        "amount": 285.0,
         "percent": 0.0,
         "direction": "up"
       },
       "tags": [
         "Peso do maior gasto no dia"
       ],
-      "referenceDate": "2026-12-27",
-      "variationText": "Valor líder: R$ -189,20",
+      "referenceDate": "2026-12-29",
+      "variationText": "Valor líder: R$ -240,03",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -363,51 +363,51 @@
       "enabled": true,
       "priority": 72,
       "weight": 0.66,
-      "generatedAt": "2026-12-29T11:12:44.034844Z",
-      "freshUntil": "2026-12-30T11:12:44.034844Z",
+      "generatedAt": "2026-12-30T10:52:39.671749Z",
+      "freshUntil": "2026-12-31T10:52:39.671749Z",
       "qualityScore": 1.0,
       "tags": [
         "Totais diários"
       ],
       "series": [
         {
-          "date": "2026-12-21",
-          "amount": -149487.66,
-          "currency": "BRL"
-        },
-        {
-          "date": "2026-12-22",
-          "amount": -38327.3,
-          "currency": "BRL"
-        },
-        {
           "date": "2026-12-23",
-          "amount": -66444.07,
+          "amount": -75177.59,
           "currency": "BRL"
         },
         {
           "date": "2026-12-24",
-          "amount": -7225.2,
+          "amount": -8378.11,
           "currency": "BRL"
         },
         {
           "date": "2026-12-25",
-          "amount": -579.96,
+          "amount": -911.56,
           "currency": "BRL"
         },
         {
           "date": "2026-12-26",
-          "amount": -2775.95,
+          "amount": -4601.95,
           "currency": "BRL"
         },
         {
           "date": "2026-12-27",
-          "amount": -1773.93,
+          "amount": -2080.43,
+          "currency": "BRL"
+        },
+        {
+          "date": "2026-12-28",
+          "amount": -74795.17,
+          "currency": "BRL"
+        },
+        {
+          "date": "2026-12-29",
+          "amount": -525.03,
           "currency": "BRL"
         }
       ],
-      "referenceDate": "2026-12-27",
-      "variationText": "Janela 7d: R$ -266.614,07",
+      "referenceDate": "2026-12-29",
+      "variationText": "Janela 7d: R$ -166.469,84",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
