@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 141450,
-    "generatedAt": "2026-12-29T11:12:44.490356Z",
+    "generatedAt": "2026-12-30T10:52:39.959533Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "hugo-leal"
   },
   "mandateTotals": {
-    "amountNet": 591650.78,
+    "amountNet": 591390.73,
     "amountGross": 1054295.11,
-    "amountAdjustments": -462644.33,
-    "recordsCount": 1834,
+    "amountAdjustments": -462904.38,
+    "recordsCount": 1835,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 27407.68,
+      "COMBUSTIVEL": 27147.63,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 24439.32,
       "DESLOCAMENTO": 392088.81,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -76440.69,
+      "COMBUSTIVEL": -76700.74,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -14004.43,
       "DESLOCAMENTO": -158053.34,
@@ -57,7 +57,7 @@
     "2023": 127405.12,
     "2024": 268036.14,
     "2025": 472778.19,
-    "2026": -276568.67
+    "2026": -276828.72
   },
   "monthTotals": {
     "2023-01": 3049.11,
@@ -107,11 +107,11 @@
     "2026-09": -25084.96,
     "2026-10": -30773.03,
     "2026-11": -14578.24,
-    "2026-12": -1375.46
+    "2026-12": -1635.51
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 392088.81,
-    "percent": 66.27
+    "percent": 66.3
   }
 }

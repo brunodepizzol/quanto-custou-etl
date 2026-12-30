@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220700,
-    "generatedAt": "2026-12-29T11:12:44.619295Z",
+    "generatedAt": "2026-12-30T10:52:40.092041Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,15 +15,15 @@
     "slug": "florentino-neto"
   },
   "mandateTotals": {
-    "amountNet": 1181174.98,
+    "amountNet": 1181066.08,
     "amountGross": 1641849.06,
-    "amountAdjustments": -460674.08,
-    "recordsCount": 699,
+    "amountAdjustments": -460782.98,
+    "recordsCount": 700,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
       "COMBUSTIVEL": -33391.33,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": -1645.85,
+      "CORREIOS_TELEFONIA": -1754.75,
       "DESLOCAMENTO": 822689.94,
       "DIVULGACAO": 248600.0,
       "ESCRITORIO": 144233.42,
@@ -45,7 +45,7 @@
       "ALIMENTACAO": 0.0,
       "COMBUSTIVEL": -78721.17,
       "CONSULTORIA_SERVICOS": 0.0,
-      "CORREIOS_TELEFONIA": -4219.09,
+      "CORREIOS_TELEFONIA": -4327.99,
       "DESLOCAMENTO": -178446.4,
       "DIVULGACAO": -169500.0,
       "ESCRITORIO": -29787.42,
@@ -57,7 +57,7 @@
     "2023": 508531.67,
     "2024": 468693.95,
     "2025": 536562.78,
-    "2026": -332613.42
+    "2026": -332722.32
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -23533.85,
     "2026-10": -12824.73,
     "2026-11": -155101.7,
-    "2026-12": 0.0
+    "2026-12": -108.9
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 822689.94,
-    "percent": 69.65
+    "percent": 69.66
   }
 }

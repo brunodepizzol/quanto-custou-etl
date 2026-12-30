@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204460,
-    "generatedAt": "2026-12-29T11:12:44.547083Z",
+    "generatedAt": "2026-12-30T10:52:40.016492Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "carlos-jordy"
   },
   "mandateTotals": {
-    "amountNet": 937377.03,
+    "amountNet": 937027.03,
     "amountGross": 1379119.41,
-    "amountAdjustments": -441742.38,
-    "recordsCount": 1688,
+    "amountAdjustments": -442092.38,
+    "recordsCount": 1690,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 50127.19,
+      "COMBUSTIVEL": 49777.19,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 3116.34,
       "DESLOCAMENTO": 506313.54,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -69826.25,
+      "COMBUSTIVEL": -70176.25,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -6569.22,
       "DESLOCAMENTO": -150599.49,
@@ -57,7 +57,7 @@
     "2023": 475307.83,
     "2024": 294885.3,
     "2025": 521124.63,
-    "2026": -353940.73
+    "2026": -354290.73
   },
   "monthTotals": {
     "2023-01": 553.65,
@@ -107,11 +107,11 @@
     "2026-09": -12763.54,
     "2026-10": -33491.76,
     "2026-11": -33894.12,
-    "2026-12": -9933.87
+    "2026-12": -10283.87
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 506313.54,
-    "percent": 54.01
+    "percent": 54.03
   }
 }

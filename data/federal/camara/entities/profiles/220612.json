@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220612,
-    "generatedAt": "2026-12-29T11:12:44.592951Z",
+    "generatedAt": "2026-12-30T10:52:40.065876Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "bebeto"
   },
   "mandateTotals": {
-    "amountNet": 1041685.89,
+    "amountNet": 1040675.35,
     "amountGross": 1538590.76,
-    "amountAdjustments": -496904.87,
-    "recordsCount": 1134,
+    "amountAdjustments": -497915.41,
+    "recordsCount": 1138,
     "byCategoryNet": {
       "ALIMENTACAO": 814.06,
-      "COMBUSTIVEL": 60413.54,
+      "COMBUSTIVEL": 59403.0,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 1391.66,
       "DESLOCAMENTO": 441710.58,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -52539.81,
+      "COMBUSTIVEL": -53550.35,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -2262.13,
       "DESLOCAMENTO": -156393.99,
@@ -57,7 +57,7 @@
     "2023": 476599.31,
     "2024": 514710.4,
     "2025": 523496.77,
-    "2026": -473120.59
+    "2026": -474131.13
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -31642.96,
     "2026-10": -50805.04,
     "2026-11": -94109.77,
-    "2026-12": -2543.93
+    "2026-12": -3554.47
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 441710.58,
-    "percent": 42.4
+    "percent": 42.44
   }
 }

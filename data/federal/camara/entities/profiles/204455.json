@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204455,
-    "generatedAt": "2026-12-29T11:12:44.545801Z",
+    "generatedAt": "2026-12-30T10:52:40.015221Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "luiz-lima"
   },
   "mandateTotals": {
-    "amountNet": 1232574.69,
+    "amountNet": 1232374.69,
     "amountGross": 1627871.11,
-    "amountAdjustments": -395296.42,
-    "recordsCount": 1534,
+    "amountAdjustments": -395496.42,
+    "recordsCount": 1535,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 85221.69,
+      "COMBUSTIVEL": 85021.69,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 6555.97,
       "DESLOCAMENTO": 489965.96,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -26399.04,
+      "COMBUSTIVEL": -26599.04,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -1332.65,
       "DESLOCAMENTO": -125929.08,
@@ -57,7 +57,7 @@
     "2023": 509603.52,
     "2024": 483095.04,
     "2025": 501168.1,
-    "2026": -261291.97
+    "2026": -261491.97
   },
   "monthTotals": {
     "2023-01": 19627.87,
@@ -107,11 +107,11 @@
     "2026-09": 7316.05,
     "2026-10": -76676.08,
     "2026-11": -24998.3,
-    "2026-12": -1241.37
+    "2026-12": -1441.37
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 489965.96,
-    "percent": 39.75
+    "percent": 39.76
   }
 }

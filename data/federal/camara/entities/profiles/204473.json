@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204473,
-    "generatedAt": "2026-12-29T11:12:44.548271Z",
+    "generatedAt": "2026-12-30T10:52:40.017738Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "general-girão"
   },
   "mandateTotals": {
-    "amountNet": 1357791.83,
+    "amountNet": 1355810.38,
     "amountGross": 1950914.54,
-    "amountAdjustments": -593122.71,
-    "recordsCount": 2570,
+    "amountAdjustments": -595104.16,
+    "recordsCount": 2578,
     "byCategoryNet": {
       "ALIMENTACAO": 8243.7,
-      "COMBUSTIVEL": 65975.18,
+      "COMBUSTIVEL": 63993.73,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4188.64,
       "DESLOCAMENTO": 498821.02,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -1496.71,
-      "COMBUSTIVEL": -34869.05,
+      "COMBUSTIVEL": -36850.5,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -10035.26,
       "DESLOCAMENTO": -208352.86,
@@ -57,7 +57,7 @@
     "2023": 590048.97,
     "2024": 600795.27,
     "2025": 590987.07,
-    "2026": -424039.48
+    "2026": -426020.93
   },
   "monthTotals": {
     "2023-01": 1062.29,
@@ -107,11 +107,11 @@
     "2026-09": -15923.97,
     "2026-10": -52321.88,
     "2026-11": -41521.76,
-    "2026-12": -27900.0
+    "2026-12": -29881.45
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 498821.02,
-    "percent": 36.74
+    "percent": 36.79
   }
 }

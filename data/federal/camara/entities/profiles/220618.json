@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220618,
-    "generatedAt": "2026-12-29T11:12:44.594783Z",
+    "generatedAt": "2026-12-30T10:52:40.067823Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "sargento-portugal"
   },
   "mandateTotals": {
-    "amountNet": 924594.92,
+    "amountNet": 924388.42,
     "amountGross": 1409685.41,
-    "amountAdjustments": -485090.49,
-    "recordsCount": 1253,
+    "amountAdjustments": -485296.99,
+    "recordsCount": 1254,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 34425.11,
+      "COMBUSTIVEL": 34218.61,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 413.53,
       "DESLOCAMENTO": 455715.48,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -26515.86,
+      "COMBUSTIVEL": -26722.36,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -1996.01,
       "DESLOCAMENTO": -143204.97,
@@ -57,7 +57,7 @@
     "2023": 357983.7,
     "2024": 477131.66,
     "2025": 517371.0,
-    "2026": -427891.44
+    "2026": -428097.94
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -11993.22,
     "2026-10": -117656.56,
     "2026-11": -85682.29,
-    "2026-12": -415.18
+    "2026-12": -621.68
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 455715.48,
-    "percent": 49.29
+    "percent": 49.3
   }
 }

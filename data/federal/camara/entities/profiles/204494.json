@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204494,
-    "generatedAt": "2026-12-29T11:12:44.553620Z",
+    "generatedAt": "2026-12-30T10:52:40.021545Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "fred-costa"
   },
   "mandateTotals": {
-    "amountNet": 995174.05,
+    "amountNet": 994794.47,
     "amountGross": 1443726.88,
-    "amountAdjustments": -448552.83,
-    "recordsCount": 2228,
+    "amountAdjustments": -448932.41,
+    "recordsCount": 2231,
     "byCategoryNet": {
-      "ALIMENTACAO": -357.69,
-      "COMBUSTIVEL": 118003.56,
+      "ALIMENTACAO": -571.05,
+      "COMBUSTIVEL": 117837.34,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 10725.06,
       "DESLOCAMENTO": 628787.08,
@@ -42,8 +42,8 @@
       "OUTROS": 0.0
     },
     "byCategoryAdjustments": {
-      "ALIMENTACAO": -357.69,
-      "COMBUSTIVEL": -59609.25,
+      "ALIMENTACAO": -571.05,
+      "COMBUSTIVEL": -59775.47,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -6313.7,
       "DESLOCAMENTO": -144593.63,
@@ -57,7 +57,7 @@
     "2023": 416833.58,
     "2024": 362971.91,
     "2025": 484451.65,
-    "2026": -269083.09
+    "2026": -269462.67
   },
   "monthTotals": {
     "2023-01": 934.53,
@@ -107,11 +107,11 @@
     "2026-09": -15641.18,
     "2026-10": -60994.16,
     "2026-11": -51787.46,
-    "2026-12": -6348.49
+    "2026-12": -6728.07
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 628787.08,
-    "percent": 63.18
+    "percent": 63.21
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220630,
-    "generatedAt": "2026-12-29T11:12:44.598330Z",
+    "generatedAt": "2026-12-30T10:52:40.071136Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "pedro-aihara"
   },
   "mandateTotals": {
-    "amountNet": 1076721.03,
+    "amountNet": 1076493.75,
     "amountGross": 1425187.93,
-    "amountAdjustments": -348466.9,
-    "recordsCount": 2894,
+    "amountAdjustments": -348694.18,
+    "recordsCount": 2895,
     "byCategoryNet": {
       "ALIMENTACAO": 22925.6,
-      "COMBUSTIVEL": 96473.77,
+      "COMBUSTIVEL": 96246.49,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4168.42,
       "DESLOCAMENTO": 490114.96,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -29107.68,
+      "COMBUSTIVEL": -29334.96,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -4291.07,
       "DESLOCAMENTO": -143421.28,
@@ -57,7 +57,7 @@
     "2023": 436348.11,
     "2024": 486091.19,
     "2025": 411739.73,
-    "2026": -257458.0
+    "2026": -257685.28
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -25175.8,
     "2026-10": -27468.29,
     "2026-11": -3173.64,
-    "2026-12": -982.82
+    "2026-12": -1210.1
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 490114.96,
-    "percent": 45.52
+    "percent": 45.53
   }
 }

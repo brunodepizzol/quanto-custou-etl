@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220633,
-    "generatedAt": "2026-12-29T11:12:44.599287Z",
+    "generatedAt": "2026-12-30T10:52:40.072223Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "ricardo-salles"
   },
   "mandateTotals": {
-    "amountNet": 1160322.22,
+    "amountNet": 1159606.88,
     "amountGross": 1685142.75,
-    "amountAdjustments": -524820.53,
-    "recordsCount": 1533,
+    "amountAdjustments": -525535.87,
+    "recordsCount": 1535,
     "byCategoryNet": {
       "ALIMENTACAO": 48.99,
-      "COMBUSTIVEL": 34246.26,
+      "COMBUSTIVEL": 33530.92,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 15404.35,
       "DESLOCAMENTO": 531104.71,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -80301.84,
+      "COMBUSTIVEL": -81017.18,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -9360.65,
       "DESLOCAMENTO": -221572.51,
@@ -57,7 +57,7 @@
     "2023": 499228.69,
     "2024": 544462.27,
     "2025": 508726.93,
-    "2026": -392095.67
+    "2026": -392811.01
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -19420.74,
     "2026-10": -46953.71,
     "2026-11": -24358.66,
-    "2026-12": -956.04
+    "2026-12": -1671.38
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 531104.71,
-    "percent": 45.77
+    "percent": 45.8
   }
 }

@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160599,
-    "generatedAt": "2026-12-29T11:12:44.504432Z",
+    "generatedAt": "2026-12-30T10:52:39.974098Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,18 +15,18 @@
     "slug": "dimas-fabiano"
   },
   "mandateTotals": {
-    "amountNet": 1114196.12,
+    "amountNet": 1112038.62,
     "amountGross": 1465873.68,
-    "amountAdjustments": -351677.56,
-    "recordsCount": 5008,
+    "amountAdjustments": -353835.06,
+    "recordsCount": 5031,
     "byCategoryNet": {
       "ALIMENTACAO": 23785.46,
-      "COMBUSTIVEL": 143306.02,
+      "COMBUSTIVEL": 142158.14,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 4424.44,
       "DESLOCAMENTO": 555456.04,
       "DIVULGACAO": 264952.73,
-      "ESCRITORIO": 60251.22,
+      "ESCRITORIO": 59241.6,
       "HOSPEDAGEM": 62020.21,
       "OUTROS": 0.0
     },
@@ -43,12 +43,12 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -6591.4,
-      "COMBUSTIVEL": -70247.81,
+      "COMBUSTIVEL": -71395.69,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -7640.03,
       "DESLOCAMENTO": -156636.87,
       "DIVULGACAO": -61553.86,
-      "ESCRITORIO": -15053.69,
+      "ESCRITORIO": -16063.31,
       "HOSPEDAGEM": -33953.9,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 464038.59,
     "2024": 434774.67,
     "2025": 464440.44,
-    "2026": -249057.58
+    "2026": -251215.08
   },
   "monthTotals": {
     "2023-01": 13949.77,
@@ -107,11 +107,11 @@
     "2026-09": -11440.04,
     "2026-10": -14827.38,
     "2026-11": -22873.73,
-    "2026-12": -1796.91
+    "2026-12": -3954.41
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 555456.04,
-    "percent": 49.85
+    "percent": 49.95
   }
 }

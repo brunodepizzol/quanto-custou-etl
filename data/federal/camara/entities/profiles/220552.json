@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220552,
-    "generatedAt": "2026-12-29T11:12:44.576663Z",
+    "generatedAt": "2026-12-30T10:52:40.049831Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "zucco"
   },
   "mandateTotals": {
-    "amountNet": 1053306.56,
+    "amountNet": 1052522.22,
     "amountGross": 1489496.44,
-    "amountAdjustments": -436189.88,
-    "recordsCount": 1945,
+    "amountAdjustments": -436974.22,
+    "recordsCount": 1948,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 97852.91,
+      "COMBUSTIVEL": 97068.57,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": 615148.24,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -37243.76,
+      "COMBUSTIVEL": -38028.1,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 0.0,
       "DESLOCAMENTO": -287842.88,
@@ -57,7 +57,7 @@
     "2023": 278089.53,
     "2024": 408741.08,
     "2025": 462231.32,
-    "2026": -95755.37
+    "2026": -96539.71
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -5265.74,
     "2026-10": -24612.69,
     "2026-11": -18297.65,
-    "2026-12": -5905.48
+    "2026-12": -6689.82
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 615148.24,
-    "percent": 58.4
+    "percent": 58.45
   }
 }

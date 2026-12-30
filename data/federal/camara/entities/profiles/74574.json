@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 74574,
-    "generatedAt": "2026-12-29T11:12:44.477426Z",
+    "generatedAt": "2026-12-30T10:52:39.946838Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "paulo-magalhães"
   },
   "mandateTotals": {
-    "amountNet": 949528.59,
+    "amountNet": 949078.59,
     "amountGross": 1530042.82,
-    "amountAdjustments": -580514.23,
-    "recordsCount": 1442,
+    "amountAdjustments": -580964.23,
+    "recordsCount": 1444,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 231945.63,
+      "COMBUSTIVEL": 231495.63,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 24324.58,
       "DESLOCAMENTO": 465123.56,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -72885.31,
+      "COMBUSTIVEL": -73335.31,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -8169.26,
       "DESLOCAMENTO": -208947.06,
@@ -57,7 +57,7 @@
     "2023": 468026.33,
     "2024": 410856.21,
     "2025": 546140.43,
-    "2026": -475494.38
+    "2026": -475944.38
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -23046.07,
     "2026-10": -42946.56,
     "2026-11": -35264.72,
-    "2026-12": -97194.0
+    "2026-12": -97644.0
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 465123.56,
-    "percent": 48.98
+    "percent": 49.01
   }
 }

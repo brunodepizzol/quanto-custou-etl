@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "ranking-total",
     "period": "year-2026",
-    "generatedAt": "2026-12-29T11:12:43.634253Z",
+    "generatedAt": "2026-12-30T10:52:39.462880Z",
     "schemaVersion": "1.0.0"
   },
   "top": [
@@ -102,10 +102,10 @@
       "name": "André Fufuca",
       "stateCode": "MA",
       "party": "PP",
-      "amountNet": 100462.03,
+      "amountNet": 99727.42,
       "amountGross": 198251.63,
-      "amountAdjustments": -97789.6,
-      "recordsCount": 153
+      "amountAdjustments": -98524.21,
+      "recordsCount": 156
     }
   ],
   "bottom": [
@@ -140,6 +140,36 @@
       "recordsCount": 76
     },
     {
+      "id": 191923,
+      "name": "Flávio Nogueira",
+      "stateCode": "PI",
+      "party": "PT",
+      "amountNet": -598819.87,
+      "amountGross": 78994.15,
+      "amountAdjustments": -677814.02,
+      "recordsCount": 440
+    },
+    {
+      "id": 74374,
+      "name": "Geraldo Resende",
+      "stateCode": "MS",
+      "party": "UNIÃO",
+      "amountNet": -591127.29,
+      "amountGross": 71510.74,
+      "amountAdjustments": -662638.03,
+      "recordsCount": 248
+    },
+    {
+      "id": 220566,
+      "name": "Lêda Borges",
+      "stateCode": "GO",
+      "party": "REPUBLICANOS",
+      "amountNet": -589977.59,
+      "amountGross": 0.0,
+      "amountAdjustments": -589977.59,
+      "recordsCount": 179
+    },
+    {
       "id": 220536,
       "name": "Zé Haroldo Cathedral",
       "stateCode": "RR",
@@ -160,24 +190,14 @@
       "recordsCount": 86
     },
     {
-      "id": 74374,
-      "name": "Geraldo Resende",
-      "stateCode": "MS",
-      "party": "UNIÃO",
-      "amountNet": -584327.29,
-      "amountGross": 71510.74,
-      "amountAdjustments": -655838.03,
-      "recordsCount": 247
-    },
-    {
-      "id": 191923,
-      "name": "Flávio Nogueira",
-      "stateCode": "PI",
-      "party": "PT",
-      "amountNet": -580119.87,
-      "amountGross": 78994.15,
-      "amountAdjustments": -659114.02,
-      "recordsCount": 438
+      "id": 220642,
+      "name": "Delegado Bruno Lima",
+      "stateCode": "SP",
+      "party": "PODE",
+      "amountNet": -576395.58,
+      "amountGross": 28235.74,
+      "amountAdjustments": -604631.32,
+      "recordsCount": 191
     },
     {
       "id": 220546,
@@ -188,26 +208,6 @@
       "amountGross": 89196.59,
       "amountAdjustments": -661743.49,
       "recordsCount": 507
-    },
-    {
-      "id": 220642,
-      "name": "Delegado Bruno Lima",
-      "stateCode": "SP",
-      "party": "PODE",
-      "amountNet": -565895.58,
-      "amountGross": 28235.74,
-      "amountAdjustments": -594131.32,
-      "recordsCount": 190
-    },
-    {
-      "id": 160635,
-      "name": "Ruy Carneiro",
-      "stateCode": "PB",
-      "party": "PODE",
-      "amountNet": -557385.23,
-      "amountGross": 24417.77,
-      "amountAdjustments": -581803.0,
-      "recordsCount": 254
     }
   ]
 }

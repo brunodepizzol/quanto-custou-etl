@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "ranking-total",
     "period": "month-2026-12",
-    "generatedAt": "2026-12-29T11:12:43.487040Z",
+    "generatedAt": "2026-12-30T10:52:39.362650Z",
     "schemaVersion": "1.0.0"
   },
   "top": [
@@ -45,6 +45,16 @@
       "amountNet": -100.0,
       "amountGross": 0.0,
       "amountAdjustments": -100.0,
+      "recordsCount": 1
+    },
+    {
+      "id": 220700,
+      "name": "Florentino Neto",
+      "stateCode": "PI",
+      "party": "PT",
+      "amountNet": -108.9,
+      "amountGross": 0.0,
+      "amountAdjustments": -108.9,
       "recordsCount": 1
     },
     {
@@ -96,16 +106,6 @@
       "amountGross": 0.0,
       "amountAdjustments": -214.52,
       "recordsCount": 1
-    },
-    {
-      "id": 73604,
-      "name": "Rui Falcão",
-      "stateCode": "SP",
-      "party": "PT",
-      "amountNet": -240.0,
-      "amountGross": 0.0,
-      "amountAdjustments": -240.0,
-      "recordsCount": 3
     }
   ],
   "bottom": [
@@ -150,6 +150,36 @@
       "recordsCount": 2
     },
     {
+      "id": 220613,
+      "name": "Roberto Monteiro Pai",
+      "stateCode": "RJ",
+      "party": "PL",
+      "amountNet": -172507.18,
+      "amountGross": 0.0,
+      "amountAdjustments": -172507.18,
+      "recordsCount": 21
+    },
+    {
+      "id": 178881,
+      "name": "Aluisio Mendes",
+      "stateCode": "MA",
+      "party": "REPUBLICANOS",
+      "amountNet": -164400.0,
+      "amountGross": 0.0,
+      "amountAdjustments": -164400.0,
+      "recordsCount": 1
+    },
+    {
+      "id": 220543,
+      "name": "Ricardo Ayres",
+      "stateCode": "TO",
+      "party": "REPUBLICANOS",
+      "amountNet": -127256.05,
+      "amountGross": 0.0,
+      "amountAdjustments": -127256.05,
+      "recordsCount": 5
+    },
+    {
       "id": 204419,
       "name": "Glaustin da Fokus",
       "stateCode": "GO",
@@ -178,36 +208,6 @@
       "amountGross": 0.0,
       "amountAdjustments": -110132.79,
       "recordsCount": 6
-    },
-    {
-      "id": 141456,
-      "name": "Jilmar Tatto",
-      "stateCode": "SP",
-      "party": "PT",
-      "amountNet": -106391.38,
-      "amountGross": 0.0,
-      "amountAdjustments": -106391.38,
-      "recordsCount": 11
-    },
-    {
-      "id": 220592,
-      "name": "Zezinho Barbary",
-      "stateCode": "AC",
-      "party": "PP",
-      "amountNet": -106210.3,
-      "amountGross": 0.0,
-      "amountAdjustments": -106210.3,
-      "recordsCount": 11
-    },
-    {
-      "id": 204441,
-      "name": "Otoni de Paula",
-      "stateCode": "RJ",
-      "party": "PSD",
-      "amountNet": -104575.88,
-      "amountGross": 0.0,
-      "amountAdjustments": -104575.88,
-      "recordsCount": 5
     }
   ]
 }
