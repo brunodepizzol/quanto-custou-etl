@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204362,
-    "generatedAt": "2026-12-30T10:52:40.002299Z",
+    "generatedAt": "2026-12-31T11:10:00.710408Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "ricardo-guidi"
   },
   "mandateTotals": {
-    "amountNet": 497824.82,
+    "amountNet": 497503.77,
     "amountGross": 913736.33,
-    "amountAdjustments": -415911.51,
-    "recordsCount": 2133,
+    "amountAdjustments": -416232.56,
+    "recordsCount": 2134,
     "byCategoryNet": {
       "ALIMENTACAO": 10581.55,
-      "COMBUSTIVEL": 46071.32,
+      "COMBUSTIVEL": 45750.27,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -4253.34,
       "DESLOCAMENTO": 301427.24,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -9544.16,
-      "COMBUSTIVEL": -67114.5,
+      "COMBUSTIVEL": -67435.55,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -10273.08,
       "DESLOCAMENTO": -128602.05,
@@ -57,7 +57,7 @@
     "2023": 193758.05,
     "2024": 77946.58,
     "2025": 548632.08,
-    "2026": -322511.89
+    "2026": -322832.94
   },
   "monthTotals": {
     "2023-01": 5882.45,
@@ -107,11 +107,11 @@
     "2026-09": -7719.88,
     "2026-10": -12883.29,
     "2026-11": -24948.33,
-    "2026-12": -4755.27
+    "2026-12": -5076.32
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 301427.24,
-    "percent": 60.55
+    "percent": 60.59
   }
 }

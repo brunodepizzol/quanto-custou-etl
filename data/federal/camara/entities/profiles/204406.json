@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 204406,
-    "generatedAt": "2026-12-30T10:52:40.008306Z",
+    "generatedAt": "2026-12-31T11:10:00.714027Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "pedro-westphalen"
   },
   "mandateTotals": {
-    "amountNet": 1370336.23,
+    "amountNet": 1370085.12,
     "amountGross": 2034928.81,
-    "amountAdjustments": -664592.58,
-    "recordsCount": 3209,
+    "amountAdjustments": -664843.69,
+    "recordsCount": 3210,
     "byCategoryNet": {
       "ALIMENTACAO": 4475.54,
-      "COMBUSTIVEL": 83776.5,
+      "COMBUSTIVEL": 83525.39,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 14464.21,
       "DESLOCAMENTO": 760306.41,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -5703.84,
-      "COMBUSTIVEL": -60722.67,
+      "COMBUSTIVEL": -60973.78,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -15073.12,
       "DESLOCAMENTO": -315966.95,
@@ -57,7 +57,7 @@
     "2023": 580179.88,
     "2024": 578219.55,
     "2025": 576331.14,
-    "2026": -364394.34
+    "2026": -364645.45
   },
   "monthTotals": {
     "2023-01": 12745.52,
@@ -107,11 +107,11 @@
     "2026-09": -9747.18,
     "2026-10": -30143.64,
     "2026-11": -60916.36,
-    "2026-12": -7288.94
+    "2026-12": -7540.05
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 760306.41,
-    "percent": 55.48
+    "percent": 55.49
   }
 }

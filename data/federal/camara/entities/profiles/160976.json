@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 160976,
-    "generatedAt": "2026-12-30T10:52:39.979467Z",
+    "generatedAt": "2026-12-31T11:10:00.697935Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "tiririca"
   },
   "mandateTotals": {
-    "amountNet": 1364528.52,
+    "amountNet": 1364219.96,
     "amountGross": 1659911.12,
-    "amountAdjustments": -295382.6,
-    "recordsCount": 800,
+    "amountAdjustments": -295691.16,
+    "recordsCount": 801,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 11634.78,
+      "COMBUSTIVEL": 11326.22,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 10325.31,
       "DESLOCAMENTO": 951259.61,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -6926.47,
+      "COMBUSTIVEL": -7235.03,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -4764.9,
       "DESLOCAMENTO": -150961.36,
@@ -57,7 +57,7 @@
     "2023": 467394.81,
     "2024": 409613.24,
     "2025": 454641.05,
-    "2026": 32879.42
+    "2026": 32570.86
   },
   "monthTotals": {
     "2023-01": 3467.58,
@@ -107,11 +107,11 @@
     "2026-09": -7017.68,
     "2026-10": -24442.76,
     "2026-11": -19347.63,
-    "2026-12": -2209.66
+    "2026-12": -2518.22
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 951259.61,
-    "percent": 69.71
+    "percent": 69.73
   }
 }

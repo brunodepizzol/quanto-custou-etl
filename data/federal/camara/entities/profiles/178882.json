@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 178882,
-    "generatedAt": "2026-12-30T10:52:39.987212Z",
+    "generatedAt": "2026-12-31T11:10:00.702045Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "andré-fufuca"
   },
   "mandateTotals": {
-    "amountNet": 99727.42,
+    "amountNet": 99491.42,
     "amountGross": 198251.63,
-    "amountAdjustments": -98524.21,
-    "recordsCount": 156,
+    "amountAdjustments": -98760.21,
+    "recordsCount": 157,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -8101.76,
+      "COMBUSTIVEL": -8337.76,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -2208.78,
       "DESLOCAMENTO": 110037.96,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -8101.76,
+      "COMBUSTIVEL": -8337.76,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -2208.78,
       "DESLOCAMENTO": -88213.67,
@@ -54,7 +54,7 @@
     }
   },
   "yearTotals": {
-    "2026": 99727.42
+    "2026": 99491.42
   },
   "monthTotals": {
     "2026-01": 0.0,
@@ -68,11 +68,11 @@
     "2026-09": 20037.59,
     "2026-10": -3925.17,
     "2026-11": -7432.34,
-    "2026-12": -1309.55
+    "2026-12": -1545.55
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 110037.96,
-    "percent": 110.34
+    "percent": 110.6
   }
 }

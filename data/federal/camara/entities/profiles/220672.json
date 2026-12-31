@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220672,
-    "generatedAt": "2026-12-30T10:52:40.083348Z",
+    "generatedAt": "2026-12-31T11:10:00.752954Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,13 +15,13 @@
     "slug": "henderson-pinto"
   },
   "mandateTotals": {
-    "amountNet": 1500951.53,
+    "amountNet": 1500513.12,
     "amountGross": 1929249.54,
-    "amountAdjustments": -428298.01,
-    "recordsCount": 1433,
+    "amountAdjustments": -428736.42,
+    "recordsCount": 1434,
     "byCategoryNet": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": 87865.31,
+      "COMBUSTIVEL": 87426.9,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 628.27,
       "DESLOCAMENTO": 858689.04,
@@ -43,7 +43,7 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": 0.0,
-      "COMBUSTIVEL": -30854.16,
+      "COMBUSTIVEL": -31292.57,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -6541.26,
       "DESLOCAMENTO": -145771.27,
@@ -57,7 +57,7 @@
     "2023": 553834.45,
     "2024": 558439.41,
     "2025": 564584.27,
-    "2026": -175906.6
+    "2026": -176345.01
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": 10795.76,
     "2026-10": -28462.71,
     "2026-11": -39302.6,
-    "2026-12": -1995.98
+    "2026-12": -2434.39
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 858689.04,
-    "percent": 57.21
+    "percent": 57.23
   }
 }

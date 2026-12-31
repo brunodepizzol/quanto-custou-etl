@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "ranking-total",
     "period": "year-2026",
-    "generatedAt": "2026-12-30T10:52:39.462880Z",
+    "generatedAt": "2026-12-31T11:10:00.094192Z",
     "schemaVersion": "1.0.0"
   },
   "top": [
@@ -16,16 +16,6 @@
       "amountGross": 357553.16,
       "amountAdjustments": -177064.55,
       "recordsCount": 376
-    },
-    {
-      "id": 178946,
-      "name": "Soraya Santos",
-      "stateCode": "RJ",
-      "party": "PL",
-      "amountNet": 164549.42,
-      "amountGross": 353308.87,
-      "amountAdjustments": -188759.45,
-      "recordsCount": 301
     },
     {
       "id": 220645,
@@ -102,10 +92,20 @@
       "name": "André Fufuca",
       "stateCode": "MA",
       "party": "PP",
-      "amountNet": 99727.42,
+      "amountNet": 99491.42,
       "amountGross": 198251.63,
-      "amountAdjustments": -98524.21,
-      "recordsCount": 156
+      "amountAdjustments": -98760.21,
+      "recordsCount": 157
+    },
+    {
+      "id": 178946,
+      "name": "Soraya Santos",
+      "stateCode": "RJ",
+      "party": "PL",
+      "amountNet": 96549.42,
+      "amountGross": 353308.87,
+      "amountAdjustments": -256759.45,
+      "recordsCount": 303
     }
   ],
   "bottom": [
@@ -204,10 +204,10 @@
       "name": "Rodolfo Nogueira",
       "stateCode": "MS",
       "party": "PL",
-      "amountNet": -572546.9,
+      "amountNet": -572719.48,
       "amountGross": 89196.59,
-      "amountAdjustments": -661743.49,
-      "recordsCount": 507
+      "amountAdjustments": -661916.07,
+      "recordsCount": 508
     }
   ]
 }

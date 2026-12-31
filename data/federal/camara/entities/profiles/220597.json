@@ -3,7 +3,7 @@
     "scope": "federal/camara",
     "type": "entity-profile",
     "entityId": 220597,
-    "generatedAt": "2026-12-30T10:52:40.061683Z",
+    "generatedAt": "2026-12-31T11:10:00.741283Z",
     "schemaVersion": "1.0.0"
   },
   "entity": {
@@ -15,18 +15,18 @@
     "slug": "thiago-flores"
   },
   "mandateTotals": {
-    "amountNet": 1315934.42,
+    "amountNet": 1207237.42,
     "amountGross": 1828435.8,
-    "amountAdjustments": -512501.38,
-    "recordsCount": 1830,
+    "amountAdjustments": -621198.38,
+    "recordsCount": 1838,
     "byCategoryNet": {
       "ALIMENTACAO": 429.91,
-      "COMBUSTIVEL": 116120.62,
+      "COMBUSTIVEL": 115673.62,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": 27545.4,
       "DESLOCAMENTO": 535388.67,
-      "DIVULGACAO": 488522.21,
-      "ESCRITORIO": 115007.0,
+      "DIVULGACAO": 383722.21,
+      "ESCRITORIO": 111557.0,
       "HOSPEDAGEM": 13666.36,
       "OUTROS": 19254.25
     },
@@ -43,12 +43,12 @@
     },
     "byCategoryAdjustments": {
       "ALIMENTACAO": -200.09,
-      "COMBUSTIVEL": -47109.97,
+      "COMBUSTIVEL": -47556.97,
       "CONSULTORIA_SERVICOS": 0.0,
       "CORREIOS_TELEFONIA": -15158.27,
       "DESLOCAMENTO": -289562.61,
-      "DIVULGACAO": -93864.0,
-      "ESCRITORIO": -46789.66,
+      "DIVULGACAO": -198664.0,
+      "ESCRITORIO": -50239.66,
       "HOSPEDAGEM": -19816.78,
       "OUTROS": 0.0
     }
@@ -57,7 +57,7 @@
     "2023": 491455.15,
     "2024": 516275.69,
     "2025": 600274.0,
-    "2026": -292070.42
+    "2026": -400767.42
   },
   "monthTotals": {
     "2023-01": 0.0,
@@ -107,11 +107,11 @@
     "2026-09": -19515.16,
     "2026-10": -26515.46,
     "2026-11": -14479.14,
-    "2026-12": -815.49
+    "2026-12": -109512.49
   },
   "topCategory": {
     "category": "DESLOCAMENTO",
     "amountNet": 535388.67,
-    "percent": 40.69
+    "percent": 44.35
   }
 }
