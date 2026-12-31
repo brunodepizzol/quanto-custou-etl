@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T10:53:26.720134Z",
+    "generatedAt": "2026-12-31T11:10:36.893563Z",
     "schemaVersion": "1.0.0"
   },
   "items": [
@@ -16,18 +16,18 @@
       "enabled": true,
       "priority": 100,
       "weight": 1.0,
-      "generatedAt": "2026-12-30T10:52:39.671749Z",
-      "freshUntil": "2026-12-31T10:52:39.671749Z",
+      "generatedAt": "2026-12-31T11:10:00.361561Z",
+      "freshUntil": "2027-01-01T11:10:00.361561Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 538055415.02,
+        "amount": 537426535.12,
         "currency": "BRL"
       },
       "tags": [
         "Dados federais"
       ],
-      "referenceDate": "785049 lançamentos no período",
-      "variationText": "Base: 543 • Com gasto: 539 • Sem gasto: 4",
+      "referenceDate": "785249 lançamentos no período",
+      "variationText": "Base: 544 • Com gasto: 539 • Sem gasto: 5",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -47,8 +47,8 @@
       "enabled": true,
       "priority": 95,
       "weight": 0.95,
-      "generatedAt": "2026-12-30T10:52:39.671749Z",
-      "freshUntil": "2026-12-31T10:52:39.671749Z",
+      "generatedAt": "2026-12-31T11:10:00.361561Z",
+      "freshUntil": "2027-01-01T11:10:00.361561Z",
       "qualityScore": 1.0,
       "entity": {
         "id": 204495,
@@ -63,7 +63,7 @@
         "currency": "BRL"
       },
       "referenceDate": "Deputado com maior gasto no mandato",
-      "variationText": "Base: 543 • Com gasto: 539",
+      "variationText": "Base: 544 • Com gasto: 539",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -83,19 +83,19 @@
       "enabled": true,
       "priority": 92,
       "weight": 0.9,
-      "generatedAt": "2026-12-30T10:52:39.671749Z",
-      "freshUntil": "2026-12-31T10:52:39.671749Z",
+      "generatedAt": "2026-12-31T11:10:00.361561Z",
+      "freshUntil": "2027-01-01T11:10:00.361561Z",
       "qualityScore": 1.0,
       "left": {
-        "amount": 16202927.24,
+        "amount": 16191695.06,
         "currency": "BRL"
       },
       "right": {
-        "amount": 538055415.02,
+        "amount": 537426535.12,
         "currency": "BRL"
       },
       "delta": {
-        "amount": -521852487.78,
+        "amount": -521234840.06,
         "percent": 3.01,
         "direction": "up"
       },
@@ -103,7 +103,7 @@
         "Top 10 deputados"
       ],
       "referenceDate": "539 deputados com gasto no período",
-      "variationText": "Montante Top 10: R$ 16.202.927,24",
+      "variationText": "Montante Top 10: R$ 16.191.695,06",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -123,18 +123,18 @@
       "enabled": true,
       "priority": 90,
       "weight": 0.88,
-      "generatedAt": "2026-12-30T10:52:39.671749Z",
-      "freshUntil": "2026-12-31T10:52:39.671749Z",
+      "generatedAt": "2026-12-31T11:10:00.361561Z",
+      "freshUntil": "2027-01-01T11:10:00.361561Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": -525.03,
+        "amount": -7780.18,
         "currency": "BRL"
       },
       "tags": [
         "Movimento do dia"
       ],
-      "referenceDate": "2026-12-29",
-      "variationText": "Base: 543 • Com gasto: 539",
+      "referenceDate": "2026-12-30",
+      "variationText": "Base: 544 • Com gasto: 539",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -149,28 +149,28 @@
       "period": "day",
       "tag": "MAIOR GASTO DO DIA",
       "title": "Maior gasto no dia mais recente",
-      "context": "Maior despesa líquida no dia 29/12/2026.",
+      "context": "Maior despesa líquida no dia 30/12/2026.",
       "source": "Nível federal • Deputados federais",
       "enabled": true,
       "priority": 89,
       "weight": 0.86,
-      "generatedAt": "2026-12-30T10:52:39.671749Z",
-      "freshUntil": "2026-12-31T10:52:39.671749Z",
+      "generatedAt": "2026-12-31T11:10:00.361561Z",
+      "freshUntil": "2027-01-01T11:10:00.361561Z",
       "qualityScore": 1.0,
       "entity": {
-        "id": 178831,
-        "name": "André Abdon",
+        "id": 204531,
+        "name": "Guilherme Derrite",
         "party": "PP",
-        "stateCode": "AP",
-        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/178831.jpg",
-        "subtitle": "Deputado federal • PP/AP"
+        "stateCode": "SP",
+        "photoUrl": "https://www.camara.leg.br/internet/deputado/bandep/204531.jpg",
+        "subtitle": "Deputado federal • PP/SP"
       },
       "value": {
-        "amount": -240.03,
+        "amount": -158.18,
         "currency": "BRL"
       },
-      "referenceDate": "2026-12-29",
-      "variationText": "Fornecedor: AUTOMOTO - AUTOMOVEIS DO AMAPA LTDA",
+      "referenceDate": "2026-12-30",
+      "variationText": "Fornecedor: AUTO POSTO CINCO ESTRELAS LTDA",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -190,27 +190,27 @@
       "enabled": true,
       "priority": 85,
       "weight": 0.82,
-      "generatedAt": "2026-12-30T10:52:39.671749Z",
-      "freshUntil": "2026-12-31T10:52:39.671749Z",
+      "generatedAt": "2026-12-31T11:10:00.361561Z",
+      "freshUntil": "2027-01-01T11:10:00.361561Z",
       "qualityScore": 1.0,
       "left": {
-        "amount": -525.03,
+        "amount": -7780.18,
         "currency": "BRL"
       },
       "right": {
-        "amount": -74795.17,
+        "amount": -5431.27,
         "currency": "BRL"
       },
       "delta": {
-        "amount": 74270.14,
+        "amount": -2348.91,
         "percent": 0.0,
-        "direction": "up"
+        "direction": "down"
       },
       "tags": [
         "Variação diária"
       ],
-      "referenceDate": "2026-12-29",
-      "variationText": "Dia anterior: R$ -74.795,17",
+      "referenceDate": "2026-12-30",
+      "variationText": "Dia anterior: R$ -5.431,27",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -230,11 +230,11 @@
       "enabled": true,
       "priority": 82,
       "weight": 0.78,
-      "generatedAt": "2026-12-30T10:52:39.671749Z",
-      "freshUntil": "2026-12-31T10:52:39.671749Z",
+      "generatedAt": "2026-12-31T11:10:00.361561Z",
+      "freshUntil": "2027-01-01T11:10:00.361561Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 236662583.86,
+        "amount": 236511375.35,
         "currency": "BRL"
       },
       "tags": [
@@ -261,11 +261,11 @@
       "enabled": true,
       "priority": 80,
       "weight": 0.76,
-      "generatedAt": "2026-12-30T10:52:39.671749Z",
-      "freshUntil": "2026-12-31T10:52:39.671749Z",
+      "generatedAt": "2026-12-31T11:10:00.361561Z",
+      "freshUntil": "2027-01-01T11:10:00.361561Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 66352806.12,
+        "amount": 66335307.27,
         "currency": "BRL"
       },
       "tags": [
@@ -292,18 +292,18 @@
       "enabled": true,
       "priority": 78,
       "weight": 0.72,
-      "generatedAt": "2026-12-30T10:52:39.671749Z",
-      "freshUntil": "2026-12-31T10:52:39.671749Z",
+      "generatedAt": "2026-12-31T11:10:00.361561Z",
+      "freshUntil": "2027-01-01T11:10:00.361561Z",
       "qualityScore": 1.0,
       "value": {
-        "amount": 998247.52,
+        "amount": 997080.77,
         "currency": "BRL"
       },
       "tags": [
         "Média por agente"
       ],
       "referenceDate": "539 deputados com gasto no período",
-      "variationText": "Montante: R$ 538.055.415,02",
+      "variationText": "Montante: R$ 537.426.535,12",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -323,27 +323,27 @@
       "enabled": true,
       "priority": 74,
       "weight": 0.68,
-      "generatedAt": "2026-12-30T10:52:39.671749Z",
-      "freshUntil": "2026-12-31T10:52:39.671749Z",
+      "generatedAt": "2026-12-31T11:10:00.361561Z",
+      "freshUntil": "2027-01-01T11:10:00.361561Z",
       "qualityScore": 1.0,
       "left": {
-        "amount": -240.03,
+        "amount": -158.18,
         "currency": "BRL"
       },
       "right": {
-        "amount": -525.03,
+        "amount": -7780.18,
         "currency": "BRL"
       },
       "delta": {
-        "amount": 285.0,
+        "amount": 7622.0,
         "percent": 0.0,
         "direction": "up"
       },
       "tags": [
         "Peso do maior gasto no dia"
       ],
-      "referenceDate": "2026-12-29",
-      "variationText": "Valor líder: R$ -240,03",
+      "referenceDate": "2026-12-30",
+      "variationText": "Valor líder: R$ -158,18",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
@@ -363,31 +363,26 @@
       "enabled": true,
       "priority": 72,
       "weight": 0.66,
-      "generatedAt": "2026-12-30T10:52:39.671749Z",
-      "freshUntil": "2026-12-31T10:52:39.671749Z",
+      "generatedAt": "2026-12-31T11:10:00.361561Z",
+      "freshUntil": "2027-01-01T11:10:00.361561Z",
       "qualityScore": 1.0,
       "tags": [
         "Totais diários"
       ],
       "series": [
         {
-          "date": "2026-12-23",
-          "amount": -75177.59,
-          "currency": "BRL"
-        },
-        {
           "date": "2026-12-24",
-          "amount": -8378.11,
+          "amount": -8991.14,
           "currency": "BRL"
         },
         {
           "date": "2026-12-25",
-          "amount": -911.56,
+          "amount": -1106.56,
           "currency": "BRL"
         },
         {
           "date": "2026-12-26",
-          "amount": -4601.95,
+          "amount": -6238.95,
           "currency": "BRL"
         },
         {
@@ -397,17 +392,22 @@
         },
         {
           "date": "2026-12-28",
-          "amount": -74795.17,
+          "amount": -76046.71,
           "currency": "BRL"
         },
         {
           "date": "2026-12-29",
-          "amount": -525.03,
+          "amount": -5431.27,
+          "currency": "BRL"
+        },
+        {
+          "date": "2026-12-30",
+          "amount": -7780.18,
           "currency": "BRL"
         }
       ],
-      "referenceDate": "2026-12-29",
-      "variationText": "Janela 7d: R$ -166.469,84",
+      "referenceDate": "2026-12-30",
+      "variationText": "Janela 7d: R$ -107.675,24",
       "sourceId": "federal/camara",
       "sourceLevel": "federal",
       "sourceScope": "federal/camara",
